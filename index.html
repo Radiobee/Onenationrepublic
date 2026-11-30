@@ -27,6 +27,7 @@
       --text-secondary: #cbd5e1;
       --text-muted: #94a3b8;
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
     ::selection { background: var(--gold); color: #000; }
     ::-webkit-scrollbar { width: 8px; }
@@ -43,27 +44,18 @@
       overflow-x: hidden;
     }
 
-    /* Dynamic Celestial Starfield */
-    .bg-animation {
-      position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -1;
+    /* Floating Node Constellation Background */
+    #constellation-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: -1;
+      pointer-events: none;
+      display: block;
       background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.08) 0%, rgba(10, 15, 28, 0.4) 35%, #000000 75%);
-      overflow: hidden;
-    }
-    .stars, .stars2, .stars3 { position: absolute; inset: 0; width: 100%; height: 200%; display: block; background-repeat: repeat; }
-    .stars {
-      background-image: radial-gradient(1px 1px at 25px 50px, #fff, transparent), radial-gradient(1.5px 1.5px at 50px 100px, #d4af37, transparent), radial-gradient(2px 2px at 150px 150px, #fff, transparent);
-      background-size: 250px 250px; opacity: 0.45; animation: driftStars 90s linear infinite;
-    }
-    .stars2 {
-      background-image: radial-gradient(1.5px 1.5px at 80px 120px, #d4af37, transparent), radial-gradient(1px 1px at 200px 80px, #fff, transparent);
-      background-size: 350px 350px; opacity: 0.65; animation: driftStars 140s linear infinite;
-    }
-    .stars3 {
-      background-image: radial-gradient(2px 2px at 50px 200px, #fff, transparent), radial-gradient(1.5px 1.5px at 250px 250px, #d4af37, transparent);
-      background-size: 450px 450px; opacity: 0.35; animation: driftStars 200s linear infinite;
     }
 
-    @keyframes driftStars { from { transform: translateY(0); } to { transform: translateY(-50%); } }
     @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
     @keyframes rotateSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
     @keyframes rotateReverse { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
@@ -192,11 +184,7 @@
 </head>
 <body>
 
-  <div class="bg-animation">
-    <div class="stars"></div>
-    <div class="stars2"></div>
-    <div class="stars3"></div>
-  </div>
+  <canvas id="constellation-canvas" aria-hidden="true"></canvas>
 
   <div class="wrapper">
     <header>
@@ -294,6 +282,116 @@
       </p>
     </footer>
   </div>
+
+  <script>
+    (function () {
+      const canvas = document.getElementById('constellation-canvas');
+      const ctx = canvas.getContext('2d');
+      const SPEED = 1.0;
+      const INTENSITY = 0.42;
+      const PRIMARY_RGB = '212, 175, 55';   // ONR Gold nodes & cursor lines
+      const SECONDARY_RGB = '0, 136, 255';  // Subtle sapphire constellation lines
+
+      let w = 0, h = 0, pts = [];
+      const mouse = { x: -9999, y: -9999, active: false };
+
+      function init() {
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        w = window.innerWidth;
+        h = window.innerHeight;
+        canvas.width = Math.floor(w * dpr);
+        canvas.height = Math.floor(h * dpr);
+        canvas.style.width = w + 'px';
+        canvas.style.height = h + 'px';
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+        const count = Math.min(85, Math.max(36, Math.floor((w * h) / 18000)));
+        pts = Array.from({ length: count }, () => ({
+          x: Math.random() * w,
+          y: Math.random() * h,
+          vx: (Math.random() - 0.5) * 0.55 * SPEED,
+          vy: (Math.random() - 0.5) * 0.55 * SPEED,
+          r: 1.3 + Math.random() * 1.4
+        }));
+      }
+
+      window.addEventListener('pointermove', (e) => {
+        mouse.x = e.clientX;
+        mouse.y = e.clientY;
+        mouse.active = true;
+      }, { passive: true });
+
+      window.addEventListener('pointerleave', () => { mouse.active = false; });
+      window.addEventListener('resize', init);
+
+      function draw() {
+        ctx.clearRect(0, 0, w, h);
+        const maxDist = Math.min(160, Math.max(115, w * 0.12));
+
+        for (let i = 0; i < pts.length; i++) {
+          const p = pts[i];
+          p.x += p.vx;
+          p.y += p.vy;
+
+          if (mouse.active) {
+            const dx = p.x - mouse.x;
+            const dy = p.y - mouse.y;
+            const dist = Math.hypot(dx, dy);
+            if (dist > 1 && dist < 85) {
+              const force = ((85 - dist) / 85) * 0.4;
+              p.x += (dx / dist) * force;
+              p.y += (dy / dist) * force;
+            }
+          }
+
+          if (p.x < -10) p.x = w + 10;
+          if (p.x > w + 10) p.x = -10;
+          if (p.y < -10) p.y = h + 10;
+          if (p.y > h + 10) p.y = -10;
+        }
+
+        ctx.lineWidth = 0.8;
+        for (let i = 0; i < pts.length; i++) {
+          const p = pts[i];
+
+          for (let j = i + 1; j < pts.length; j++) {
+            const q = pts[j];
+            const d = Math.hypot(p.x - q.x, p.y - q.y);
+            if (d < maxDist) {
+              const alpha = (1 - d / maxDist) * INTENSITY * 0.72;
+              ctx.strokeStyle = `rgba(${SECONDARY_RGB}, ${alpha.toFixed(3)})`;
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(q.x, q.y);
+              ctx.stroke();
+            }
+          }
+
+          if (mouse.active) {
+            const md = Math.hypot(p.x - mouse.x, p.y - mouse.y);
+            if (md < 155) {
+              const alpha = (1 - md / 155) * INTENSITY * 0.95;
+              ctx.strokeStyle = `rgba(${PRIMARY_RGB}, ${alpha.toFixed(3)})`;
+              ctx.beginPath();
+              ctx.moveTo(p.x, p.y);
+              ctx.lineTo(mouse.x, mouse.y);
+              ctx.stroke();
+            }
+          }
+
+          ctx.fillStyle = `rgba(${PRIMARY_RGB}, ${Math.min(1, INTENSITY * 1.65).toFixed(3)})`;
+          ctx.beginPath();
+          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ctx.fill();
+        }
+
+        requestAnimationFrame(draw);
+      }
+
+      init();
+      draw();
+    })();
+  </script>
 
 </body>
 </html>
