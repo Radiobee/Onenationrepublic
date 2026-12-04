@@ -3,25 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="robots" content="noindex, nofollow" />
-  <title>One Nation Republic | Official Partner Hub</title>
-  <meta name="description" content="Official Partner Directory for Classes, Sovereign Software, Study Vaults & Community Resources." />
-  <meta property="og:title" content="One Nation Republic | Official Partner Hub" />
-  <meta property="og:description" content="Sovereign infrastructure, local-first software, and foundational study vaults." />
+  <title>One Nation Republic | Official Partner Directory</title>
+  <meta name="description" content="Official One Nation Republic Directory for Memberships, Study Library &amp; Local-First Software." />
+  <meta property="og:title" content="One Nation Republic | Official Directory" />
+  <meta property="og:description" content="Official Directory for One Nation Republic Membership, Study Library &amp; Local-First Software." />
   <meta property="og:image" content="https://onenationrepublic.com/One%20Nation%20Logo.jpg" />
+  <meta property="og:url" content="https://onenationrepublic.com/links-basto.html" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="canonical" href="https://onenationrepublic.com/links-basto.html" />
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg-deep: #000000;
-      --bg-surface: rgba(10, 14, 22, 0.86);
-      --bg-elevated: rgba(18, 25, 38, 0.94);
-      --border-subtle: rgba(212, 175, 55, 0.24);
+      --bg-surface: rgba(10, 14, 22, 0.85);
+      --bg-elevated: rgba(18, 25, 38, 0.92);
+      --border-subtle: rgba(212, 175, 55, 0.22);
       --gold: #d4af37;
       --gold-bright: #f9e29c;
       --gold-deep: #99741f;
-      --gold-border: rgba(212, 175, 55, 0.5);
+      --gold-border: rgba(212, 175, 55, 0.48);
       --text-primary: #f8fafc;
       --text-secondary: #cbd5e1;
       --text-muted: #94a3b8;
@@ -37,17 +39,15 @@
       background-color: var(--bg-deep);
       color: var(--text-primary);
       font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      line-height: 1.65;
+      line-height: 1.6;
       -webkit-font-smoothing: antialiased;
       position: relative;
       overflow-wrap: anywhere;
-      word-break: break-word;
     }
 
-    /* Dynamic Celestial Starfield */
     .bg-animation {
       position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -1;
-      background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.08) 0%, rgba(10, 15, 28, 0.4) 35%, #000000 75%);
+      background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.09) 0%, rgba(10, 15, 28, 0.45) 35%, #000000 75%);
       overflow: hidden;
     }
     .stars, .stars2, .stars3 { position: absolute; inset: 0; width: 100%; height: 200%; display: block; background-repeat: repeat; }
@@ -74,13 +74,13 @@
     }
     @keyframes goldShimmer { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
 
-    .wrapper { max-width: 820px; width: 100%; margin: 0 auto; padding: 56px 20px 80px; position: relative; z-index: 1; animation: fadeUp 0.85s ease forwards; }
+    .wrapper { max-width: 760px; width: 100%; margin: 0 auto; padding: 48px 20px 72px; position: relative; z-index: 1; animation: fadeUp 0.85s ease forwards; }
 
-    header { text-align: center; padding: 16px 0 36px; display: flex; flex-direction: column; align-items: center; }
+    header { text-align: center; padding: 12px 0 28px; display: flex; flex-direction: column; align-items: center; }
     .logo-frame {
       position: relative; padding: 8px; border-radius: 50%;
       background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold-deep) 50%, var(--gold) 100%);
-      animation: pulseHalo 5s ease-in-out infinite; margin-bottom: 28px; display: flex; align-items: center; justify-content: center;
+      animation: pulseHalo 5s ease-in-out infinite; margin-bottom: 26px; display: flex; align-items: center; justify-content: center;
     }
     .logo-frame::before {
       content: ""; position: absolute; inset: -12px; border-radius: 50%;
@@ -91,66 +91,53 @@
       border: 1px solid rgba(212, 175, 55, 0.18); border-top-color: var(--gold); border-bottom-color: var(--gold);
       animation: rotateReverse 30s linear infinite; pointer-events: none;
     }
-    .logo-img { width: 155px; height: 155px; object-fit: cover; border-radius: 50%; border: 3px solid #000; display: block; position: relative; z-index: 2; }
+    .logo-img { width: 156px; height: 156px; object-fit: cover; border-radius: 50%; border: 3px solid #000; display: block; position: relative; z-index: 2; }
 
     .eyebrow {
-      display: inline-block; font-size: 0.74rem; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase;
-      color: var(--gold-bright); background: rgba(212, 175, 55, 0.1);
-      border: 1px solid rgba(212, 175, 55, 0.35); padding: 6px 18px; border-radius: 999px; margin-bottom: 16px;
+      display: inline-block; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--gold-bright); background: linear-gradient(90deg, rgba(212,175,55,0.05) 0%, rgba(212,175,55,0.18) 50%, rgba(212,175,55,0.05) 100%);
+      border: 1px solid var(--gold-border); padding: 6px 16px; border-radius: 2px; margin-bottom: 14px;
     }
     h1 {
-      font-family: 'Cinzel', Georgia, serif; font-size: clamp(1.85rem, 5vw, 3rem); font-weight: 800; letter-spacing: 0.06em;
+      font-family: 'Cinzel', Georgia, serif; font-size: clamp(1.7rem, 4.5vw, 2.5rem); font-weight: 800; letter-spacing: 0.07em;
       background: linear-gradient(120deg, #fff 0%, var(--gold-bright) 35%, var(--gold) 65%, #fff 100%);
       background-size: 200% auto; -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-      animation: goldShimmer 8s ease infinite; margin-bottom: 14px;
+      animation: goldShimmer 8s ease infinite; margin-bottom: 10px;
     }
-    .hero-sub { font-size: 1.06rem; color: var(--text-secondary); max-width: 660px; margin: 0 auto 22px; }
+    .hero-sub { font-size: 1rem; color: var(--text-secondary); max-width: 580px; margin: 0 auto; }
 
-    /* Social Bar (Main Site Only) */
-    .social-bar { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; margin-bottom: 48px; }
+    .social-bar { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin: 18px 0 32px; }
     .social-pill {
-      background: rgba(18, 25, 38, 0.65); border: 1px solid var(--border-subtle);
-      color: var(--gold-bright); text-decoration: none; padding: 10px 24px; border-radius: 999px;
-      font-size: 0.85rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
-      transition: all 0.3s ease; backdrop-filter: blur(8px);
+      display: inline-block; padding: 8px 20px; border-radius: 999px; font-size: 0.8rem; font-weight: 600;
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-bright); background: var(--bg-surface);
+      border: 1px solid var(--gold-border); text-decoration: none; transition: all 0.25s ease;
     }
-    .social-pill:hover { background: var(--gold); color: #000; transform: translateY(-2px); box-shadow: 0 4px 16px rgba(212, 175, 55, 0.3); }
+    .social-pill:hover { background: var(--gold); color: #000; transform: translateY(-2px); }
 
-    /* Categories & Links */
     .category-title {
-      font-family: 'Cinzel', Georgia, serif; font-size: 1.35rem; font-weight: 700;
-      color: var(--gold-bright); text-align: center; margin: 48px 0 24px; letter-spacing: 0.08em;
-      border-bottom: 1px solid var(--border-subtle); padding-bottom: 12px;
+      font-family: 'Cinzel', Georgia, serif; font-size: 0.95rem; font-weight: 700; letter-spacing: 0.16em;
+      text-transform: uppercase; color: var(--gold-bright); text-align: center; margin: 34px 0 16px;
     }
-    .links-list { display: flex; flex-direction: column; gap: 16px; }
 
+    .links-list { display: flex; flex-direction: column; gap: 14px; }
     .link-btn {
-      display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center;
-      background: var(--bg-surface); border: 1px solid var(--border-subtle); border-radius: 8px;
-      padding: 22px 24px; text-decoration: none; color: var(--text-primary);
-      transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1); backdrop-filter: blur(12px); position: relative; overflow: hidden;
+      display: flex; flex-direction: column; align-items: center; text-align: center;
+      padding: 20px 22px; background: var(--bg-surface); backdrop-filter: blur(12px);
+      border: 1px solid var(--border-subtle); border-radius: 6px; text-decoration: none;
+      color: var(--text-primary); transition: all 0.28s ease; position: relative;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
     }
-    .link-btn::before {
-      content: ''; position: absolute; inset: 0;
-      background: linear-gradient(180deg, rgba(212, 175, 55, 0.1) 0%, transparent 100%);
-      opacity: 0; transition: opacity 0.3s ease;
-    }
-    .link-btn:hover {
-      transform: translateY(-3px); border-color: var(--gold);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.6), 0 0 20px rgba(212, 175, 55, 0.15);
-    }
-    .link-btn:hover::before { opacity: 1; }
+    .link-btn.featured { border-top: 2px solid var(--gold); border-color: var(--gold-border); }
+    .link-btn:hover { transform: translateY(-3px); border-color: var(--gold-bright); box-shadow: 0 14px 32px rgba(212, 175, 55, 0.22); }
 
     .badge {
-      font-size: 0.7rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.18em;
-      color: #000; background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 100%);
-      padding: 4px 14px; border-radius: 999px; margin-bottom: 12px;
+      display: inline-block; font-size: 0.68rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: 0.15em; color: #000; background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      padding: 4px 12px; border-radius: 999px; margin-bottom: 8px;
     }
-    .link-title { font-size: 1.15rem; font-weight: 700; letter-spacing: 0.02em; margin-bottom: 6px; position: relative; z-index: 2; }
-    .link-desc { font-size: 0.9rem; color: var(--text-muted); position: relative; z-index: 2; }
-    .featured { border: 1px solid var(--gold-border); border-top: 3px solid var(--gold); }
+    .link-title { font-family: 'Cinzel', Georgia, serif; font-size: 1.08rem; font-weight: 700; color: #fff; margin-bottom: 4px; }
+    .link-desc { font-size: 0.88rem; color: var(--text-secondary); }
 
-    /* Legal & Compliance Notice for Stripe Verification */
     .legal-notice {
       margin: 48px 0 24px; padding: 24px; background: rgba(8, 11, 18, 0.78); backdrop-filter: blur(10px);
       border: 1px solid var(--border-subtle); border-radius: 6px; color: var(--text-muted); font-size: 0.82rem; line-height: 1.6;
@@ -192,72 +179,56 @@
       <p class="hero-sub">An Independent Strategic Partner of One Nation Republic.</p>
     </header>
 
-    <!-- SOCIAL LINKS -->
+    <!-- MAIN FOUNDATION SITE LINK -->
     <div class="social-bar">
       <a href="index.html" class="social-pill">One Nation Main Site</a>
     </div>
 
-     <!-- SECTION 1: ONE NATION REPUBLIC -->
+    <!-- SECTION 1: ONE NATION REPUBLIC MEMBERSHIP -->
     <div class="category-title">❖ One Nation Republic ❖</div>
     <div class="links-list">
       <a href="https://one-nation-info.mn.co/plans/2018915?bundle_token=ca848c8a73704df2a434223dbe5d6945&utm_source=manual" class="link-btn featured" target="_blank" rel="noopener noreferrer">
-        <span class="badge">24.99 per/month</span>
-        <span class="link-title">One Nation Republic — $24.99 Monthly </span>
+        <span class="badge">$24.99 / Month</span>
+        <span class="link-title">One Nation Republic — $24.99 Monthly</span>
         <span class="link-desc">Enter the Official One Nation Community &amp; Study Network</span>
       </a>
     </div>
-    
-    <!-- SECTION 2: EXCLUSIVE SPLIT SOFTWARE & VAULTS -->
-    <div class="category-title">❖ Local-First Software &amp; Study Vaults ❖</div>
+
+    <!-- SECTION 2: STUDY LIBRARY & SOFTWARE UTILITIES -->
+    <div class="category-title">❖ Study Library &amp; Software ❖</div>
     <div class="links-list">
-      
-           <!-- 2nd: Lawful Library ($75 — Partner Split Link) -->
+      <!-- 1. Lawful Library ($75 — Basto's Split) -->
       <a href="https://buy.stripe.com/dRmeVe1n31VracX6Qh1sQ0i" class="link-btn featured" target="_blank" rel="noopener noreferrer">
         <span class="badge">$75 Study Archive</span>
         <span class="link-title">Lawful Library Access</span>
         <span class="link-desc">Foundational Study Documents, Templates &amp; Reference Materials</span>
       </a>
-    </div>
 
-      <!-- ONRAP Link (Basto's Split) -->
+      <!-- 2. ONRAP ($20 — Basto's Split) -->
       <a href="https://buy.stripe.com/4gM8wQ8Pv2Zv3Oz0rT1sQ0h" class="link-btn featured" target="_blank" rel="noopener noreferrer">
         <span class="badge">$20 Software Access</span>
-        <span class="link-title">ONRAP v3.0 — Asset Security Program &amp; Local Utility</span>
-        <span class="link-desc">Cross-Platform (Windows, Mac &amp; Linux) SHA-256 Hashing &amp; Bitcoin Anchoring</span>
+        <span class="link-title">ONRAP v3.0 — Desktop File Integrity Utility</span>
+        <span class="link-desc">Cross-Platform (Windows, Mac &amp; Linux) Local SHA-256 Hashing &amp; OpenTimestamps (.ots) Verification</span>
       </a>
 
-      <!-- IDAOS Link (Basto's Split) -->
+      <!-- 3. IDAOS ($149 — Basto's Split) -->
       <a href="https://buy.stripe.com/14AaEYe9PfMh2Kv2A11sQ0j" class="link-btn featured" target="_blank" rel="noopener noreferrer">
-        <span class="badge">$149 Local-First OS</span>
-        <span class="link-title">IDAOS — Public License &amp; Local Deployment Package</span>
-        <span class="link-desc">Local-First SHA-256 Hashing &amp; Bitcoin Anchoring Utility</span>
+        <span class="badge">$149 Public License</span>
+        <span class="link-title">IDAOS — Desktop Document &amp; File Integrity Suite</span>
+        <span class="link-desc">Local-First SHA-256 Hashing &amp; OpenTimestamps (.ots) Document Verification Package</span>
       </a>
-
-      <!-- Seminars -->
-      <a href="https://buy.stripe.com/aFa3cwghX9nTacXb6x1sQ0l" class="link-btn featured" target="_blank" rel="noopener noreferrer">
-        <span class="badge">Class Replays</span>
-        <span class="link-title">Trust Class Replay Membership</span>
-        <span class="link-desc">Full Replay Access to Private Trust Education &amp; Structuring</span>
-      </a>
-
-      <a href="https://buy.stripe.com/00w14o5Dj43zcl57Ul1sQ0k" class="link-btn featured" target="_blank" rel="noopener noreferrer">
-        <span class="badge">Executive Series</span>
-        <span class="link-title">Executive Class Replay Membership</span>
-        <span class="link-desc">Advanced Administrative &amp; Executive Study Replays</span>
-      </a>
-
     </div>
 
-    <!-- STRIPE UNDERWRITING & COMPLIANCE BLOCK -->
+    <!-- TERMS & SUPPORT BLOCK -->
     <section class="legal-notice">
       <h3>❖ Terms of Sale, Billing &amp; Support Policy</h3>
-      <p><strong>Digital Products, Seminars &amp; Software Policy:</strong> All digital software packages (including IDAOS and ONRAP), seminar replays, and study library materials are provided strictly <strong>AS-IS</strong> for private educational and reference use with zero technical support — <strong>ALL SALES ARE FINAL — STRICTLY NO REFUNDS.</strong></p>
-      <p><strong>Membership Billing &amp; Cancellation Policy:</strong> Subscriptions to the One Nation Republic community are billed automatically on a recurring monthly basis via Stripe and may be canceled at any time prior to the billing date. Failed or declined payments result in automatic removal and permanent closure of that account profile.</p>
+      <p><strong>Digital Products &amp; Software Policy:</strong> All digital software packages (including IDAOS and ONRAP) and study library materials are provided for private educational and recordkeeping use. Digital downloads are final once accessed; contact support if you need assistance getting in.</p>
+      <p><strong>Membership Billing &amp; Cancellation Policy:</strong> Subscriptions to the One Nation Republic community are billed automatically on a recurring monthly basis and may be canceled at any time prior to the billing date. Failed or declined payments result in automatic removal and permanent closure of that account profile.</p>
       <p style="margin-bottom:0;"><strong>Customer Support &amp; Inquiries:</strong> For billing, access, or administrative support, contact <a href="mailto:onenationtroubleshooting@gmail.com">onenationtroubleshooting@gmail.com</a>.</p>
     </section>
 
     <div class="footer-note">
-      <p>&copy; 2026 One Nation Republic LLC. All Rights Reserved.</p>
+      <p>&copy; 2026 One Nation Republic. All Rights Reserved.</p>
       <p style="margin-top: 8px;"><a href="index.html">&larr; Return to One Nation Republic Main Foundation Page</a></p>
     </div>
   </div>
