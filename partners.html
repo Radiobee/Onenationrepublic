@@ -242,6 +242,17 @@
     }
     .cashapp-btn:hover { transform: translateY(-2px); box-shadow: 0 10px 28px rgba(0, 214, 50, 0.5); background: #22e850; }
 
+    .form-success-banner {
+      display: none;
+      margin-bottom: 20px;
+      padding: 16px 18px;
+      background: var(--status-green-bg);
+      border: 1px solid var(--status-green-border);
+      border-left: 4px solid #22c55e;
+      border-radius: 4px;
+      color: var(--status-green-text);
+      font-size: 0.92rem;
+    }
     .form-group { margin-bottom: 16px; }
     label { display: block; font-size: 0.84rem; font-weight: 600; color: var(--gold-bright); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.06em; }
     input, select, textarea {
@@ -249,6 +260,7 @@
       border: 1px solid var(--border-subtle); border-radius: 4px; color: #fff;
       font-family: 'Inter', sans-serif; font-size: 0.95rem;
     }
+    select option { background-color: #0a0e16; color: #f8fafc; }
     input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); }
     .submit-btn {
       width: 100%; padding: 16px; background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 50%, var(--gold-deep) 100%);
@@ -257,6 +269,10 @@
       cursor: pointer; transition: all 0.25s ease; margin-top: 8px;
     }
     .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212, 175, 55, 0.35); }
+    .form-fallback {
+      margin-top: 14px; font-size: 0.82rem; color: var(--text-muted); text-align: center; margin-bottom: 0;
+    }
+    .form-fallback a { color: var(--gold-bright); text-decoration: none; }
 
     .legal-notice {
       margin: 40px 0 24px; padding: 24px; background: rgba(8, 11, 18, 0.78);
@@ -453,9 +469,15 @@
       <h2>Partner Onboarding &amp; Hub Activation Form</h2>
       <p>Need a Stripe Connect invite link, or just finished clearing all red/orange banners in your Stripe dashboard so your account is <strong>Enabled</strong>? Submit your details below:</p>
 
+      <div id="form-success-msg" class="form-success-banner">
+        <strong>✓ Submission Received!</strong> Your Partner Onboarding status has been sent to our administrative desk. Please watch your email (including Spam/Promotions) for your Stripe Connect invite or live Partner Hub link.
+      </div>
+
       <form action="https://formsubmit.co/onenationtroubleshooting@gmail.com" method="POST">
         <input type="hidden" name="_subject" value="50/50 Strategic Partner Portal Request" />
-        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_next" value="https://onenationrepublic.com/partners.html?submitted=true#partner-intake" />
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
 
         <div class="form-group">
           <label for="partner_name">Your Name / URL Slug (e.g., onenationrepublic.com/links-[yourname].html)</label>
@@ -464,14 +486,15 @@
 
         <div class="form-group">
           <label for="stripe_email">Email Address Used on Your Stripe Account</label>
-          <input type="email" id="stripe_email" name="Stripe_Email" placeholder="youremail@example.com" required />
+          <input type="email" id="stripe_email" name="email" placeholder="youremail@example.com" required />
         </div>
 
         <div class="form-group">
           <label for="stripe_status">Current Stripe Verification Status</label>
           <select id="stripe_status" name="Stripe_Verification_Status" required>
+            <option value="" disabled selected>-- Select Your Current Stripe Status --</option>
             <option value="Need Stripe Invite Link Sent">1. I need you to email me the Stripe Connect invite link first</option>
-            <option value="VERIFIED & ENABLED — ID, SSN/EIN, Website & Bank Account Completed">2. ENABLED (Green) — I completed ID, SSN/EIN, Website &amp; Payout Bank Account!</option>
+            <option value="VERIFIED &amp; ENABLED — ID, SSN/EIN, Website &amp; Bank Account Completed">2. ENABLED (Green) — I completed ID, SSN/EIN, Website &amp; Payout Bank Account!</option>
             <option value="Stuck on Restricted — Need Help Troubleshooting">3. My account still says Restricted and I need help checking what is missing</option>
           </select>
         </div>
@@ -483,6 +506,10 @@
 
         <button type="submit" class="submit-btn">Submit Partner Portal Status →</button>
       </form>
+
+      <p class="form-fallback">
+        Having trouble submitting? Email your name, Stripe email, and status directly to <a href="mailto:onenationtroubleshooting@gmail.com?subject=50%2F50%20Strategic%20Partner%20Portal%20Request">onenationtroubleshooting@gmail.com</a>.
+      </p>
     </section>
 
     <!-- LEGAL & COMPLIANCE BLOCK -->
@@ -501,6 +528,18 @@
       </p>
     </div>
   </div>
+
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('submitted') === 'true') {
+        const banner = document.getElementById('form-success-msg');
+        if (banner) {
+          banner.style.display = 'block';
+        }
+      }
+    })();
+  </script>
 
 </body>
 </html>
