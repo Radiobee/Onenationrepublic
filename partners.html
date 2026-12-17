@@ -277,8 +277,7 @@
       letter-spacing: 0.08em; text-transform: uppercase; border: none; border-radius: 4px;
       cursor: pointer; transition: all 0.25s ease; margin-top: 8px;
     }
-    .submit-btn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212, 175, 55, 0.35); }
-    .submit-btn:disabled { opacity: 0.65; cursor: not-allowed; }
+    .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212, 175, 55, 0.35); }
     .form-fallback {
       margin-top: 14px; font-size: 0.82rem; color: var(--text-muted); text-align: center; margin-bottom: 0;
     }
@@ -481,13 +480,12 @@
       <div id="form-success-msg" class="form-success-banner">
         <strong>✓ Submission Received!</strong> Your Partner Onboarding status has been sent to our administrative desk. Please watch your email (including Spam/Promotions) for your Stripe Connect invite or live Partner Hub link.
       </div>
-      <div id="form-error-msg" class="warning-banner" style="display:none; margin-top:0; margin-bottom:20px;"></div>
 
-      <form id="partner-form" action="https://api.web3forms.com/submit" method="POST">
-        <input type="hidden" name="access_key" value="710eb821-1ecf-4e15-adfe-4b38c71bf1c8" />
-        <input type="hidden" name="subject" value="50/50 Strategic Partner Portal Request" />
-        <input type="hidden" name="from_name" value="One Nation Republic Partner Portal" />
-        <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" />
+      <form id="partner-form" action="https://formsubmit.co/onenationtroubleshooting@gmail.com" method="POST">
+        <input type="hidden" name="_subject" value="50/50 Strategic Partner Portal Request" />
+        <input type="hidden" name="_template" value="table" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_next" value="https://onenationrepublic.com/partners.html?submitted=true#partner-intake" />
 
         <div class="form-group">
           <label for="partner_name">Your Name / URL Slug (e.g., onenationrepublic.com/links-[yourname].html)</label>
@@ -514,7 +512,7 @@
           <textarea id="notes" name="Notes" rows="3" placeholder="Let us know if you just finished updating your Stripe profile from Restricted to Enabled..."></textarea>
         </div>
 
-        <button type="submit" id="partner-submit-btn" class="submit-btn">Submit Partner Portal Status →</button>
+        <button type="submit" class="submit-btn">Submit Partner Portal Status →</button>
       </form>
 
       <p class="form-fallback">
@@ -541,48 +539,14 @@
 
   <script>
     (function () {
-      const form = document.getElementById('partner-form');
-      const submitBtn = document.getElementById('partner-submit-btn');
-      const successBanner = document.getElementById('form-success-msg');
-      const errorBanner = document.getElementById('form-error-msg');
-
-      if (!form) return;
-
-      form.addEventListener('submit', async function (e) {
-        e.preventDefault();
-        successBanner.style.display = 'none';
-        errorBanner.style.display = 'none';
-
-        const originalText = submitBtn.textContent;
-        submitBtn.disabled = true;
-        submitBtn.textContent = 'Sending...';
-
-        try {
-          const response = await fetch(form.action, {
-            method: 'POST',
-            body: new FormData(form)
-          });
-
-          const data = await response.json();
-
-          if (response.ok && data.success) {
-            successBanner.style.display = 'block';
-            form.reset();
-            successBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          } else {
-            errorBanner.textContent = 'Form status: ' + (data.message || 'Unable to send right now. Please email onenationtroubleshooting@gmail.com directly.');
-            errorBanner.style.display = 'block';
-            errorBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
-          }
-        } catch (err) {
-          errorBanner.textContent = 'Network error sending form. Please email onenationtroubleshooting@gmail.com directly.';
-          errorBanner.style.display = 'block';
-          errorBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
-        } finally {
-          submitBtn.disabled = false;
-          submitBtn.textContent = originalText;
+      const params = new URLSearchParams(window.location.search);
+      if (params.get('submitted') === 'true') {
+        const banner = document.getElementById('form-success-msg');
+        if (banner) {
+          banner.style.display = 'block';
+          banner.scrollIntoView({ behavior: 'smooth', block: 'center' });
         }
-      });
+      }
     })();
   </script>
 
