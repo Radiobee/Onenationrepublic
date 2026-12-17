@@ -156,6 +156,95 @@
     .foundation-callout p { color: var(--text-primary); font-size: 0.98rem; margin-bottom: 8px; }
     .foundation-callout p:last-child { margin-bottom: 0; }
 
+    /* Software Packaging Showcase */
+    .packaging-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 24px;
+      margin-top: 24px;
+      width: 100%;
+    }
+    .product-card {
+      background: var(--bg-elevated);
+      border: 1px solid var(--gold-border);
+      border-top: 2px solid var(--gold-bright);
+      border-radius: 6px;
+      padding: 22px;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.55);
+    }
+    .product-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--gold-bright);
+      box-shadow: 0 18px 40px rgba(212, 175, 55, 0.2);
+    }
+    .packaging-link {
+      display: block;
+      text-decoration: none;
+      margin-bottom: 18px;
+    }
+    .packaging-frame {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: radial-gradient(circle at 50% 45%, rgba(212, 175, 55, 0.14) 0%, rgba(4, 6, 10, 0.96) 72%);
+      border: 1px solid var(--border-subtle);
+      border-radius: 4px;
+      padding: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+    .packaging-img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      border-radius: 3px;
+      filter: drop-shadow(0 10px 22px rgba(0, 0, 0, 0.85));
+      transition: transform 0.35s ease;
+    }
+    .product-card:hover .packaging-img {
+      transform: scale(1.03);
+    }
+    .product-badge {
+      align-self: flex-start;
+      display: inline-block;
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 4px 10px;
+      border-radius: 3px;
+      background: linear-gradient(135deg, var(--gold), var(--gold-bright));
+      color: #000;
+      margin-bottom: 10px;
+    }
+    .product-card h3 {
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 1.2rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 10px;
+      letter-spacing: 0.04em;
+    }
+    .product-card p {
+      font-size: 0.93rem;
+      color: var(--text-secondary);
+      line-height: 1.6;
+      margin-bottom: 20px;
+      flex-grow: 1;
+    }
+    .product-card .btn-primary,
+    .product-card .btn-secondary {
+      width: 100%;
+      padding: 13px 18px;
+      font-size: 0.84rem;
+    }
+
     .legal-notice {
       margin: 56px 0 32px; padding: 24px; background: rgba(8, 11, 18, 0.78); backdrop-filter: blur(10px);
       border: 1px solid var(--border-subtle); border-radius: 6px; color: var(--text-muted); font-size: 0.85rem; line-height: 1.65;
@@ -173,6 +262,9 @@
     footer a:hover { color: #fff; text-decoration: underline; }
 
     /* Mobile Responsive Adjustments */
+    @media (max-width: 720px) {
+      .packaging-grid { grid-template-columns: 1fr; }
+    }
     @media (max-width: 640px) {
       .wrapper { padding: 36px 16px 64px; }
       header { padding: 16px 0 40px; margin-bottom: 36px; }
@@ -182,6 +274,7 @@
       .btn-primary, .btn-secondary { width: 100%; padding: 14px 16px; font-size: 0.84rem; }
       .vision-list li { padding: 14px; font-size: 0.92rem; }
       .foundation-callout { padding: 18px 16px; }
+      .product-card { padding: 18px; }
     }
   </style>
 </head>
@@ -226,6 +319,41 @@
       <div class="foundation-callout">
         <p><strong>Need Immediate Assistance or Used a Different Email?</strong></p>
         <p>If your Google account email differs from your Stripe checkout email, send a quick note to <a href="mailto:onenationtroubleshooting@gmail.com" style="color: var(--gold-bright); font-weight: 600;">onenationtroubleshooting@gmail.com</a> with your name and receipt so our team can manually approve your access.</p>
+      </div>
+    </section>
+
+    <!-- COMPANION SOFTWARE SUITE: ONRAP & IDAOS PACKAGING SHOWCASE -->
+    <section class="foundation-card">
+      <span class="section-label">❖ Local-First Record Protection • Companion Utilities</span>
+      <h2>Secure Your Study Vault &amp; Digital Records</h2>
+      <p>Once you download your library archives and templates, pair them with our local-first desktop utilities to hash, manifest, and timestamp your completed records directly on your own hardware.</p>
+
+      <div class="packaging-grid">
+        <!-- ONRAP v3.0 Packaging Card -->
+        <article class="product-card">
+          <a href="https://buy.stripe.com/fZufZi5DjcA52KvcaB1sQ0R" class="packaging-link" target="_blank" rel="noopener noreferrer">
+            <div class="packaging-frame">
+              <img src="ONRAP%20Product%20packaging.jpg" alt="ONRAP v3.0 Asset Security Program Product Packaging" class="packaging-img" />
+            </div>
+          </a>
+          <span class="product-badge">$20 One-Time • Cross-Platform</span>
+          <h3>ONRAP v3.0</h3>
+          <p>Standalone desktop utility for Windows, macOS, and Linux. Generate local SHA-256 file hashes and OpenTimestamps (.ots) verification proofs offline on your own machine.</p>
+          <a href="https://buy.stripe.com/fZufZi5DjcA52KvcaB1sQ0R" class="btn-secondary" target="_blank" rel="noopener noreferrer">❖ Get ONRAP v3.0 ($20) &rarr;</a>
+        </article>
+
+        <!-- IDAOS Packaging Card -->
+        <article class="product-card">
+          <a href="https://buy.stripe.com/28EaEY4zf43zbh1eiJ1sQ0Q" class="packaging-link" target="_blank" rel="noopener noreferrer">
+            <div class="packaging-frame">
+              <img src="IDAOS%20Product%20packaging.jpg" alt="IDAOS Intelligent Deployment and Asset Operating System Product Packaging" class="packaging-img" />
+            </div>
+          </a>
+          <span class="product-badge">$149 One-Time • Full Suite</span>
+          <h3>IDAOS</h3>
+          <p>Our complete local-first document and file integrity suite featuring automated drop-zone hashing, tamper-evident cryptographic manifests, and master ledger indexing.</p>
+          <a href="https://buy.stripe.com/28EaEY4zf43zbh1eiJ1sQ0Q" class="btn-primary" target="_blank" rel="noopener noreferrer">⚡ Get IDAOS Suite ($149) &rarr;</a>
+        </article>
       </div>
     </section>
 
