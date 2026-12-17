@@ -159,7 +159,7 @@
     }
     .link-desc { font-size: 0.86rem; color: var(--text-secondary); }
 
-    /* Product Packaging Showcase Grids (Replays, ONRAP & IDAOS) */
+    /* Product Packaging Showcase Cards (Solo & 2-Column Grids) */
     .software-packaging-grid {
       display: grid;
       grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -180,6 +180,7 @@
       padding: 18px 16px 20px;
       transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
       backdrop-filter: blur(12px);
+      width: 100%;
     }
     .packaging-card:hover {
       transform: translateY(-3px);
@@ -198,6 +199,15 @@
       align-items: center;
       justify-content: center;
       overflow: hidden;
+    }
+    .packaging-card.solo {
+      padding: 22px 24px 24px;
+    }
+    .packaging-card.solo .packaging-img-box {
+      max-width: 420px;
+    }
+    .packaging-card.solo .packaging-cta {
+      max-width: 420px;
     }
     .packaging-img-box img {
       width: 100%;
@@ -264,6 +274,7 @@
       .wrapper { padding: 36px 14px 60px; }
       .logo-img { width: 140px; height: 140px; }
       .link-btn { padding: 16px; }
+      .packaging-card.solo { padding: 18px 16px 20px; }
       .software-packaging-grid,
       .product-grid { grid-template-columns: 1fr; }
     }
@@ -295,19 +306,34 @@
       <a href="index.html" class="social-pill">One Nation Main Site</a>
     </div>
 
-    <!-- SECTION 1: ONE NATION REPUBLIC -->
+    <!-- SECTION 1: ONE NATION REPUBLIC (SUBSCRIPTION FIRST BY ITSELF) -->
     <div class="category-title">❖ One Nation Republic ❖</div>
     <div class="links-list">
-      <a href="https://one-nation-info.mn.co/plans/2018915?bundle_token=ca848c8a73704df2a434223dbe5d6945&utm_source=manual" class="link-btn featured" target="_blank" rel="noopener noreferrer">
-        <span class="badge">24.99 Per/Month</span>
-        <span class="link-title">One Nation Republic — $24.99 Monthly</span>
-        <span class="link-desc">Enter the Official One Nation Community &amp; Study Network</span>
+      <a href="https://one-nation-info.mn.co/plans/2018915?bundle_token=ca848c8a73704df2a434223dbe5d6945&utm_source=manual" class="packaging-card solo" target="_blank" rel="noopener noreferrer">
+        <div class="packaging-img-box">
+          <img src="subscription%20product.jpeg" alt="One Nation Republic Monthly Subscription Packaging" />
+        </div>
+        <span class="badge">$24.99 Per/Month</span>
+        <span class="packaging-title">One Nation Republic — $24.99 Monthly</span>
+        <span class="packaging-desc">Enter the Official One Nation Community &amp; Study Network</span>
+        <span class="packaging-cta">Join One Nation ($24.99/Mo) &rarr;</span>
       </a>
     </div>
 
     <!-- SECTION 2: CLASSES, REPLAYS & LIBRARIES -->
     <div class="category-title">❖ Classes, Replays &amp; Libraries ❖</div>
     <div class="links-list">
+      <!-- LAWFUL LIBRARY BY ITSELF -->
+      <a href="https://buy.stripe.com/aFa5kCeCVfKIeAk2z508g05" class="packaging-card solo" target="_blank" rel="noopener noreferrer">
+        <div class="packaging-img-box">
+          <img src="lawful%20library%20product.jpeg" alt="Lawful Library Access Product Packaging" />
+        </div>
+        <span class="badge">$75 Study Archive</span>
+        <span class="packaging-title">Lawful Library Access</span>
+        <span class="packaging-desc">Foundational Study Documents, Templates &amp; Reference Materials</span>
+        <span class="packaging-cta">Get Lawful Library ($75) &rarr;</span>
+      </a>
+
       <!-- SIDE-BY-SIDE PACKAGING SHOWCASE: TRUST CLASS ($150) & EXECUTIVE CLASS ($150) REPLAYS -->
       <div class="software-packaging-grid">
         <a href="https://buy.stripe.com/3cIbJ09iBcywak4a1x08g0h" class="packaging-card" target="_blank" rel="noopener noreferrer">
@@ -353,11 +379,6 @@
           <span class="packaging-cta">Get IDAOS Suite ($149) &rarr;</span>
         </a>
       </div>
-
-      <a href="https://buy.stripe.com/aFa5kCeCVfKIeAk2z508g05" class="link-btn" target="_blank" rel="noopener noreferrer">
-        <span class="link-title">Lawful Library Access</span>
-        <span class="link-desc">Foundational Study Documents, Templates &amp; Reference Materials</span>
-      </a>
 
       <a href="https://drive.google.com/drive/folders/1ajkRK29fSdsqTrvnzC0T_Or8dtHMGvU3?usp=drive_link" class="link-btn" target="_blank" rel="noopener noreferrer">
         <span class="link-title">Kingdome Academy — Google Drive PDF Vault</span>
