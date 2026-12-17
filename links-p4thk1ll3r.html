@@ -17,45 +17,24 @@
   <style>
     :root {
       --bg-deep: #000000;
-      --bg-surface: rgba(10, 14, 22, 0.86);
-      --bg-elevated: rgba(18, 25, 38, 0.94);
-      --border-subtle: rgba(212, 175, 55, 0.24);
+      --bg-surface: rgba(10, 14, 22, 0.88);
+      --bg-elevated: rgba(18, 25, 38, 0.95);
+      --border-subtle: rgba(212, 175, 55, 0.28);
       --gold: #d4af37;
       --gold-bright: #f9e29c;
       --gold-deep: #99741f;
-      --gold-border: rgba(212, 175, 55, 0.5);
+      --gold-border: rgba(212, 175, 55, 0.58);
       --text-primary: #f8fafc;
       --text-secondary: #cbd5e1;
       --text-muted: #94a3b8;
     }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html, body {
-      max-width: 100%;
-      overflow-x: hidden;
-      scroll-behavior: smooth;
-    }
-
-    ::selection {
-      background: var(--gold);
-      color: #000;
-    }
-
-    ::-webkit-scrollbar {
-      width: 8px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #020305;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: linear-gradient(180deg, var(--gold-deep), var(--gold), var(--gold-deep));
-      border-radius: 4px;
-    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { max-width: 100%; overflow-x: hidden; scroll-behavior: smooth; }
+    ::selection { background: var(--gold); color: #000; }
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #020305; }
+    ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, var(--gold-deep), var(--gold), var(--gold-deep)); border-radius: 4px; }
 
     body {
       background-color: var(--bg-deep);
@@ -70,282 +49,200 @@
 
     /* Dynamic Celestial Starfield */
     .bg-animation {
-      position: fixed;
-      top: 0;
-      left: 0;
-      width: 100vw;
-      height: 100vh;
-      z-index: -1;
-      background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.09) 0%, rgba(10, 15, 28, 0.45) 35%, #000000 75%);
+      position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; z-index: -1;
+      background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.1) 0%, rgba(10, 15, 28, 0.42) 35%, #000000 75%);
       overflow: hidden;
     }
-    .stars, .stars2, .stars3 {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 200%;
-      display: block;
-      background-repeat: repeat;
-    }
+    .stars, .stars2, .stars3 { position: absolute; inset: 0; width: 100%; height: 200%; display: block; background-repeat: repeat; }
     .stars {
       background-image: radial-gradient(1px 1px at 25px 50px, #fff, transparent),
                         radial-gradient(1.5px 1.5px at 50px 100px, #d4af37, transparent),
                         radial-gradient(2px 2px at 150px 150px, #fff, transparent);
-      background-size: 250px 250px;
-      opacity: 0.45;
-      animation: driftStars 90s linear infinite;
+      background-size: 250px 250px; opacity: 0.45; animation: driftStars 90s linear infinite;
     }
     .stars2 {
       background-image: radial-gradient(1.5px 1.5px at 80px 120px, #d4af37, transparent),
                         radial-gradient(1px 1px at 200px 80px, #fff, transparent);
-      background-size: 350px 350px;
-      opacity: 0.65;
-      animation: driftStars 140s linear infinite;
+      background-size: 350px 350px; opacity: 0.65; animation: driftStars 140s linear infinite;
     }
     .stars3 {
       background-image: radial-gradient(2px 2px at 50px 200px, #fff, transparent),
                         radial-gradient(1.5px 1.5px at 250px 250px, #d4af37, transparent);
-      background-size: 450px 450px;
-      opacity: 0.35;
-      animation: driftStars 200s linear infinite;
+      background-size: 450px 450px; opacity: 0.35; animation: driftStars 200s linear infinite;
     }
 
-    @keyframes driftStars {
-      from { transform: translateY(0); }
-      to { transform: translateY(-50%); }
-    }
-    @keyframes fadeUp {
-      from { opacity: 0; transform: translateY(20px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-    @keyframes rotateSlow {
-      from { transform: rotate(0deg); }
-      to { transform: rotate(360deg); }
-    }
-    @keyframes rotateReverse {
-      from { transform: rotate(360deg); }
-      to { transform: rotate(0deg); }
-    }
+    @keyframes driftStars { from { transform: translateY(0); } to { transform: translateY(-50%); } }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes rotateSlow { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes rotateReverse { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
     @keyframes pulseHalo {
-      0%, 100% { box-shadow: 0 0 40px rgba(212, 175, 55, 0.22), inset 0 0 20px rgba(212, 175, 55, 0.15); }
-      50% { box-shadow: 0 0 65px rgba(212, 175, 55, 0.45), inset 0 0 30px rgba(212, 175, 55, 0.25); }
+      0%, 100% { box-shadow: 0 0 40px rgba(212, 175, 55, 0.24), inset 0 0 20px rgba(212, 175, 55, 0.15); }
+      50% { box-shadow: 0 0 65px rgba(212, 175, 55, 0.48), inset 0 0 30px rgba(212, 175, 55, 0.25); }
     }
-    @keyframes goldShimmer {
-      0%, 100% { background-position: 0% 50%; }
-      50% { background-position: 100% 50%; }
-    }
+    @keyframes goldShimmer { 0%, 100% { background-position: 0% 50%; } 50% { background-position: 100% 50%; } }
 
-    .wrapper {
-      max-width: 780px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 56px 20px 80px;
-      position: relative;
-      z-index: 1;
-      animation: fadeUp 0.85s ease forwards;
-    }
+    .wrapper { max-width: 780px; width: 100%; margin: 0 auto; padding: 52px 20px 80px; position: relative; z-index: 1; animation: fadeUp 0.85s ease forwards; }
 
-    header {
-      text-align: center;
-      padding: 16px 0 28px;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-    }
-
+    /* Header */
+    header { text-align: center; padding: 12px 0 24px; display: flex; flex-direction: column; align-items: center; }
     .logo-frame {
-      position: relative;
-      padding: 8px;
-      border-radius: 50%;
+      position: relative; padding: 7px; border-radius: 50%;
       background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold-deep) 50%, var(--gold) 100%);
-      animation: pulseHalo 5s ease-in-out infinite;
-      margin-bottom: 28px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      animation: pulseHalo 5s ease-in-out infinite; margin-bottom: 28px; display: flex; align-items: center; justify-content: center;
     }
     .logo-frame::before {
-      content: "";
-      position: absolute;
-      inset: -12px;
-      border-radius: 50%;
-      border: 1px dashed rgba(212, 175, 55, 0.55);
-      animation: rotateSlow 45s linear infinite;
-      pointer-events: none;
+      content: ""; position: absolute; inset: -12px; border-radius: 50%;
+      border: 1px dashed rgba(212, 175, 55, 0.55); animation: rotateSlow 45s linear infinite; pointer-events: none;
     }
     .logo-frame::after {
-      content: "";
-      position: absolute;
-      inset: -22px;
-      border-radius: 50%;
-      border: 1px solid rgba(212, 175, 55, 0.18);
-      border-top-color: var(--gold);
-      border-bottom-color: var(--gold);
-      animation: rotateReverse 30s linear infinite;
-      pointer-events: none;
+      content: ""; position: absolute; inset: -22px; border-radius: 50%;
+      border: 1px solid rgba(212, 175, 55, 0.18); border-top-color: var(--gold); border-bottom-color: var(--gold);
+      animation: rotateReverse 30s linear infinite; pointer-events: none;
     }
-
-    .logo-img {
-      width: 165px;
-      height: 165px;
-      object-fit: cover;
-      border-radius: 50%;
-      border: 3px solid #000;
-      display: block;
-      position: relative;
-      z-index: 2;
-    }
+    .logo-img { width: 160px; height: 160px; object-fit: cover; border-radius: 50%; border: 3px solid #000; display: block; position: relative; z-index: 2; }
 
     .eyebrow {
-      display: inline-block;
-      font-size: 0.72rem;
-      font-weight: 600;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--gold-bright);
-      background: linear-gradient(90deg, rgba(212,175,55,0.05) 0%, rgba(212,175,55,0.18) 50%, rgba(212,175,55,0.05) 100%);
-      border: 1px solid var(--gold-border);
-      padding: 6px 16px;
-      border-radius: 2px;
-      margin-bottom: 16px;
+      display: inline-block; max-width: 100%; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
+      color: var(--gold-bright); background: linear-gradient(90deg, rgba(212,175,55,0.06) 0%, rgba(212,175,55,0.18) 50%, rgba(212,175,55,0.06) 100%);
+      border: 1px solid var(--gold-border); padding: 6px 16px; border-radius: 2px; margin-bottom: 16px; backdrop-filter: blur(8px);
     }
-
     h1 {
-      font-family: 'Cinzel', Georgia, serif;
-      font-size: clamp(1.75rem, 4.5vw, 2.6rem);
-      font-weight: 800;
-      letter-spacing: 0.07em;
+      font-family: 'Cinzel', Georgia, serif; font-size: clamp(1.85rem, 4.8vw, 2.85rem); font-weight: 800; letter-spacing: 0.08em;
       background: linear-gradient(120deg, #fff 0%, var(--gold-bright) 35%, var(--gold) 65%, #fff 100%);
-      background-size: 200% auto;
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      animation: goldShimmer 8s ease infinite;
-      margin-bottom: 10px;
+      background-size: 200% auto; -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      animation: goldShimmer 8s ease infinite; margin-bottom: 12px;
     }
+    .hero-sub { font-size: 0.98rem; color: var(--text-secondary); max-width: 560px; margin: 0 auto 24px; line-height: 1.6; }
 
-    .hero-sub {
-      color: var(--text-secondary);
-      font-size: 1rem;
-      max-width: 560px;
-      margin: 0 auto;
-    }
-
-    .social-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-      margin: 18px 0 36px;
-    }
-
+    /* Social Bar */
+    .social-bar { display: flex; justify-content: center; flex-wrap: wrap; gap: 10px; margin-bottom: 34px; width: 100%; }
     .social-pill {
-      display: inline-block;
-      padding: 9px 22px;
-      border-radius: 999px;
-      border: 1px solid var(--gold-border);
-      background: var(--bg-surface);
-      color: var(--gold-bright);
-      text-decoration: none;
-      font-family: 'Cinzel', Georgia, serif;
-      font-size: 0.8rem;
-      font-weight: 600;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      transition: all 0.25s ease;
+      display: inline-block; padding: 9px 18px; border-radius: 3px; font-family: 'Cinzel', Georgia, serif;
+      font-size: 0.76rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--gold-bright); background: var(--bg-surface);
+      border: 1px solid var(--gold-border); text-decoration: none; transition: all 0.25s ease;
     }
+    .social-pill:hover { background: var(--gold); color: #000; transform: translateY(-2px); box-shadow: 0 0 18px rgba(212, 175, 55, 0.4); }
 
-    .social-pill:hover {
-      background: var(--gold);
-      color: #000;
-      box-shadow: 0 0 20px rgba(212, 175, 55, 0.45);
-      transform: translateY(-2px);
-    }
-
+    /* Section Dividers */
     .category-title {
-      font-family: 'Cinzel', Georgia, serif;
-      font-size: 0.9rem;
-      font-weight: 700;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      color: var(--gold-bright);
-      text-align: center;
-      margin: 36px 0 18px;
-      padding-bottom: 10px;
-      border-bottom: 1px solid var(--border-subtle);
+      display: flex; align-items: center; justify-content: center; gap: 14px;
+      font-family: 'Cinzel', Georgia, serif; font-size: 0.92rem; font-weight: 700; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--gold-bright); text-align: center; margin: 38px 0 18px;
+    }
+    .category-title::before,
+    .category-title::after {
+      content: ""; flex: 1; height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-border), transparent);
     }
 
-    .links-list {
-      display: flex;
-      flex-direction: column;
+    .links-list { display: flex; flex-direction: column; gap: 16px; width: 100%; }
+
+    .badge {
+      display: inline-block; font-size: 0.66rem; font-weight: 800; text-transform: uppercase;
+      letter-spacing: 0.14em; color: #000; background: linear-gradient(135deg, var(--gold-bright), var(--gold));
+      padding: 4px 12px; border-radius: 2px; margin-bottom: 10px;
+    }
+
+    /* Product Packaging Showcase Cards (Solo & 2-Column Grids) */
+    .software-packaging-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 16px;
+      width: 100%;
     }
-
-    .link-btn {
+    .packaging-card {
       display: flex;
       flex-direction: column;
       align-items: center;
       text-align: center;
-      padding: 24px 26px;
-      border-radius: 6px;
-      background: var(--bg-surface);
-      border: 1px solid var(--border-subtle);
-      border-top: 3px solid var(--gold);
       text-decoration: none;
       color: var(--text-primary);
+      background: linear-gradient(180deg, rgba(212, 175, 55, 0.16) 0%, rgba(12, 16, 26, 0.94) 48%, rgba(8, 11, 18, 0.98) 100%);
+      border: 1px solid var(--gold-border);
+      border-top: 2px solid var(--gold-bright);
+      border-radius: 4px;
+      padding: 18px 16px 20px;
+      transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
       backdrop-filter: blur(12px);
-      box-shadow: 0 10px 28px rgba(0, 0, 0, 0.6);
-      transition: all 0.28s ease;
-      position: relative;
+      width: 100%;
     }
-
-    .link-btn.featured {
-      border-color: rgba(212, 175, 55, 0.38);
-      border-top: 3px solid var(--gold-bright);
-    }
-
-    .link-btn:hover {
-      background: var(--bg-elevated);
-      border-color: var(--gold-bright);
+    .packaging-card:hover {
       transform: translateY(-3px);
-      box-shadow: 0 14px 34px rgba(0, 0, 0, 0.75), 0 0 22px rgba(212, 175, 55, 0.22);
+      border-color: var(--gold-bright);
+      box-shadow: 0 14px 30px rgba(0, 0, 0, 0.72), 0 0 22px rgba(212, 175, 55, 0.24);
     }
-
-    .badge {
-      display: inline-block;
-      font-size: 0.7rem;
-      font-weight: 700;
-      letter-spacing: 0.15em;
-      text-transform: uppercase;
-      padding: 4px 14px;
-      border-radius: 999px;
-      background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 100%);
-      color: #000;
-      margin-bottom: 10px;
+    .packaging-img-box {
+      width: 100%;
+      aspect-ratio: 4 / 3;
+      background: radial-gradient(circle at 50% 45%, rgba(212, 175, 55, 0.14) 0%, rgba(4, 6, 10, 0.96) 75%);
+      border: 1px solid rgba(212, 175, 55, 0.25);
+      border-radius: 4px;
+      padding: 10px;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
     }
-
-    .link-title {
+    .packaging-card.solo {
+      padding: 22px 24px 24px;
+    }
+    .packaging-card.solo .packaging-img-box {
+      max-width: 420px;
+    }
+    .packaging-card.solo .packaging-cta {
+      max-width: 420px;
+    }
+    .packaging-img-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      display: block;
+      filter: drop-shadow(0 8px 18px rgba(0, 0, 0, 0.85));
+      transition: transform 0.3s ease;
+    }
+    .packaging-card:hover .packaging-img-box img {
+      transform: scale(1.03);
+    }
+    .packaging-title {
       font-family: 'Cinzel', Georgia, serif;
-      font-size: 1.12rem;
+      font-size: 1rem;
       font-weight: 700;
-      letter-spacing: 0.03em;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
       color: #ffffff;
       margin-bottom: 6px;
     }
-
-    .link-desc {
-      font-size: 0.9rem;
+    .packaging-desc {
+      font-size: 0.84rem;
       color: var(--text-secondary);
-      max-width: 600px;
+      line-height: 1.5;
+      margin-bottom: 16px;
+      flex-grow: 1;
+    }
+    .packaging-cta {
+      display: inline-block;
+      width: 100%;
+      padding: 11px 14px;
+      font-family: 'Cinzel', Georgia, serif;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-radius: 3px;
+      color: #000;
+      background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 100%);
     }
 
     /* Legal & Compliance Notice for Stripe Verification */
     .legal-notice {
       margin: 48px 0 24px;
       padding: 24px;
-      background: rgba(8, 11, 18, 0.78);
+      background: rgba(8, 11, 18, 0.82);
       backdrop-filter: blur(10px);
       border: 1px solid var(--border-subtle);
-      border-radius: 6px;
+      border-radius: 4px;
       color: var(--text-muted);
       font-size: 0.82rem;
       line-height: 1.6;
@@ -367,7 +264,7 @@
       font-size: 0.85rem;
       background: var(--bg-surface);
       backdrop-filter: blur(10px);
-      border-radius: 6px;
+      border-radius: 4px;
       padding: 24px 18px;
       margin-top: 24px;
     }
@@ -384,7 +281,8 @@
     @media (max-width: 640px) {
       .wrapper { padding: 36px 14px 60px; }
       .logo-img { width: 140px; height: 140px; }
-      .link-btn { padding: 20px 16px; }
+      .packaging-card.solo { padding: 18px 16px 20px; }
+      .software-packaging-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -410,39 +308,79 @@
       <a href="index.html" class="social-pill">One Nation Main Site</a>
     </div>
 
-    <!-- SECTION 1: ONE NATION REPUBLIC -->
+    <!-- SECTION 1: ONE NATION REPUBLIC (SUBSCRIPTION FIRST BY ITSELF) -->
     <div class="category-title">❖ One Nation Republic ❖</div>
     <div class="links-list">
-      <a href="https://one-nation-info.mn.co/plans/2018915?bundle_token=ca848c8a73704df2a434223dbe5d6945&utm_source=manual" class="link-btn featured" target="_blank" rel="noopener noreferrer">
-        <span class="badge">24.99 per/month</span>
-        <span class="link-title">One Nation Republic — $24.99 Monthly </span>
-        <span class="link-desc">Enter the Official One Nation Community &amp; Study Network</span>
+      <a href="https://one-nation-info.mn.co/plans/2018915?bundle_token=ca848c8a73704df2a434223dbe5d6945&utm_source=manual" class="packaging-card solo" target="_blank" rel="noopener noreferrer">
+        <div class="packaging-img-box">
+          <img src="subscription%20product.jpeg" alt="One Nation Republic Monthly Subscription Packaging" />
+        </div>
+        <span class="badge">$24.99 Per/Month</span>
+        <span class="packaging-title">One Nation Republic — $24.99 Monthly</span>
+        <span class="packaging-desc">Enter the Official One Nation Community &amp; Study Network</span>
+        <span class="packaging-cta">Join One Nation ($24.99/Mo) &rarr;</span>
       </a>
     </div>
 
     <!-- SECTION 2: STUDY VAULTS, SOFTWARE & SEMINAR REPLAYS -->
     <div class="category-title">❖ Study Vaults, Software &amp; Replays ❖</div>
     <div class="links-list">
-      <!-- 1. Lawful Library Access ($75 - P4thk1ll3r's Split Link) -->
-      <a href="https://buy.stripe.com/cNidRaaXDarXfxh5Md1sQ0I" class="link-btn featured" target="_blank" rel="noopener noreferrer">
+      <!-- 1. Lawful Library Access ($75 - P4thk1ll3r's Split Link) BY ITSELF -->
+      <a href="https://buy.stripe.com/7sYbJ30gUaW3f6jb58djO0r" class="packaging-card solo" target="_blank" rel="noopener noreferrer">
+        <div class="packaging-img-box">
+          <img src="lawful%20library%20product.jpeg" alt="Lawful Library Access Product Packaging" />
+        </div>
         <span class="badge">$75 Study Archive</span>
-        <span class="link-title">Lawful Library Access</span>
-        <span class="link-desc">Foundational Study Documents, Templates &amp; Reference Materials</span>
+        <span class="packaging-title">Lawful Library Access</span>
+        <span class="packaging-desc">Foundational Study Documents, Templates &amp; Reference Materials</span>
+        <span class="packaging-cta">Get Lawful Library ($75) &rarr;</span>
       </a>
 
-      <!-- 2. ONRAP v3.0 ($20 - P4thk1ll3r's Split Link) -->
-      <a href="https://buy.stripe.com/fZueVe1n3fMh4SD1vX1sQ0H" class="link-btn featured" target="_blank" rel="noopener noreferrer">
-        <span class="badge">$20 Software Access</span>
-        <span class="link-title">ONRAP v3.0 — Asset Security Program &amp; Sovereign Utility</span>
-        <span class="link-desc">Cross-Platform (Windows, Mac &amp; Linux) SHA-256 Hashing &amp; Bitcoin Anchoring</span>
-      </a>
+      <!-- 2 & 3. SIDE-BY-SIDE: ONRAP v3.0 ($20) & IDAOS ($149) - P4thk1ll3r's Split Links -->
+      <div class="software-packaging-grid">
+        <a href="https://buy.stripe.com/8x2cN7e7Kggn6zNflodjO0p" class="packaging-card" target="_blank" rel="noopener noreferrer">
+          <div class="packaging-img-box">
+            <img src="ONRAP%20Product%20packaging.jpg" alt="ONRAP v3.0 Asset Security Program Product Packaging" />
+          </div>
+          <span class="badge">$20 Software Access</span>
+          <span class="packaging-title">ONRAP v3.0 — Asset Security Program &amp; Sovereign Utility</span>
+          <span class="packaging-desc">Cross-Platform (Windows, Mac &amp; Linux) SHA-256 Hashing &amp; Bitcoin Anchoring</span>
+          <span class="packaging-cta">Get ONRAP v3.0 ($20) &rarr;</span>
+        </a>
 
-      <!-- 3. IDAOS ($149 - P4thk1ll3r's Split Link) -->
-      <a href="https://buy.stripe.com/00w5kEaXD8jP4SD4I91sQ0J" class="link-btn featured" target="_blank" rel="noopener noreferrer">
-        <span class="badge">$149 Sovereign OS</span>
-        <span class="link-title">IDAOS — Public License &amp; Sovereign Deployment Package</span>
-        <span class="link-desc">Local-First SHA-256 Hashing &amp; Bitcoin Anchoring Utility</span>
-      </a>
+        <a href="https://buy.stripe.com/8x25kF4xa6FN9LZ6OSdjO0q" class="packaging-card" target="_blank" rel="noopener noreferrer">
+          <div class="packaging-img-box">
+            <img src="IDAOS%20Product%20packaging.jpg" alt="IDAOS Public License and Sovereign Deployment Package Product Packaging" />
+          </div>
+          <span class="badge">$149 Sovereign OS</span>
+          <span class="packaging-title">IDAOS — Public License &amp; Sovereign Deployment Package</span>
+          <span class="packaging-desc">Local-First SHA-256 Hashing &amp; Bitcoin Anchoring Utility</span>
+          <span class="packaging-cta">Get IDAOS Suite ($149) &rarr;</span>
+        </a>
+      </div>
+
+      <!-- 4 & 5. SIDE-BY-SIDE: TRUST CLASS ($150) & EXECUTIVE CLASS ($150) REPLAYS -->
+      <div class="software-packaging-grid">
+        <a href="https://buy.stripe.com/3cIbJ09iBcywak4a1x08g0h" class="packaging-card" target="_blank" rel="noopener noreferrer">
+          <div class="packaging-img-box">
+            <img src="revocable%20trust%20product.jpeg" alt="Trust Class Replay Membership Product Packaging" />
+          </div>
+          <span class="badge">$150 Class Replays</span>
+          <span class="packaging-title">Trust Class Replay Membership</span>
+          <span class="packaging-desc">Full Replay Access to Private Trust Education &amp; Structuring</span>
+          <span class="packaging-cta">Get Trust Replays ($150) &rarr;</span>
+        </a>
+
+        <a href="https://donate.stripe.com/6oUbJ09iB0PO4ZK3D908g0e" class="packaging-card" target="_blank" rel="noopener noreferrer">
+          <div class="packaging-img-box">
+            <img src="executive%20product.jpeg" alt="Executive Class Replay Membership Product Packaging" />
+          </div>
+          <span class="badge">$150 Executive Series</span>
+          <span class="packaging-title">Executive Class Replay Membership</span>
+          <span class="packaging-desc">Advanced Administrative &amp; Executive Study Replays</span>
+          <span class="packaging-cta">Get Executive Replays ($150) &rarr;</span>
+        </a>
+      </div>
     </div>
 
     <!-- STRIPE UNDERWRITING & COMPLIANCE BLOCK -->
