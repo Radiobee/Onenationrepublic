@@ -268,7 +268,8 @@
       letter-spacing: 0.08em; text-transform: uppercase; border: none; border-radius: 4px;
       cursor: pointer; transition: all 0.25s ease; margin-top: 8px;
     }
-    .submit-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212, 175, 55, 0.35); }
+    .submit-btn:hover:not(:disabled) { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(212, 175, 55, 0.35); }
+    .submit-btn:disabled { opacity: 0.65; cursor: not-allowed; }
     .form-fallback {
       margin-top: 14px; font-size: 0.82rem; color: var(--text-muted); text-align: center; margin-bottom: 0;
     }
@@ -352,7 +353,7 @@
       </div>
 
       <div class="rollout-banner">
-        <strong>⚡ 30-Day Rollout Notice ($20/Mo Community Membership Splits):</strong> Your 50/50 automated Stripe splits for the <strong>Lawful Library ($75)</strong>, <strong>ONRAP v3.0 ($20)</strong>, and <strong>IDAOS ($149)</strong> activate immediately upon launch. Automated 50/50 split links for the $20/Month Community Membership are currently in backend development and scheduled to roll out within the next 30 days.
+        <strong>⚡ Rollout Notice ($24.99/Mo Community Membership Splits):</strong> Your 50/50 automated Stripe splits for the <strong>Lawful Library ($75)</strong>, <strong>ONRAP v3.0 ($20)</strong>, and <strong>IDAOS ($149)</strong> activate immediately upon launch. Automated 50/50 split links for the $24.99/Month Community Membership are in backend development and will be added once active.
       </div>
     </section>
 
@@ -410,7 +411,7 @@
     <section id="onboarding-steps" class="card">
       <span class="section-label">❖ Technical Protocol</span>
       <h2>4-Step Partner Onboarding Flow</h2>
-      <p><strong>Important Technical Note:</strong> Stripe cannot split payments when traffic is sent to someone else's Linktree or checkout link. To receive automated 50/50 payouts, you must promote your own dedicated Partner Hub URL containing your unique Stripe split links.</p>
+      <p><strong>Important Technical Note:</strong> Stripe cannot split payments when traffic is sent to someone else's Linktree or checkout link. To receive automated 50/50 payouts, you must promote your own dedicated Partner Hub URL (or your assigned direct checkout links) containing your unique Stripe split links.</p>
 
       <ul class="steps-list">
         <li class="step-item">
@@ -440,11 +441,10 @@
 
       <ul class="lineup-list">
         <li><strong>1. One Nation Main Site Return Button:</strong> Direct top navigation back to <a href="index.html" style="color: var(--gold-bright); text-decoration: none;">onenationrepublic.com</a>.</li>
-        <li><strong>2. One Nation Republic Membership ($20/Mo • 30-Day Free Trial):</strong> Official community entry plan (50/50 partner splits rolling out within 30 days).</li>
+        <li><strong>2. One Nation Republic Membership ($24.99/Mo):</strong> Official community entry plan.</li>
         <li><strong>3. Lawful Library Access ($75 Study Archive):</strong> Wired directly to your <strong>50/50 Stripe Split Link</strong>.</li>
         <li><strong>4. ONRAP v3.0 ($20 Software Access):</strong> Wired directly to your <strong>50/50 Stripe Split Link</strong>.</li>
         <li><strong>5. IDAOS Public License ($149 Local-First OS):</strong> Wired directly to your <strong>50/50 Stripe Split Link</strong>.</li>
-        <li><strong>6. Official Seminars &amp; Class Replays:</strong> Complete directory access to the Trust Class Replay &amp; Executive Class Replay Memberships.</li>
       </ul>
     </section>
 
@@ -472,12 +472,13 @@
       <div id="form-success-msg" class="form-success-banner">
         <strong>✓ Submission Received!</strong> Your Partner Onboarding status has been sent to our administrative desk. Please watch your email (including Spam/Promotions) for your Stripe Connect invite or live Partner Hub link.
       </div>
+      <div id="form-error-msg" class="warning-banner" style="display:none; margin-top:0; margin-bottom:20px;"></div>
 
-      <form action="https://formsubmit.co/onenationtroubleshooting@gmail.com" method="POST">
+      <form id="partner-form" action="https://formsubmit.co/ajax/onenationtroubleshooting@gmail.com" method="POST">
         <input type="hidden" name="_subject" value="50/50 Strategic Partner Portal Request" />
         <input type="hidden" name="_template" value="table" />
-        <input type="hidden" name="_next" value="https://onenationrepublic.com/partners.html?submitted=true#partner-intake" />
-        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
+        <input type="hidden" name="_captcha" value="false" />
+        <input type="hidden" name="_url" value="https://onenationrepublic.com/partners.html" />
 
         <div class="form-group">
           <label for="partner_name">Your Name / URL Slug (e.g., onenationrepublic.com/links-[yourname].html)</label>
@@ -504,7 +505,7 @@
           <textarea id="notes" name="Notes" rows="3" placeholder="Let us know if you just finished updating your Stripe profile from Restricted to Enabled..."></textarea>
         </div>
 
-        <button type="submit" class="submit-btn">Submit Partner Portal Status →</button>
+        <button type="submit" id="partner-submit-btn" class="submit-btn">Submit Partner Portal Status →</button>
       </form>
 
       <p class="form-fallback">
@@ -516,7 +517,7 @@
     <section class="legal-notice">
       <h3>❖ Independent Strategic Partner &amp; Compliance Notice</h3>
       <p><strong>Independent Contractor Relationship:</strong> Participants in the One Nation Republic Strategic Partner Program operate strictly as independent third-party promoters and are not employees, corporate officers, or legal representatives of One Nation Republic LLC.</p>
-      <p><strong>Centralized Underwriting &amp; Refund Policy:</strong> All partner portals hosted on onenationrepublic.com are governed by One Nation Republic LLC's mandatory compliance terms. All digital software packages (IDAOS and ONRAP) and study library materials are provided strictly <strong>AS-IS</strong> with zero technical support — <strong>ALL SALES ARE FINAL — STRICTLY NO REFUNDS.</strong></p>
+      <p><strong>Digital Products &amp; Software Policy:</strong> All partner portals hosted on onenationrepublic.com are governed by One Nation Republic LLC's terms. All digital software packages (including IDAOS and ONRAP) and study library materials are provided for private educational and recordkeeping use. Digital downloads are final once accessed; contact support if you need assistance getting in.</p>
       <p style="margin-bottom:0;"><strong>Administrative Support:</strong> For partner onboarding, Stripe Connect verification, or billing inquiries, contact <a href="mailto:onenationtroubleshooting@gmail.com">onenationtroubleshooting@gmail.com</a>.</p>
     </section>
 
@@ -531,13 +532,53 @@
 
   <script>
     (function () {
-      const params = new URLSearchParams(window.location.search);
-      if (params.get('submitted') === 'true') {
-        const banner = document.getElementById('form-success-msg');
-        if (banner) {
-          banner.style.display = 'block';
+      const form = document.getElementById('partner-form');
+      const submitBtn = document.getElementById('partner-submit-btn');
+      const successBanner = document.getElementById('form-success-msg');
+      const errorBanner = document.getElementById('form-error-msg');
+
+      if (!form) return;
+
+      form.addEventListener('submit', async function (e) {
+        e.preventDefault();
+        successBanner.style.display = 'none';
+        errorBanner.style.display = 'none';
+
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = 'Sending...';
+
+        try {
+          const payload = Object.fromEntries(new FormData(form).entries());
+          const response = await fetch(form.action, {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify(payload)
+          });
+
+          const data = await response.json();
+
+          if (response.ok && (data.success === true || data.success === 'true')) {
+            successBanner.style.display = 'block';
+            form.reset();
+            successBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          } else {
+            errorBanner.textContent = 'Form status: ' + (data.message || 'Unable to send right now. Please email onenationtroubleshooting@gmail.com directly.');
+            errorBanner.style.display = 'block';
+            errorBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        } catch (err) {
+          errorBanner.textContent = 'Network error sending form. Please email onenationtroubleshooting@gmail.com directly.';
+          errorBanner.style.display = 'block';
+          errorBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } finally {
+          submitBtn.disabled = false;
+          submitBtn.textContent = originalText;
         }
-      }
+      });
     })();
   </script>
 
