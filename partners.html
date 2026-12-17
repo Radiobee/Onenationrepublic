@@ -262,6 +262,15 @@
     }
     select option { background-color: #0a0e16; color: #f8fafc; }
     input:focus, select:focus, textarea:focus { outline: none; border-color: var(--gold); }
+    input:-webkit-autofill,
+    input:-webkit-autofill:hover,
+    input:-webkit-autofill:focus,
+    textarea:-webkit-autofill,
+    select:-webkit-autofill {
+      -webkit-box-shadow: 0 0 0 1000px #06090f inset !important;
+      -webkit-text-fill-color: #ffffff !important;
+      caret-color: #ffffff;
+    }
     .submit-btn {
       width: 100%; padding: 16px; background: linear-gradient(135deg, var(--gold-bright) 0%, var(--gold) 50%, var(--gold-deep) 100%);
       color: #000; font-family: 'Cinzel', Georgia, serif; font-weight: 800; font-size: 1rem;
@@ -474,11 +483,11 @@
       </div>
       <div id="form-error-msg" class="warning-banner" style="display:none; margin-top:0; margin-bottom:20px;"></div>
 
-      <form id="partner-form" action="https://formsubmit.co/ajax/onenationtroubleshooting@gmail.com" method="POST">
-        <input type="hidden" name="_subject" value="50/50 Strategic Partner Portal Request" />
-        <input type="hidden" name="_template" value="table" />
-        <input type="hidden" name="_captcha" value="false" />
-        <input type="hidden" name="_url" value="https://onenationrepublic.com/partners.html" />
+      <form id="partner-form" action="https://api.web3forms.com/submit" method="POST">
+        <input type="hidden" name="access_key" value="710eb821-1ecf-4e15-adfe-4b38c71bf1c8" />
+        <input type="hidden" name="subject" value="50/50 Strategic Partner Portal Request" />
+        <input type="hidden" name="from_name" value="One Nation Republic Partner Portal" />
+        <input type="checkbox" name="botcheck" style="display:none;" tabindex="-1" />
 
         <div class="form-group">
           <label for="partner_name">Your Name / URL Slug (e.g., onenationrepublic.com/links-[yourname].html)</label>
@@ -549,19 +558,14 @@
         submitBtn.textContent = 'Sending...';
 
         try {
-          const payload = Object.fromEntries(new FormData(form).entries());
           const response = await fetch(form.action, {
             method: 'POST',
-            headers: {
-              'Content-Type': 'application/json',
-              'Accept': 'application/json'
-            },
-            body: JSON.stringify(payload)
+            body: new FormData(form)
           });
 
           const data = await response.json();
 
-          if (response.ok && (data.success === true || data.success === 'true')) {
+          if (response.ok && data.success) {
             successBanner.style.display = 'block';
             form.reset();
             successBanner.scrollIntoView({ behavior: 'smooth', block: 'center' });
