@@ -28,6 +28,7 @@
       --text-secondary: #cbd5e1;
       --text-muted: #94a3b8;
     }
+
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { max-width: 100%; overflow-x: hidden; }
     ::selection { background: var(--gold); color: #000; }
@@ -118,18 +119,24 @@
     }
     .social-pill:hover { background: var(--gold); color: #000; transform: translateY(-2px); }
 
-    /* Category Headers & Link Buttons */
+    /* Category Headers & Showcase Cards */
     .category-title {
       font-family: 'Cinzel', Georgia, serif; font-size: 1.05rem; font-weight: 700; letter-spacing: 0.14em;
       text-transform: uppercase; color: var(--gold-bright); text-align: center; margin: 38px 0 18px;
       padding-bottom: 10px; border-bottom: 1px solid var(--border-subtle);
     }
-    .links-list { display: flex; flex-direction: column; gap: 14px; }
+    .links-list { display: flex; flex-direction: column; gap: 16px; }
+    .product-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+      margin-top: 16px;
+    }
     .link-btn {
       display: flex; flex-direction: column; align-items: center; text-align: center;
-      padding: 20px 24px; background: var(--bg-surface); backdrop-filter: blur(12px);
-      border: 1px solid var(--border-subtle); border-radius: 6px; text-decoration: none;
-      color: var(--text-primary); transition: all 0.28s ease; position: relative; width: 100%;
+      padding: 22px 24px; background: var(--bg-surface); backdrop-filter: blur(12px);
+      border: 1px solid var(--border-subtle); border-radius: 8px; text-decoration: none;
+      color: var(--text-primary); transition: all 0.28s ease; position: relative; width: 100%; height: 100%;
     }
     .link-btn:hover {
       border-color: var(--gold-bright); background: var(--bg-elevated);
@@ -139,14 +146,30 @@
       border: 1px solid var(--gold-border); border-top: 3px solid var(--gold);
       background: linear-gradient(160deg, rgba(20, 28, 44, 0.92) 0%, rgba(10, 14, 22, 0.95) 100%);
     }
+    .product-img {
+      width: 100%;
+      max-width: 340px;
+      max-height: 240px;
+      object-fit: contain;
+      background: rgba(4, 6, 10, 0.9);
+      border-radius: 6px;
+      border: 1px solid var(--border-subtle);
+      margin-bottom: 16px;
+      display: block;
+      box-shadow: 0 8px 22px rgba(0, 0, 0, 0.6);
+    }
+    .product-grid .product-img {
+      max-width: 100%;
+      height: 210px;
+    }
     .badge {
       display: inline-block; font-size: 0.68rem; font-weight: 700; text-transform: uppercase;
       letter-spacing: 0.16em; color: #000; background: linear-gradient(135deg, var(--gold-bright), var(--gold));
-      padding: 3px 12px; border-radius: 999px; margin-bottom: 8px;
+      padding: 4px 13px; border-radius: 999px; margin-bottom: 10px;
     }
     .link-title {
       font-family: 'Cinzel', Georgia, serif; font-size: 1.06rem; font-weight: 700;
-      color: var(--text-primary); margin-bottom: 4px; letter-spacing: 0.03em;
+      color: var(--text-primary); margin-bottom: 6px; letter-spacing: 0.03em;
     }
     .link-desc { font-size: 0.88rem; color: var(--text-secondary); }
 
@@ -170,7 +193,8 @@
     @media (max-width: 640px) {
       .wrapper { padding: 36px 14px 60px; }
       .logo-img { width: 140px; height: 140px; }
-      .link-btn { padding: 16px; }
+      .product-grid { grid-template-columns: 1fr; }
+      .link-btn { padding: 18px 16px; }
     }
   </style>
 </head>
@@ -199,38 +223,45 @@
       <a href="index.html" class="social-pill">One Nation Main Site</a>
     </div>
 
-     <!-- SECTION 1: ONE NATION REPUBLIC -->
+    <!-- SECTION 1: ONE NATION REPUBLIC -->
     <div class="category-title">❖ One Nation Republic ❖</div>
     <div class="links-list">
       <a href="https://one-nation-info.mn.co/plans/2018915?bundle_token=ca848c8a73704df2a434223dbe5d6945&utm_source=manual" class="link-btn featured" target="_blank" rel="noopener noreferrer">
-        <span class="badge">24.99 per/month</span>
-        <span class="link-title">One Nation Republic — $24.99 Monthly </span>
+        <img src="subscription%20product.jpeg" alt="One Nation Republic Monthly Membership" class="product-img" />
+        <span class="badge">$24.99 / Month</span>
+        <span class="link-title">One Nation Republic — $24.99 Monthly</span>
         <span class="link-desc">Enter the Official One Nation Community &amp; Study Network</span>
       </a>
     </div>
 
     <!-- SECTION 2: EXCLUSIVE 697 ROOTS SPLIT SOFTWARE & VAULTS -->
-    <div class="category-title">❖ Local-First Software &amp; Study Vaults ❖</div>
+    <div class="category-title">❖ Study Vaults &amp; Local-First Software ❖</div>
     <div class="links-list">
-      <!-- IDAOS Link (697 Roots Split) -->
-      <a href="https://buy.stripe.com/5kQdRac1Hbw1fxhcaB1sQ0n" class="link-btn featured" target="_blank" rel="noopener noreferrer">
-        <span class="badge">$149 Local-First OS</span>
-        <span class="link-title">IDAOS — Public License &amp; Local-First Deployment Package</span>
-        <span class="link-desc">Local-First SHA-256 Hashing &amp; Bitcoin Anchoring Utility</span>
-      </a>
-
-      <!-- ONRAP Link (697 Roots Split) -->
-      <a href="https://buy.stripe.com/3cI5kEc1H1Vr98T6Qh1sQ0m" class="link-btn featured" target="_blank" rel="noopener noreferrer">
-        <span class="badge">$20 Software Access</span>
-        <span class="link-title">ONRAP v3.0 — Asset Security Program &amp; Local-First Utility</span>
-        <span class="link-desc">Cross-Platform (Windows, Mac &amp; Linux) SHA-256 Hashing &amp; Bitcoin Anchoring</span>
-      </a>
-
-      <!-- Library Link (697 Roots Split) -->
+      <!-- Solo Top Card: Library Link (697 Roots Split) -->
       <a href="https://buy.stripe.com/fZudRaghXarXbh10rT1sQ0o" class="link-btn featured" target="_blank" rel="noopener noreferrer">
+        <img src="lawful%20library%20product.jpeg" alt="Lawful Library Access" class="product-img" />
         <span class="badge">$75 Study Archive</span>
         <span class="link-title">Lawful Library Access</span>
         <span class="link-desc">Foundational Study Documents, Templates &amp; Reference Materials</span>
+      </a>
+    </div>
+
+    <!-- Side-by-Side Grid: ONRAP & IDAOS (697 Roots Split) -->
+    <div class="product-grid">
+      <!-- ONRAP Link -->
+      <a href="https://buy.stripe.com/3cI5kEc1H1Vr98T6Qh1sQ0m" class="link-btn featured" target="_blank" rel="noopener noreferrer">
+        <img src="ONRAP%20Product%20packaging.jpg" alt="ONRAP v3.0 Asset Security Program" class="product-img" />
+        <span class="badge">$20 Software Access</span>
+        <span class="link-title">ONRAP v3.0 — Asset Security Program</span>
+        <span class="link-desc">Cross-Platform (Windows, Mac &amp; Linux) SHA-256 Hashing &amp; Bitcoin Anchoring</span>
+      </a>
+
+      <!-- IDAOS Link -->
+      <a href="https://buy.stripe.com/5kQdRac1Hbw1fxhcaB1sQ0n" class="link-btn featured" target="_blank" rel="noopener noreferrer">
+        <img src="IDAOS%20Product%20packaging.jpg" alt="IDAOS Local-First Deployment Package" class="product-img" />
+        <span class="badge">$149 Local-First OS</span>
+        <span class="link-title">IDAOS — Public License &amp; Deployment</span>
+        <span class="link-desc">Local-First SHA-256 Hashing &amp; Bitcoin Anchoring Utility</span>
       </a>
     </div>
 
