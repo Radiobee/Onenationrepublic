@@ -95,7 +95,12 @@
       border: 1px solid rgba(212, 175, 55, 0.18); border-top-color: var(--gold); border-bottom-color: var(--gold);
       animation: rotateReverse 30s linear infinite; pointer-events: none;
     }
-    .logo-img { width: 165px; height: 165px; object-fit: cover; border-radius: 50%; border: 3px solid #000; display: block; position: relative; z-index: 2; }
+    .logo-img {
+      width: 165px; height: 165px; object-fit: cover; border-radius: 50%; border: 3px solid #000;
+      display: block; position: relative; z-index: 2;
+      animation: rotateSlow 25s linear infinite;
+    }
+    .logo-frame:hover .logo-img { animation-play-state: paused; }
 
     .eyebrow {
       display: inline-block; max-width: 100%; font-size: 0.72rem; font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
