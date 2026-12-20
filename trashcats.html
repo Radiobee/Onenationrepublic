@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Trash Cat Chronicles: Book 2 | FREE COPY — From Mullins to Motor City</title>
-  <meta name="description" content="Grab your FREE copy of The Trash Cat Chronicles: Book 2 — From Mullins to Motor City: The Panther of the Hood. Download the PDF on the house & Feed the Trashcats!" />
-  <meta property="og:title" content="The Trash Cat Chronicles: Book 2 | FREE COPY" />
-  <meta property="og:description" content="From Mullins to Motor City: The Panther of the Hood. Download or read Book 2 completely FREE — on the house!" />
+  <title>The Trash Cat Chronicles: Book 2 | FREE BOOK & COMIC — From Mullins to Motor City</title>
+  <meta name="description" content="Grab your FREE copy of The Trash Cat Chronicles: Book 2 — From Mullins to Motor City: The Panther of the Hood, plus the FREE Official Book 2 Comic PDF! Download on the house & Feed the Trashcats!" />
+  <meta property="og:title" content="The Trash Cat Chronicles: Book 2 | FREE BOOK & COMIC" />
+  <meta property="og:description" content="From Mullins to Motor City: The Panther of the Hood. Download or read Book 2 AND the Official Comic PDF completely FREE — on the house!" />
   <meta property="og:image" content="https://onenationrepublic.com/Trash%20Cats%20book%202%20cover.jpeg" />
   <meta property="og:url" content="https://onenationrepublic.com/trashcat.html" />
   <meta property="og:type" content="website" />
@@ -237,6 +237,91 @@
       position: relative;
     }
 
+    /* Bonus Comic Drop Panel Variant */
+    .comic-bonus-panel {
+      background:
+        radial-gradient(circle at 90% 10%, rgba(224, 90, 30, 0.2) 0%, transparent 45%),
+        radial-gradient(circle at 10% 90%, rgba(56, 232, 255, 0.16) 0%, transparent 45%),
+        var(--alley-card);
+      border: 3px solid #000;
+      box-shadow:
+        0 0 0 2px rgba(240, 180, 41, 0.55),
+        8px 8px 0 #000,
+        0 18px 40px rgba(0, 0, 0, 0.85);
+      border-radius: 8px;
+      padding: 30px 24px 32px;
+      margin-bottom: 30px;
+      position: relative;
+      text-align: center;
+    }
+
+    .comic-bonus-stamp {
+      display: inline-block;
+      background: var(--sunset-orange);
+      color: #fff;
+      font-family: 'Bangers', sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.09em;
+      padding: 5px 16px;
+      border: 3px solid #000;
+      box-shadow: 4px 4px 0 #000;
+      transform: rotate(-2deg);
+      margin-bottom: 14px;
+    }
+
+    .comic-bonus-panel h2 {
+      font-family: 'Bangers', sans-serif;
+      font-size: clamp(1.9rem, 5vw, 2.75rem);
+      letter-spacing: 0.05em;
+      color: var(--rust-gold);
+      -webkit-text-stroke: 1.2px #000;
+      text-shadow: 4px 4px 0 #000;
+      line-height: 1.06;
+      margin-bottom: 12px;
+    }
+
+    .comic-bonus-panel p {
+      color: var(--text-secondary);
+      font-size: 0.98rem;
+      max-width: 640px;
+      margin: 0 auto 14px;
+    }
+
+    .comic-bonus-panel p strong {
+      color: #fff;
+    }
+
+    .bonus-btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      max-width: 620px;
+      margin: 18px auto 0;
+    }
+
+    .btn-comic-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      width: 100%;
+      padding: 15px 20px;
+      background: linear-gradient(135deg, #ffe066 0%, var(--rust-gold) 55%, var(--sunset-orange) 100%);
+      color: #000;
+      font-family: 'Bangers', sans-serif;
+      font-size: 1.4rem;
+      letter-spacing: 0.07em;
+      text-decoration: none;
+      border: 3px solid #000;
+      border-radius: 6px;
+      box-shadow: 5px 5px 0 #000, 0 0 22px rgba(240, 180, 41, 0.35);
+      transition: all 0.2s ease;
+    }
+    .btn-comic-primary:hover {
+      transform: translate(-2px, -3px);
+      box-shadow: 7px 8px 0 #000, 0 0 32px rgba(240, 180, 41, 0.65);
+    }
+
     .book-grid {
       display: grid;
       grid-template-columns: minmax(220px, 310px) 1fr;
@@ -332,6 +417,10 @@
       flex-wrap: wrap;
       gap: 8px;
       margin: 14px 0 22px;
+    }
+    .crew-tags.centered {
+      justify-content: center;
+      margin: 14px 0 18px;
     }
     .crew-tag {
       font-size: 0.76rem;
@@ -557,10 +646,11 @@
       .crew-tags { justify-content: center; }
       .cover-frame { max-width: 280px; }
       .free-stamp { right: -8px; top: -12px; font-size: 1.1rem; }
+      .bonus-btn-row { grid-template-columns: 1fr; }
     }
     @media (max-width: 520px) {
       .wrapper { padding: 24px 12px 56px; }
-      .comic-panel, .tip-card { padding: 22px 16px; }
+      .comic-panel, .comic-bonus-panel, .tip-card { padding: 22px 16px; }
       .steel-plaque { padding: 10px 24px; }
       .cashapp-btn { width: 100%; font-size: 1.35rem; padding: 15px 18px; }
     }
@@ -576,6 +666,7 @@
     <!-- TOP STREET NAV -->
     <nav class="top-nav">
       <a href="#free-book" class="street-pill">📖 Grab Book 2 (Free)</a>
+      <a href="#free-comic" class="street-pill">💥 Free Comic PDF</a>
       <a href="#feed-the-trashcats" class="street-pill">🍗 Feed The Trashcats</a>
       <a href="links.html" class="street-pill">❖ Official Links</a>
       <a href="index.html" class="street-pill">🏛 One Nation Main</a>
@@ -641,20 +732,48 @@
       </div>
     </section>
 
+    <!-- SECTION 1B: BONUS FREE COMIC PDF DROP -->
+    <section id="free-comic" class="comic-bonus-panel">
+      <span class="comic-bonus-stamp">💥 BONUS FREE DROP • FULL COLOR COMIC! 💥</span>
+      <h2>THE TRASH CATS 2 — OFFICIAL COMIC (PDF)</h2>
+      <p>
+        Want the Motor City chaos in full illustrated glory? Grab the <strong>Trash Cats 2 Comic</strong> completely <strong>FREE</strong>—read it straight in your browser or download the full high-res PDF to keep.
+      </p>
+
+      <div class="crew-tags centered">
+        <span class="crew-tag gold">🎨 Full-Color Comic Edition</span>
+        <span class="crew-tag green">🐾 100% Free Download</span>
+        <span class="crew-tag cyan">📱 Mobile &amp; Desktop Ready</span>
+      </div>
+
+      <div class="bonus-btn-row">
+        <a href="https://drive.google.com/file/d/1ZjDB0K38VxiUUAp9J_sCT4KrqhDfbghs/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-comic-primary" id="readComicBtn">
+          📖 READ COMIC IN BROWSER
+        </a>
+        <a href="https://drive.google.com/uc?export=download&id=1ZjDB0K38VxiUUAp9J_sCT4KrqhDfbghs" target="_blank" rel="noopener noreferrer" class="btn-read" id="downloadComicBtn">
+          ⬇ DOWNLOAD COMIC PDF (~80 MB)
+        </a>
+      </div>
+
+      <p class="file-note">
+        File: <strong>Trash Cats 2 Comic.pdf</strong> &nbsp;•&nbsp; Hosted on Google Drive (if prompted on download, click <em>"Download anyway"</em>).
+      </p>
+    </section>
+
     <!-- ELECTRIC CALICO SHARE CALLOUT -->
     <div class="zap-note">
-      <p>⚡ <strong>SPREAD THE CHAOS:</strong> Loved the book? Send <strong>onenationrepublic.com/trashcat.html</strong> to a friend so they can grab their own free copy too!</p>
+      <p>⚡ <strong>SPREAD THE CHAOS:</strong> Loved the book &amp; comic? Send <strong>onenationrepublic.com/trashcat.html</strong> to a friend so they can grab both free downloads too!</p>
     </div>
 
     <!-- SECTION 2: FEED THE TRASHCATS CASH APP DONATION BLOCK ($Radiobee999) -->
     <section id="feed-the-trashcats" class="tip-card">
-      <span class="tip-badge">🗑️ Free Book • 100% Optional Tip Jar 🐾</span>
+      <span class="tip-badge">🗑️ Free Book &amp; Comic • 100% Optional Tip Jar 🐾</span>
       <h2>FEED THE TRASHCATS! 🐈‍⬛🍗</h2>
       <p style="max-width: 650px; margin: 0 auto 12px; color: var(--text-primary); font-size: 1.04rem;">
-        <strong>The Trash Cat Chronicles: Book 2</strong> is hosted here completely <strong>on the house</strong> for anyone who wants to read it—from Mullins to Motor City.
+        <strong>The Trash Cat Chronicles: Book 2</strong> and the <strong>Official Comic</strong> are hosted here completely <strong>on the house</strong> for anyone who wants them—from Mullins to Motor City.
       </p>
       <p style="max-width: 650px; margin: 0 auto 14px; color: var(--text-secondary);">
-        You never owe a dime to grab the book—but if the Trash Cats gave you a laugh and you want to help <strong>Feed the Trashcats</strong> (toss in a bag of kibble, some alley snacks, a coffee, or an energy drink for the next chapter), you can drop a thank-you straight into Cash App below!
+        You never owe a dime to grab the book or comic—but if the Trash Cats gave you a laugh and you want to help <strong>Feed the Trashcats</strong> (toss in a bag of kibble, some alley snacks, a coffee, or an energy drink for the next chapter), you can drop a thank-you straight into Cash App below!
       </p>
 
       <div class="snack-menu">
@@ -736,7 +855,7 @@
       animateBg();
 
       // 2. Interactive Trashcat Snack & Zap Burst
-      const emojis = ['🍗', '🐟', '🐾', '⚡', '💸', '🐈‍⬛', '🗑️'];
+      const emojis = ['🍗', '🐟', '🐾', '⚡', '💸', '🐈‍⬛', '🗑️', '💥'];
       function burstFromElement(el, count) {
         const rect = el.getBoundingClientRect();
         const cx = rect.left + rect.width / 2;
@@ -766,6 +885,8 @@
       const feedBtn = document.getElementById('feedTrashcatsBtn');
       const coverCard = document.getElementById('bookCoverCard');
       const downloadBtn = document.getElementById('downloadBookBtn');
+      const readComicBtn = document.getElementById('readComicBtn');
+      const downloadComicBtn = document.getElementById('downloadComicBtn');
 
       if (feedBtn) {
         feedBtn.addEventListener('mouseenter', () => burstFromElement(feedBtn, 10));
@@ -776,6 +897,12 @@
       }
       if (downloadBtn) {
         downloadBtn.addEventListener('click', () => burstFromElement(downloadBtn, 12));
+      }
+      if (readComicBtn) {
+        readComicBtn.addEventListener('click', () => burstFromElement(readComicBtn, 12));
+      }
+      if (downloadComicBtn) {
+        downloadComicBtn.addEventListener('click', () => burstFromElement(downloadComicBtn, 12));
       }
     })();
   </script>
