@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Trash Cat Chronicles HQ | FREE Book 1, Book 2 &amp; Official Comic</title>
-  <meta name="description" content="Official home of The Trash Cat Chronicles! Grab Book 1 (From Wyoming to the White Mountains), Book 2 (From Mullins to Motor City), and the Official Full-Color Comic PDF — 100% FREE on the house!" />
-  <meta property="og:title" content="The Trash Cat Chronicles HQ | FREE Book 1, Book 2 &amp; Comic" />
-  <meta property="og:description" content="From Wyoming to the White Mountains to Motor City. Download or read Book 1, Book 2, and the Official Comic PDF completely FREE — on the house!" />
+  <title>The Trash Cat Chronicles HQ | FREE Book 1, Book 2 &amp; Official Comics</title>
+  <meta name="description" content="Official home of The Trash Cat Chronicles! Grab Book 1 (From Wyoming to the White Mountains), Book 2 (From Mullins to Motor City), and the Official Full-Color Comic PDFs (Comic 1 &amp; Comic 2) — 100% FREE on the house!" />
+  <meta property="og:title" content="The Trash Cat Chronicles HQ | FREE Book 1, Book 2 &amp; Official Comics" />
+  <meta property="og:description" content="From Wyoming to the White Mountains to Motor City. Download or read Book 1, Book 2, and Official Comics 1 &amp; 2 completely FREE — on the house!" />
   <meta property="og:image" content="https://onenationrepublic.com/trashcats%20book%201%20cover.jpeg" />
   <meta property="og:url" content="https://onenationrepublic.com/trashcat.html" />
   <meta property="og:type" content="website" />
@@ -874,7 +874,7 @@
 
     .file-note { margin-top: 12px; font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0; }
 
-    /* Bonus Comic Drop */
+    /* Bonus Comic Drop (Comic 1 & Comic 2 Grid) */
     .comic-bonus-body {
       background:
         radial-gradient(circle at 90% 10%, rgba(255, 90, 31, 0.22) 0%, transparent 45%),
@@ -894,9 +894,78 @@
       transform: rotate(-2deg);
       margin-bottom: 14px;
     }
-    .comic-bonus-body p { color: var(--text-secondary); font-size: 0.98rem; max-width: 660px; margin: 0 auto 14px; }
-    .comic-bonus-body p strong { color: #fff; }
-    .bonus-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 620px; margin: 18px auto 0; }
+    .comic-bonus-body > p { color: var(--text-secondary); font-size: 0.96rem; max-width: 680px; margin: 0 auto 14px; }
+    .comic-bonus-body > p strong { color: #fff; }
+    .comic-drop-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 18px;
+      margin-top: 18px;
+      text-align: left;
+    }
+    .comic-drop-card {
+      background: linear-gradient(160deg, #161c28 0%, #0c1017 100%);
+      border: 3px solid #000;
+      border-radius: 8px;
+      padding: 20px 18px;
+      box-shadow: 5px 5px 0 #000;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      position: relative;
+    }
+    .comic-drop-card.featured-new {
+      outline: 1.5px solid rgba(78, 240, 40, 0.55);
+      box-shadow: 0 0 22px rgba(78, 240, 40, 0.18), 5px 5px 0 #000;
+    }
+    .comic-issue-badge {
+      display: inline-block;
+      align-self: flex-start;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      font-weight: 800;
+      padding: 3px 9px;
+      border-radius: 4px;
+      border: 1.5px solid #000;
+      background: var(--toxic-green);
+      color: #000;
+      box-shadow: 2px 2px 0 #000;
+    }
+    .comic-issue-badge.badge-gold {
+      background: var(--rust-gold);
+    }
+    .comic-drop-card h3 {
+      font-family: 'Bangers', sans-serif;
+      font-size: 1.65rem;
+      letter-spacing: 0.05em;
+      color: var(--rust-gold);
+      -webkit-text-stroke: 0.8px #000;
+      text-shadow: 2px 2px 0 #000;
+      line-height: 1.1;
+      margin: 0;
+    }
+    .comic-drop-card p {
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      margin: 0;
+    }
+    .comic-drop-card p strong { color: #fff; }
+    .comic-drop-card .crew-tags {
+      margin: 6px 0 8px;
+    }
+    .comic-drop-card .btn-stack {
+      margin-top: auto;
+      padding-top: 6px;
+    }
+    .comic-drop-card .btn-comic-primary,
+    .comic-drop-card .btn-download {
+      font-size: 1.2rem;
+      padding: 12px 14px;
+    }
+    .comic-drop-card .btn-read {
+      font-size: 1.05rem;
+      padding: 10px 14px;
+    }
 
     /* ============================================================
        WARP-CAN MULTIVERSE ROUTE STRIP
@@ -1410,14 +1479,13 @@
 
     /* Responsive Adjustments */
     @media (max-width: 820px) {
-      .dual-books-grid { grid-template-columns: 1fr; }
+      .dual-books-grid, .comic-drop-grid { grid-template-columns: 1fr; }
       .route-nodes { grid-template-columns: repeat(2, 1fr); }
       .dossier-grid { grid-template-columns: repeat(2, 1fr); }
       .book-grid { grid-template-columns: 1fr; text-align: center; }
       .book-copy { text-align: center; }
       .crew-tags { justify-content: center; }
       .cover-frame { max-width: 280px; }
-      .bonus-btn-row { grid-template-columns: 1fr; }
       .rooftop-kiki-wrap { right: 12px; top: -60px; }
       .kiki-svg { width: 72px; height: 62px; }
     }
@@ -1726,7 +1794,7 @@
     <!-- TOP STREET SIGN NAV -->
     <nav class="top-nav">
       <a href="#the-vault" class="street-pill">📚 Book 1 &amp; 2 Vault</a>
-      <a href="#free-comic" class="street-pill">💥 Free Comic PDF</a>
+      <a href="#free-comic" class="street-pill">💥 Free Comics (1 &amp; 2)</a>
       <a href="#warp-map" class="street-pill">🌀 Warp-Can Map</a>
       <a href="#crew-dossier" class="street-pill">🐾 Meet The Gang</a>
       <a href="#warp-terminal" class="street-pill">💻 Warp-Can OS</a>
@@ -1737,7 +1805,7 @@
 
     <!-- HERO HEADER -->
     <header>
-      <span class="wanted-tag">🐾 OFFICIAL SERIES HQ • BOOK 1 + BOOK 2 + COMIC • 100% FREE 🐾</span>
+      <span class="wanted-tag">🐾 OFFICIAL SERIES HQ • BOOK 1 + BOOK 2 + COMICS 1 &amp; 2 • 100% FREE 🐾</span>
       <h1 class="comic-title">
         <span class="title-gold">THE</span>
         <span class="title-toxic">TRASH CAT</span>
@@ -1945,13 +2013,13 @@
     </section>
 
     <!-- ============================================================
-         WINDOW 2: BONUS FREE COMIC PDF DROP
+         WINDOW 2: BONUS FREE COMIC PDF DROPS (COMIC 1 + COMIC 2)
          ============================================================ -->
-    <section id="free-comic" class="compiz-window variant-gold" data-win-id="comic" data-win-label="💥 Comic PDF">
+    <section id="free-comic" class="compiz-window variant-gold" data-win-id="comic" data-win-label="💥 Comics 1 &amp; 2">
       <div class="compiz-titlebar">
         <div class="win-title-left">
-          <span>💥 trashcat://comic_drop.pdf</span>
-          <span class="win-drag-hint">[full color edition]</span>
+          <span>💥 trashcat://comic_drops.pdf (Comic 1 &amp; Comic 2)</span>
+          <span class="win-drag-hint">[full color editions]</span>
         </div>
         <div class="win-controls">
           <button type="button" class="win-btn btn-min" title="Magic Lamp Minimize">_</button>
@@ -1960,29 +2028,66 @@
       </div>
 
       <div class="window-body comic-bonus-body">
-        <span class="comic-bonus-stamp">💥 BONUS FREE DROP • FULL COLOR COMIC! 💥</span>
-        <h2 class="section-heading">THE TRASH CATS 2 — OFFICIAL COMIC (PDF)</h2>
+        <span class="comic-bonus-stamp">💥 BONUS FREE DROPS • FULL COLOR COMIC SERIES! 💥</span>
+        <h2 class="section-heading">OFFICIAL TRASH CATS COMIC BOOKS (PDF)</h2>
         <p>
-          Want the Motor City chaos in full illustrated glory? Grab the <strong>Trash Cats 2 Comic</strong> completely <strong>FREE</strong>—read it straight in your browser or download the full high-res PDF to keep.
+          Want the Trash Cat chaos in full illustrated glory? Grab <strong>Comic 1</strong> (the French Fry origin!) and <strong>Comic 2</strong> (Motor City madness!) completely <strong>FREE</strong>—read straight in your browser or download the full high-res PDFs to keep.
         </p>
 
-        <div class="crew-tags centered">
-          <span class="crew-tag gold">🎨 Full-Color Comic Edition</span>
-          <span class="crew-tag green">🐾 100% Free Download</span>
-          <span class="crew-tag cyan">📱 Mobile &amp; Desktop Ready</span>
+        <div class="comic-drop-grid">
+          <!-- COMIC 1 -->
+          <div class="comic-drop-card featured-new">
+            <span class="comic-issue-badge">🍟 NEW DROP • COMIC 1 • ORIGIN</span>
+            <h3>TRASH CATS AND THE FRENCH FRY</h3>
+            <p>
+              <strong>Issue #1 in full color!</strong> Witness the legendary crinkle-cut French fry standoff, the humming Wyoming trash can, and the birth of the Trash Cats Gang.
+            </p>
+            <div class="crew-tags">
+              <span class="crew-tag green">🎨 Full-Color Issue #1</span>
+              <span class="crew-tag gold">🍟 Origin Chaos</span>
+              <span class="crew-tag cyan">🐾 100% Free PDF</span>
+            </div>
+            <div class="btn-stack">
+              <a href="https://drive.google.com/file/d/1Zyv6Vg3E5YTDwjlea-3oVp8h_dfohiUb/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-download" id="readComic1Btn">
+                📖 READ COMIC 1 IN BROWSER
+              </a>
+              <a href="https://drive.google.com/uc?export=download&id=1Zyv6Vg3E5YTDwjlea-3oVp8h_dfohiUb" target="_blank" rel="noopener noreferrer" class="btn-read" id="downloadComic1Btn">
+                ⬇ DOWNLOAD COMIC 1 PDF (~81 MB)
+              </a>
+            </div>
+            <p class="file-note">
+              File: <strong>Trash_Cats_and_the_French_Fry.pdf</strong> &nbsp;•&nbsp; Hosted on Google Drive.
+            </p>
+          </div>
+
+          <!-- COMIC 2 -->
+          <div class="comic-drop-card">
+            <span class="comic-issue-badge badge-gold">🔥 COMIC 2 • MOTOR CITY</span>
+            <h3>THE TRASH CATS 2 — OFFICIAL COMIC</h3>
+            <p>
+              <strong>Issue #2 in full color!</strong> Jump straight into the 313 with Ki-Ki E, Toofee, 8 Mile cyphers, Faygo ambushes, and Motor City alley mayhem.
+            </p>
+            <div class="crew-tags">
+              <span class="crew-tag gold">🎨 Full-Color Issue #2</span>
+              <span class="crew-tag fire">🔥 Motor City 313</span>
+              <span class="crew-tag cyan">🐾 100% Free PDF</span>
+            </div>
+            <div class="btn-stack">
+              <a href="https://drive.google.com/file/d/1ZjDB0K38VxiUUAp9J_sCT4KrqhDfbghs/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-comic-primary" id="readComicBtn">
+                📖 READ COMIC 2 IN BROWSER
+              </a>
+              <a href="https://drive.google.com/uc?export=download&id=1ZjDB0K38VxiUUAp9J_sCT4KrqhDfbghs" target="_blank" rel="noopener noreferrer" class="btn-read" id="downloadComicBtn">
+                ⬇ DOWNLOAD COMIC 2 PDF (~80 MB)
+              </a>
+            </div>
+            <p class="file-note">
+              File: <strong>Trash Cats 2 Comic.pdf</strong> &nbsp;•&nbsp; Hosted on Google Drive.
+            </p>
+          </div>
         </div>
 
-        <div class="bonus-btn-row">
-          <a href="https://drive.google.com/file/d/1ZjDB0K38VxiUUAp9J_sCT4KrqhDfbghs/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-comic-primary" id="readComicBtn">
-            📖 READ COMIC IN BROWSER
-          </a>
-          <a href="https://drive.google.com/uc?export=download&id=1ZjDB0K38VxiUUAp9J_sCT4KrqhDfbghs" target="_blank" rel="noopener noreferrer" class="btn-read" id="downloadComicBtn">
-            ⬇ DOWNLOAD COMIC PDF (~80 MB)
-          </a>
-        </div>
-
-        <p class="file-note">
-          File: <strong>Trash Cats 2 Comic.pdf</strong> &nbsp;•&nbsp; Hosted on Google Drive (if prompted on download, click <em>"Download anyway"</em>).
+        <p class="file-note" style="margin-top: 16px;">
+          Both full-color comics are hosted on Google Drive (if prompted on download due to high-res file size, click <em>"Download anyway"</em>).
         </p>
       </div>
     </section>
@@ -2153,6 +2258,8 @@
             <button type="button" class="term-chip fire-chip-btn" data-cmd="fire">🔥 fire</button>
             <button type="button" class="term-chip" data-cmd="book1">book1</button>
             <button type="button" class="term-chip" data-cmd="book2">book2</button>
+            <button type="button" class="term-chip" data-cmd="comic1">🍟 comic1</button>
+            <button type="button" class="term-chip" data-cmd="comic2">💥 comic2</button>
             <button type="button" class="term-chip" data-cmd="find tyrone">find tyrone</button>
             <button type="button" class="term-chip" data-cmd="warp">warp</button>
             <button type="button" class="term-chip" data-cmd="smack">smack</button>
@@ -2164,7 +2271,7 @@
 
           <form class="term-input-row" id="terminalForm" autocomplete="off">
             <span class="term-prompt">trashcat@warp-os:~/alley$</span>
-            <input type="text" id="terminalInput" placeholder="Type command (fire, book1, warp, compiz, smack)..." aria-label="Warp-Can OS terminal command input" />
+            <input type="text" id="terminalInput" placeholder="Type command (fire, book1, comic1, warp, compiz, smack)..." aria-label="Warp-Can OS terminal command input" />
             <button type="submit" class="term-run-btn">RUN</button>
           </form>
         </div>
@@ -2173,7 +2280,7 @@
 
     <!-- ELECTRIC SHARE CALLOUT -->
     <div class="zap-note">
-      <p>⚡ <strong>SPREAD THE CHAOS:</strong> Loved the books &amp; comic? Send <strong>onenationrepublic.com/trashcat.html</strong> to a friend so they can grab Book 1, Book 2 &amp; the Comic FREE!</p>
+      <p>⚡ <strong>SPREAD THE CHAOS:</strong> Loved the books &amp; comics? Send <strong>onenationrepublic.com/trashcat.html</strong> to a friend so they can grab Book 1, Book 2 &amp; Comics 1 &amp; 2 FREE!</p>
       <button type="button" class="btn-copy-link" id="copyLinkBtn">📋 COPY LINK</button>
     </div>
 
@@ -2193,10 +2300,10 @@
       </div>
 
       <div class="window-body tip-body">
-        <span class="tip-badge">🗑️ Free Books &amp; Comic • 100% Optional Tip Jar 🐾</span>
+        <span class="tip-badge">🗑️ Free Books &amp; Comics • 100% Optional Tip Jar 🐾</span>
         <h2>FEED THE TRASHCATS! 🐈‍⬛🍗</h2>
         <p style="max-width: 650px; margin: 0 auto 12px; color: var(--text-primary); font-size: 1.04rem;">
-          <strong>Book 1</strong>, <strong>Book 2</strong>, and the <strong>Official Comic</strong> are all hosted right here completely <strong>on the house</strong>—from Wyoming to the White Mountains to Mullins to Motor City.
+          <strong>Book 1</strong>, <strong>Book 2</strong>, and <strong>Official Comics 1 &amp; 2</strong> are all hosted right here completely <strong>on the house</strong>—from Wyoming to the White Mountains to Mullins to Motor City.
         </p>
         <p style="max-width: 650px; margin: 0 auto 14px; color: var(--text-secondary);">
           You never owe a dime to grab any of them—but if the Trash Cats gave you a laugh and you want to help <strong>Feed the Trashcats</strong> (toss in a bag of kibble, some alley snacks, a coffee, or an energy drink for Book 3), you can drop a thank-you straight into Cash App below!
@@ -2282,13 +2389,15 @@
           <a href="https://onenationrepublic.com/TheTrashCatChroniclesBook2.pdf" target="_blank" rel="noopener noreferrer" class="btn-read" style="font-size:1rem;padding:8px 12px;">👁 READ IN BROWSER</a>
         </div>
 
-        <!-- Face 3: Official Comic -->
+        <!-- Face 3: Official Comics (1 & 2) -->
         <div class="cube-face f-back">
-          <span class="cube-face-tag">FACE 03 // FULL COLOR COMIC</span>
-          <h3>💥 OFFICIAL COMIC PDF</h3>
-          <p>Motor City chaos in full illustrated color (~80 MB). Read online or download free!</p>
-          <a href="https://drive.google.com/file/d/1ZjDB0K38VxiUUAp9J_sCT4KrqhDfbghs/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-comic-primary" style="font-size:1.1rem;padding:10px 14px;margin-bottom:8px;">📖 READ COMIC</a>
-          <a href="https://drive.google.com/uc?export=download&id=1ZjDB0K38VxiUUAp9J_sCT4KrqhDfbghs" target="_blank" rel="noopener noreferrer" class="btn-read" style="font-size:1rem;padding:8px 12px;">⬇ DOWNLOAD (~80 MB)</a>
+          <span class="cube-face-tag">FACE 03 // FULL COLOR COMICS</span>
+          <h3>💥 COMICS 1 &amp; 2 PDF</h3>
+          <p style="margin-bottom:8px;">Read or download both full-color comics completely free!</p>
+          <a href="https://drive.google.com/file/d/1Zyv6Vg3E5YTDwjlea-3oVp8h_dfohiUb/view?usp=drive_link" target="_blank" rel="noopener noreferrer" class="btn-download" style="font-size:1rem;padding:8px 12px;margin-bottom:6px;">🍟 READ COMIC 1 (~81 MB)</a>
+          <a href="https://drive.google.com/uc?export=download&id=1Zyv6Vg3E5YTDwjlea-3oVp8h_dfohiUb" target="_blank" rel="noopener noreferrer" class="btn-read" style="font-size:0.9rem;padding:6px 10px;margin-bottom:8px;">⬇ DOWNLOAD COMIC 1</a>
+          <a href="https://drive.google.com/file/d/1ZjDB0K38VxiUUAp9J_sCT4KrqhDfbghs/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-comic-primary" style="font-size:1rem;padding:8px 12px;margin-bottom:6px;">🔥 READ COMIC 2 (~80 MB)</a>
+          <a href="https://drive.google.com/uc?export=download&id=1ZjDB0K38VxiUUAp9J_sCT4KrqhDfbghs" target="_blank" rel="noopener noreferrer" class="btn-read" style="font-size:0.9rem;padding:6px 10px;">⬇ DOWNLOAD COMIC 2</a>
         </div>
 
         <!-- Face 4: Feed The Trashcats -->
@@ -2358,7 +2467,7 @@
       'use strict';
 
       /* ============================================================
-         1. WEB AUDIO SYNTHESIZER (SFX + REALISTIC FIRE ROAR/CRACKLE)
+1. WEB AUDIO SYNTHESIZER (SFX + REALISTIC FIRE ROAR/CRACKLE)
          ============================================================ */
       let audioCtx = null;
       let sfxEnabled = true;
@@ -2458,9 +2567,9 @@
       }
 
       /* ============================================================
-         2. DUAL-CANVAS COMPIZ ENGINE:
-            - ambientCanvas: fumes, water ripples, 313 rain
-            - fireCanvas: VOLUMETRIC COMPIZ FIRE + BURN-UP + LIGHTNING
+2. DUAL-CANVAS COMPIZ ENGINE:
+- ambientCanvas: fumes, water ripples, 313 rain
+  - fireCanvas: VOLUMETRIC COMPIZ FIRE + BURN-UP + LIGHTNING
          ============================================================ */
       const ambCanvas = document.getElementById('ambient-canvas');
       const ambCtx = ambCanvas.getContext('2d');
@@ -2744,7 +2853,7 @@
       }
 
       /* ============================================================
-         3. SERIES VAULT TABS + 3D HOLOGRAPHIC COVER TILT
+3. SERIES VAULT TABS + 3D HOLOGRAPHIC COVER TILT
          ============================================================ */
       const vaultTabs = document.querySelectorAll('.vault-tab');
       const vaultPanes = document.querySelectorAll('.vault-pane');
@@ -2783,7 +2892,7 @@
       });
 
       /* ============================================================
-         4. COMPIZ WOBBLY WINDOWS PHYSICS + REAL BURN-UP MINIMIZE
+4. COMPIZ WOBBLY WINDOWS PHYSICS + REAL BURN-UP MINIMIZE
          ============================================================ */
       let wobblyEnabled = true;
       const compizWindows = Array.from(document.querySelectorAll('.compiz-window'));
@@ -2872,6 +2981,7 @@
             const pill = document.createElement('button');
             pill.type = 'button';
             pill.className = 'dock-btn restorable';
+            pill.dataset.restore = win.dataset.winId || '';
             pill.textContent = (isBurn ? '🔥 ' : '⬆ ') + (win.dataset.winLabel || 'Window');
             pill.addEventListener('click', () => {
               win.classList.remove('minimized');
@@ -2892,7 +3002,7 @@
       });
 
       /* ============================================================
-         5. SNACK BURSTS & COMIC POPUPS
+5. SNACK BURSTS & COMIC POPUPS
          ============================================================ */
       const defaultEmojis = ['🍗', '🍟', '🐟', '🐾', '⚡', '🔥', '🐈‍⬛', '🗑️', '💥'];
 
@@ -2939,7 +3049,7 @@
         });
       }
 
-      ['downloadBook1Btn', 'readBook1Btn', 'downloadBook2Btn', 'readBook2Btn', 'readComicBtn', 'downloadComicBtn'].forEach((id) => {
+      ['downloadBook1Btn', 'readBook1Btn', 'downloadBook2Btn', 'readBook2Btn', 'readComic1Btn', 'downloadComic1Btn', 'readComicBtn', 'downloadComicBtn'].forEach((id) => {
         const btn = document.getElementById(id);
         if (btn) {
           btn.addEventListener('click', (e) => {
@@ -2970,13 +3080,13 @@
       }
 
       /* ============================================================
-         6. ROOFTOP KI-KI E MASCOT + CREW DOSSIER CARDS
+6. ROOFTOP KI-KI E MASCOT + CREW DOSSIER CARDS
          ============================================================ */
       const kikiMascot = document.getElementById('kikiMascot');
       const kikiSpeech = document.getElementById('kikiSpeech');
       const kikiLines = [
         "I'm invisible up here. You literally cannot see me.",
-        "Start with Book 1 if you wanna see how Ear-Hole got that tin crown!",
+        "Start with Book 1 or Comic 1 if you wanna see how Ear-Hole got that tin crown!",
         "Anybody seen Tyrone?! Dude stole Duke off the porch!",
         "Hit 'Fire Paint' in the dock and draw flames across the screen!",
         "Don't tell Toofee I touched the humming trash can..."
@@ -3104,7 +3214,7 @@
       });
 
       /* ============================================================
-         7. 4-ZONE WARP-CAN MULTIVERSE SWITCHER
+7. 4-ZONE WARP-CAN MULTIVERSE SWITCHER
          ============================================================ */
       const ZONES = [
         { key: 'wyoming', label: 'WYOMING ALLEY (BIG AL\'S)', vortex: 'WARPING TO\nWYOMING ALLEY!' },
@@ -3145,7 +3255,7 @@
       });
 
       /* ============================================================
-         8. INTERACTIVE WARP-CAN OS LINUX TERMINAL
+8. INTERACTIVE WARP-CAN OS LINUX TERMINAL
          ============================================================ */
       const termOutput = document.getElementById('terminalOutput');
       const termForm = document.getElementById('terminalForm');
@@ -3165,7 +3275,7 @@
         printTerm('trashcat@warp-os:~/alley$ ' + raw.trim(), 'cmd');
 
         if (cmd === 'help') {
-          printTerm('Commands: fire, play, beats, expo, gravity, overdrive, book1, book2, find tyrone, warp, smack, haiku, compiz, koolaid, clear', 'sys');
+          printTerm('Commands: fire, play, beats, expo, gravity, overdrive, book1, book2, comic1, comic2, find tyrone, warp, smack, haiku, compiz, koolaid, clear', 'sys');
         } else if (cmd === 'fire') {
           playSound('fire');
           firewallActive = !firewallActive;
@@ -3182,6 +3292,22 @@
           printTerm('Opening Book 2: From Mullins to Motor City (The Panther of the Hood)...', 'warn');
           document.querySelector('.vault-tab[data-tab="book2"]').click();
           document.getElementById('the-vault').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else if (cmd === 'comic1') {
+          playSound('fire');
+          printTerm('🍟 Jumping to Comic 1: Trash Cats and the French Fry (~81 MB Full-Color PDF)...', 'warn');
+          const comicWin = document.getElementById('free-comic');
+          if (comicWin) {
+            comicWin.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            igniteElementBorder(comicWin, 650);
+          }
+        } else if (cmd === 'comic2') {
+          playSound('fire');
+          printTerm('💥 Jumping to Comic 2: The Trash Cats 2 — Motor City (~80 MB Full-Color PDF)...', 'warn');
+          const comicWin = document.getElementById('free-comic');
+          if (comicWin) {
+            comicWin.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            igniteElementBorder(comicWin, 650);
+          }
         } else if (cmd === 'find tyrone') {
           playSound('zap');
           printTerm('Tracing GPS across 8 Mile, Hitsville U.S.A., & Corktown...', 'sys');
@@ -3246,7 +3372,7 @@
       });
 
       /* ============================================================
-         9. COMPIZ // FIRE & WARP-OS DOCK CONTROLS
+9. COMPIZ // FIRE & WARP-OS DOCK CONTROLS
          ============================================================ */
       const dockCollapseBtn = document.getElementById('dockCollapseBtn');
       const compizDock = document.getElementById('compizDock');
@@ -3343,7 +3469,7 @@
       });
 
       /* ============================================================
-         10. INTERACTIVE 3D COMPIZ DESKTOP CUBE MODAL
+10. INTERACTIVE 3D COMPIZ DESKTOP CUBE MODAL
          ============================================================ */
       const cubeModal = document.getElementById('cubeModal');
       const cubeScene = document.getElementById('cubeScene');
@@ -3416,7 +3542,7 @@
 
 
       /* ============================================================
-         11. PROCEDURAL WEB AUDIO 313 ALLEY BOOMBOX + LIVE FFT EQ
+11. PROCEDURAL WEB AUDIO 313 ALLEY BOOMBOX + LIVE FFT EQ
          ============================================================ */
       const dockBeatsBtn = document.getElementById('dockBeatsBtn');
       const hudBoomboxChip = document.getElementById('hudBoomboxChip');
@@ -3625,7 +3751,7 @@
       drawHudEq();
 
       /* ============================================================
-         12. WARP-CAN FRENZY — 60FPS HTML5 CANVAS ARCADE MINI-GAME
+12. WARP-CAN FRENZY — 60FPS HTML5 CANVAS ARCADE MINI-GAME
          ============================================================ */
       const arcadeModal = document.getElementById('arcadeModal');
       const arcadeCanvas = document.getElementById('arcadeCanvas');
@@ -3643,7 +3769,10 @@
       let arcRunning = false;
       let arcRaf = null;
       let arcScore = 0;
-      let arcBest = Number(localStorage.getItem('trashcat_arcade_best') || 0);
+      let arcBest = 0;
+      try {
+        arcBest = Number(localStorage.getItem('trashcat_arcade_best') || 0);
+      } catch (e) {}
       let arcLives = 3;
       let arcCombo = 0;
       let arcFireTimer = 0;
@@ -3655,6 +3784,10 @@
       const keys = { left: false, right: false };
       let drops = [];
       let arcParts = [];
+
+      function saveBestScore(val) {
+        try { localStorage.setItem('trashcat_arcade_best', String(val)); } catch (e) {}
+      }
 
       function spawnArcBurst(x, y, col, n) {
         for (let i = 0; i < n; i++) {
@@ -3754,7 +3887,7 @@
         arcRunning = false;
         if (arcScore > arcBest) {
           arcBest = arcScore;
-          localStorage.setItem('trashcat_arcade_best', String(arcBest));
+          saveBestScore(arcBest);
         }
         updateArcadeHUD();
         arcOverlayTitle.textContent = '💥 ALLEY RUN OVER! SCORE: ' + arcScore;
@@ -3876,7 +4009,7 @@
             }
             if (arcScore > arcBest) {
               arcBest = arcScore;
-              localStorage.setItem('trashcat_arcade_best', String(arcBest));
+              saveBestScore(arcBest);
             }
             updateArcadeHUD();
             drops.splice(i, 1);
@@ -3934,7 +4067,7 @@
       });
 
       /* ============================================================
-         13. COMPIZ FUSION 3D EXPO MULTI-WINDOW OVERVIEW
+13. COMPIZ FUSION 3D EXPO MULTI-WINDOW OVERVIEW
          ============================================================ */
       const expoModal = document.getElementById('expoModal');
       const expoGrid = document.getElementById('expoGrid');
@@ -3945,7 +4078,7 @@
 
       const expoMeta = [
         { id: 'the-vault', winId: 'vault', icon: '📚', title: 'THE SERIES VAULT', desc: 'Book 1 (Unleashed), Book 2 (Motor City), & side-by-side 3D covers.' },
-        { id: 'free-comic', winId: 'comic', icon: '💥', title: 'OFFICIAL COMIC PDF', desc: 'Full-color Book 2 Comic (~80 MB) — read online or download free.' },
+        { id: 'free-comic', winId: 'comic', icon: '💥', title: 'OFFICIAL COMICS (1 & 2)', desc: 'Full-color Comic 1 (French Fry Origin, ~81 MB) & Comic 2 (Motor City, ~80 MB) — free PDFs.' },
         { id: 'warp-map', winId: 'warpmap', icon: '🌀', title: 'WARP-CAN MULTIVERSE MAP', desc: 'Jump across Wyoming, Show Low AZ, Mullins SC, and Detroit 313.' },
         { id: 'crew-dossier', winId: 'dossier', icon: '🐾', title: 'CREW DOSSIER', desc: 'Interactive dossiers for Mr. Meow Meow, Tom, Snuggle-Ball, Mittens, Ki-Ki E & Toofee.' },
         { id: 'warp-terminal', winId: 'terminal', icon: '💻', title: 'WARP-CAN OS TERMINAL', desc: 'Run live bash commands, drop haikus, trace Tyrone, and fire up Easter eggs.' },
@@ -3956,7 +4089,7 @@
         expoGrid.innerHTML = '';
         expoMeta.forEach((m, i) => {
           const el = document.getElementById(m.id);
-          const isHidden = el && el.classList.contains('is-minimized');
+          const isHidden = el && el.classList.contains('minimized');
           const tile = document.createElement('button');
           tile.type = 'button';
           tile.className = 'expo-tile' + (isHidden ? ' burned' : '');
@@ -3967,10 +4100,10 @@
           tile.addEventListener('click', () => {
             closeExpo();
             if (el) {
-              if (el.classList.contains('is-minimized')) {
+              if (el.classList.contains('minimized')) {
                 const pill = document.querySelector('#minimizedDockSlot [data-restore="' + m.winId + '"]');
                 if (pill) pill.click();
-                else el.classList.remove('is-minimized', 'burning-out');
+                else el.classList.remove('minimized', 'burning-up');
               }
               el.scrollIntoView({ behavior: 'smooth', block: 'center' });
               igniteElementBorder(el, 650);
@@ -3997,7 +4130,7 @@
       expoBurnAllBtn.addEventListener('click', () => {
         closeExpo();
         playSound('fire');
-        document.querySelectorAll('.compiz-window:not(.is-minimized) .win-btn-burn').forEach((btn, idx) => {
+        document.querySelectorAll('.compiz-window:not(.minimized) .btn-burn').forEach((btn, idx) => {
           setTimeout(() => btn.click(), idx * 140);
         });
       });
@@ -4010,7 +4143,7 @@
       });
 
       /* ============================================================
-         14. COMPIZ 2D RIGID-BODY GRAVITY PHYSICS + KONAMI OVERDRIVE
+14. COMPIZ 2D RIGID-BODY GRAVITY PHYSICS + KONAMI OVERDRIVE
          ============================================================ */
       const dockGravityBtn = document.getElementById('dockGravityBtn');
       let gravityOn = false;
