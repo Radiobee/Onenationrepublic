@@ -1429,6 +1429,270 @@
       .cashapp-btn { width: 100%; font-size: 1.32rem; padding: 14px 16px; }
       .win-drag-hint, .term-prompt { display: none; }
     }
+
+    /* Live Audio Spectrum HUD Pill */
+    .hud-eq-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+      transition: transform 0.15s ease, border-color 0.2s ease;
+    }
+    .hud-eq-chip:hover {
+      transform: translateY(-1px);
+      border-color: var(--fire-orange, #ff5a1f);
+    }
+    #hudEqCanvas {
+      width: 58px;
+      height: 16px;
+      display: block;
+      border-radius: 3px;
+    }
+
+    /* ============================================================
+       PLAYABLE ARCADE MODAL: WARP-CAN FRENZY (60FPS CANVAS)
+       ============================================================ */
+    .arcade-modal, .expo-modal {
+      position: fixed;
+      inset: 0;
+      z-index: 9995;
+      background: rgba(5, 7, 12, 0.94);
+      backdrop-filter: blur(12px);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: 18px 14px;
+      overflow-y: auto;
+    }
+    .arcade-modal.open, .expo-modal.open {
+      display: flex;
+      animation: slamIn 0.25s ease forwards;
+    }
+    .arcade-cabinet {
+      width: 100%;
+      max-width: 720px;
+      background: linear-gradient(180deg, #121722 0%, #090c14 100%);
+      border: 3px solid #000;
+      outline: 2px solid rgba(78, 240, 40, 0.55);
+      border-radius: 14px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.85), 0 0 40px rgba(78, 240, 40, 0.18);
+      overflow: hidden;
+    }
+    .arcade-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 16px;
+      background: linear-gradient(90deg, #1b2232, #25150c, #1b2232);
+      border-bottom: 2px solid #000;
+      flex-wrap: wrap;
+    }
+    .arcade-title {
+      font-family: 'Bangers', Impact, sans-serif;
+      font-size: 1.55rem;
+      letter-spacing: 0.08em;
+      color: #f5b429;
+      text-shadow: 2px 2px 0 #000;
+    }
+    .arcade-stats {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.78rem;
+      font-weight: 700;
+    }
+    .arcade-stat-pill {
+      background: rgba(0, 0, 0, 0.65);
+      border: 1px solid rgba(78, 240, 40, 0.45);
+      color: #8bff5c;
+      padding: 4px 10px;
+      border-radius: 6px;
+    }
+    .arcade-stat-pill.fire-pill {
+      border-color: rgba(255, 90, 31, 0.65);
+      color: #ffae42;
+    }
+    .arcade-stage {
+      position: relative;
+      background: #06080e;
+      aspect-ratio: 16 / 10;
+      width: 100%;
+      max-height: 62vh;
+      overflow: hidden;
+      touch-action: none;
+    }
+    #arcadeCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+      cursor: none;
+    }
+    .arcade-overlay {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 20px;
+      background: rgba(7, 9, 15, 0.78);
+      backdrop-filter: blur(4px);
+      gap: 10px;
+    }
+    .arcade-overlay.hidden { display: none; }
+    .arcade-overlay h3 {
+      font-family: 'Bangers', Impact, sans-serif;
+      font-size: clamp(1.8rem, 4vw, 2.5rem);
+      letter-spacing: 0.07em;
+      color: #4ef028;
+      text-shadow: 3px 3px 0 #000;
+    }
+    .arcade-overlay p {
+      max-width: 460px;
+      font-size: 0.9rem;
+      color: #cbd5e1;
+      line-height: 1.5;
+    }
+    .arcade-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 16px;
+      background: #0d111a;
+      border-top: 2px solid #000;
+      flex-wrap: wrap;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.74rem;
+      color: #94a3b8;
+    }
+    .arcade-btn {
+      padding: 9px 18px;
+      border-radius: 7px;
+      border: 2px solid #000;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.08em;
+      cursor: pointer;
+      box-shadow: 3px 3px 0 #000;
+      transition: transform 0.12s ease;
+    }
+    .arcade-btn:hover { transform: translate(-1px, -1px); }
+    .arcade-btn.start {
+      background: linear-gradient(135deg, #4ef028, #1e9e14);
+      color: #041204;
+    }
+    .arcade-btn.close {
+      background: linear-gradient(135deg, #ff5a1f, #b91c1c);
+      color: #fff;
+    }
+
+    /* ============================================================
+       COMPIZ EXPO: 3D PERSPECTIVE MULTI-WINDOW OVERVIEW
+       ============================================================ */
+    .expo-header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .expo-header h2 {
+      font-family: 'Bangers', Impact, sans-serif;
+      font-size: clamp(1.8rem, 4.5vw, 2.7rem);
+      letter-spacing: 0.08em;
+      color: #38e8ff;
+      text-shadow: 3px 3px 0 #000, 0 0 18px rgba(56, 232, 255, 0.45);
+    }
+    .expo-header p {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.8rem;
+      color: #cbd5e1;
+    }
+    .expo-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+      width: 100%;
+      max-width: 920px;
+      perspective: 1100px;
+      margin-bottom: 22px;
+    }
+    @media (max-width: 760px) {
+      .expo-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 480px) {
+      .expo-grid { grid-template-columns: 1fr; }
+    }
+    .expo-tile {
+      background: linear-gradient(160deg, rgba(20, 26, 38, 0.96), rgba(10, 13, 20, 0.98));
+      border: 2px solid #000;
+      outline: 1px solid rgba(56, 232, 255, 0.45);
+      border-radius: 11px;
+      padding: 16px;
+      cursor: pointer;
+      transform: rotateX(10deg) rotateY(-4deg);
+      transition: transform 0.24s cubic-bezier(0.2, 0.9, 0.2, 1), outline-color 0.2s ease, box-shadow 0.2s ease;
+      box-shadow: 0 14px 28px rgba(0, 0, 0, 0.65);
+      text-align: left;
+      color: #f8fafc;
+      position: relative;
+      overflow: hidden;
+    }
+    .expo-tile:nth-child(even) { transform: rotateX(10deg) rotateY(4deg); }
+    .expo-tile:hover {
+      transform: rotateX(0deg) rotateY(0deg) translateY(-6px) scale(1.04);
+      outline-color: #4ef028;
+      box-shadow: 0 20px 36px rgba(78, 240, 40, 0.28), 0 0 24px rgba(255, 90, 31, 0.25);
+    }
+    .expo-tile.burned {
+      outline-color: rgba(255, 90, 31, 0.75);
+      opacity: 0.72;
+    }
+    .expo-tile-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      color: #f5b429;
+      margin-bottom: 8px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      padding-bottom: 6px;
+    }
+    .expo-tile h3 {
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.35rem;
+      letter-spacing: 0.06em;
+      color: #8bff5c;
+      margin-bottom: 5px;
+    }
+    .expo-tile p {
+      font-size: 0.8rem;
+      color: #cbd5e1;
+      line-height: 1.4;
+    }
+    .expo-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    /* Gravity Mode Active Hint */
+    body.gravity-active .hud-chip,
+    body.gravity-active .street-pill,
+    body.gravity-active .wanted-tag {
+      cursor: grab !important;
+      user-select: none;
+    }
+    body.gravity-active .hud-chip:active,
+    body.gravity-active .street-pill:active,
+    body.gravity-active .wanted-tag:active {
+      cursor: grabbing !important;
+    }
+
   </style>
 </head>
 <body class="zone-detroit">
@@ -1456,6 +1720,7 @@
       <span class="hud-chip" id="cityHudBadge">📍 ZONE: DETROIT 313 (MOTOR CITY)</span>
       <span class="hud-chip fire-chip">🔥 FIRE ENGINE: <strong id="fireHudState">INFERNO</strong></span>
       <span class="hud-chip">🫧 WOBBLE: <strong id="wobbleHudState">ON</strong></span>
+      <span class="hud-chip hud-eq-chip" id="hudBoomboxChip" title="Click to toggle 313 Alley Boombox Synth (Shortcut: B)">🎹 <strong id="beatsHudState">BEATS: OFF</strong><canvas id="hudEqCanvas" width="58" height="16" aria-hidden="true"></canvas></span>
     </div>
 
     <!-- TOP STREET SIGN NAV -->
@@ -1979,6 +2244,10 @@
       <button type="button" class="dock-btn active" id="dockWobbleBtn" title="Toggle Wobbly Windows Physics">🫧 Wobbly: ON</button>
       <button type="button" class="dock-btn" id="dockRainBtn" title="Toggle Detroit 313 Neon Rain">🌧️ 313 Rain</button>
       <button type="button" class="dock-btn" id="dockWarpBtn" title="Warp across WY / AZ / SC / 313">🌀 Warp Zone</button>
+      <button type="button" class="dock-btn" id="dockBeatsBtn" title="Procedural Web Audio 313 Alley Boombox + Bass-Reactive Fire (Shortcut: B)">🎹 313 Beats</button>
+      <button type="button" class="dock-btn" id="dockGameBtn" title="Play Warp-Can Frenzy 60fps Alley Arcade Game (Shortcut: G)">🕹️ Arcade</button>
+      <button type="button" class="dock-btn" id="dockExpoBtn" title="Compiz 3D Expo Window Overview (Shortcut: E)">🪟 Expo</button>
+      <button type="button" class="dock-btn" id="dockGravityBtn" title="Unleash 2D Rigid-Body Gravity Physics on Page Badges!">🧲 Gravity</button>
       <button type="button" class="dock-btn active" id="dockSfxBtn" title="Toggle Web Audio Synth SFX">🔊 SFX: ON</button>
       <div id="minimizedDockSlot" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
     </div>
@@ -2038,6 +2307,51 @@
       <button type="button" class="cube-ctrl-btn exit" id="cubeExitBtn">✖ EXIT CUBE</button>
     </div>
   </div>
+
+  <!-- ============================================================
+       WARP-CAN FRENZY — 60FPS HTML5 CANVAS ARCADE MINI-GAME
+       ============================================================ -->
+  <div class="arcade-modal" id="arcadeModal" role="dialog" aria-modal="true" aria-label="Warp-Can Frenzy Arcade Game">
+    <div class="arcade-cabinet">
+      <div class="arcade-header">
+        <div class="arcade-title">🕹️ WARP-CAN FRENZY // ALLEY ARCADE</div>
+        <div class="arcade-stats">
+          <span class="arcade-stat-pill">SCORE: <span id="arcScore">0</span></span>
+          <span class="arcade-stat-pill fire-pill">BEST: <span id="arcBest">0</span></span>
+          <span class="arcade-stat-pill">LIVES: <span id="arcLives">❤️❤️❤️</span></span>
+        </div>
+      </div>
+      <div class="arcade-stage">
+        <canvas id="arcadeCanvas" width="720" height="450"></canvas>
+        <div class="arcade-overlay" id="arcadeOverlay">
+          <h3 id="arcOverlayTitle">🐾 MR. MEOW MEOW'S FRY DASH</h3>
+          <p id="arcOverlayDesc">Move with <strong>Arrow Keys / A-D</strong> or your <strong>Mouse / Finger</strong>. Catch <strong>Crinkle Fries 🍟</strong> &amp; <strong>Sardines 🐟</strong>, grab <strong>Warp-Can Shards 🟢</strong> for Compiz Fire Overdrive, and dodge <strong>Alley Raccoons 🦝</strong> &amp; <strong>Toofee's Swipes 💥</strong>!</p>
+          <button type="button" class="arcade-btn start" id="arcStartBtn">🔥 START ALLEY RUN</button>
+        </div>
+      </div>
+      <div class="arcade-footer">
+        <span>CONTROLS: ← → / A-D / MOUSE / TOUCH &bull; PURE 60FPS CANVAS + WEB AUDIO</span>
+        <button type="button" class="arcade-btn close" id="arcCloseBtn">✖ EXIT ARCADE</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ============================================================
+       COMPIZ EXPO — 3D PERSPECTIVE MULTI-WINDOW OVERVIEW
+       ============================================================ -->
+  <div class="expo-modal" id="expoModal" role="dialog" aria-modal="true" aria-label="Compiz 3D Expo Overview">
+    <div class="expo-header">
+      <h2>🪟 COMPIZ FUSION // 3D EXPO OVERVIEW</h2>
+      <p>Click any window to fly straight to it — or torch the whole desktop at once</p>
+    </div>
+    <div class="expo-grid" id="expoGrid"></div>
+    <div class="expo-actions">
+      <button type="button" class="arcade-btn close" id="expoBurnAllBtn">🔥 BURN ALL WINDOWS</button>
+      <button type="button" class="arcade-btn start" id="expoRestoreAllBtn">✨ RESTORE ALL</button>
+      <button type="button" class="cube-ctrl-btn exit" id="expoCloseBtn">✖ EXIT EXPO</button>
+    </div>
+  </div>
+
 
   <script>
     (function () {
@@ -2361,10 +2675,12 @@
         // --- FOREGROUND COMPIZ FIRE & LIGHTNING CANVAS ---
         fireCtx.clearRect(0, 0, w, h);
 
-        // Continuous Bottom Alley Firewall when toggled ON
-        if (firewallActive) {
-          for (let k = 0; k < 5; k++) {
-            spawnFlameBurst(Math.random() * w, h - 8, 1);
+        // Continuous Bottom Alley Firewall when toggled ON (boosted by Boombox bass!)
+        if (firewallActive || (window.__tcBassEnergy && window.__tcBassEnergy > 0.32)) {
+          const boost = window.__tcBassEnergy ? Math.floor(window.__tcBassEnergy * 8) : 0;
+          const count = (firewallActive ? 5 : 0) + boost;
+          for (let k = 0; k < count; k++) {
+            spawnFlameBurst(Math.random() * w, h - 8, boost > 3 ? 2 : 1);
           }
         }
 
@@ -2849,7 +3165,7 @@
         printTerm('trashcat@warp-os:~/alley$ ' + raw.trim(), 'cmd');
 
         if (cmd === 'help') {
-          printTerm('Commands: fire, book1, book2, find tyrone, warp, smack, haiku, compiz, koolaid, clear', 'sys');
+          printTerm('Commands: fire, play, beats, expo, gravity, overdrive, book1, book2, find tyrone, warp, smack, haiku, compiz, koolaid, clear', 'sys');
         } else if (cmd === 'fire') {
           playSound('fire');
           firewallActive = !firewallActive;
@@ -2898,6 +3214,21 @@
           playSound('boing');
           printTerm('Raining Cherry, Grape & Lemon-Lime Kool-Aid + Faygo!', '');
           burstFromElement(termForm, 22, ['🥤', '🍒', '🍇', '🍋', '💥']);
+        } else if (cmd === 'play' || cmd === 'game' || cmd === 'arcade') {
+          printTerm('🕹️ Booting WARP-CAN FRENZY 60fps Alley Arcade...', 'warn');
+          if (window.__tcOpenArcade) window.__tcOpenArcade();
+        } else if (cmd === 'beats' || cmd === 'music' || cmd === 'boombox') {
+          printTerm('🎹 Toggling 313 Alley Boombox Procedural Synth...', 'warn');
+          if (window.__tcToggleBeats) window.__tcToggleBeats();
+        } else if (cmd === 'expo') {
+          printTerm('🪟 Engaging Compiz Fusion 3D Expo Overview...', 'sys');
+          if (window.__tcOpenExpo) window.__tcOpenExpo();
+        } else if (cmd === 'gravity') {
+          printTerm('🧲 Toggling 2D Rigid-Body Gravity Physics!', 'warn');
+          if (window.__tcToggleGravity) window.__tcToggleGravity();
+        } else if (cmd === 'overdrive') {
+          printTerm('⚡ PANTHER OF THE HOOD OVERDRIVE ENGAGED!!', 'warn');
+          if (window.__tcTriggerOverdrive) window.__tcTriggerOverdrive();
         } else if (cmd === 'clear') {
           termOutput.innerHTML = '';
         } else {
@@ -3081,6 +3412,742 @@
           if (e.key === 'ArrowRight') { cubeRotY -= 90; playSound('boing'); updateCubeTransform(); }
           if (e.key === 'Escape') closeCube();
         }
+      });
+
+
+      /* ============================================================
+         11. PROCEDURAL WEB AUDIO 313 ALLEY BOOMBOX + LIVE FFT EQ
+         ============================================================ */
+      const dockBeatsBtn = document.getElementById('dockBeatsBtn');
+      const hudBoomboxChip = document.getElementById('hudBoomboxChip');
+      const beatsHudState = document.getElementById('beatsHudState');
+      const hudEqCanvas = document.getElementById('hudEqCanvas');
+      const eqCtx = hudEqCanvas.getContext('2d');
+
+      const grooves = [
+        {
+          name: '313 FUNK',
+          bpm: 104,
+          kick:  [1,0,0,0, 0,0,1,0, 1,0,1,0, 0,0,0,0],
+          snare: [0,0,0,0, 1,0,0,0, 0,0,0,0, 1,0,0,1],
+          hat:   [1,0,1,1, 1,0,1,0, 1,0,1,1, 1,0,1,1],
+          bass:  [55,0,55,0, 65.4,0,73.4,0, 55,0,0,65.4, 82.4,0,73.4,65.4],
+          lead:  [220,0,0,261.6, 0,0,293.7,0, 329.6,0,293.7,0, 261.6,0,220,0]
+        },
+        {
+          name: 'WY LO-FI',
+          bpm: 86,
+          kick:  [1,0,0,0, 0,0,0,1, 0,0,1,0, 0,0,0,0],
+          snare: [0,0,0,0, 1,0,0,0, 0,0,0,0, 1,0,0,0],
+          hat:   [1,0,1,0, 1,0,1,1, 1,0,1,0, 1,1,1,0],
+          bass:  [65.4,0,0,0, 73.4,0,0,0, 82.4,0,0,0, 55,0,61.7,0],
+          lead:  [329.6,0,392,0, 0,0,440,0, 392,0,0,329.6, 293.7,0,0,0]
+        },
+        {
+          name: 'WARP SYNTH',
+          bpm: 118,
+          kick:  [1,0,0,0, 1,0,0,0, 1,0,0,0, 1,0,1,0],
+          snare: [0,0,0,0, 1,0,0,0, 0,0,0,0, 1,0,0,0],
+          hat:   [1,1,1,1, 1,1,1,1, 1,1,1,1, 1,1,1,1],
+          bass:  [55,55,110,55, 65.4,65.4,130.8,65.4, 73.4,73.4,146.8,73.4, 82.4,82.4,73.4,65.4],
+          lead:  [440,0,523.2,0, 587.3,0,659.2,0, 587.3,0,523.2,0, 440,0,392,0]
+        }
+      ];
+
+      let beatsPlaying = false;
+      let grooveIdx = 0;
+      let stepIdx = 0;
+      let beatTimer = null;
+      let beatAnalyser = null;
+      let beatMaster = null;
+      let freqData = null;
+      window.__tcBassEnergy = 0;
+
+      function initBeatBus() {
+        const ctx = ensureAudio();
+        if (!ctx) return null;
+        if (!beatAnalyser) {
+          beatMaster = ctx.createGain();
+          beatMaster.gain.value = 0.24;
+          beatAnalyser = ctx.createAnalyser();
+          beatAnalyser.fftSize = 64;
+          beatMaster.connect(beatAnalyser);
+          beatAnalyser.connect(ctx.destination);
+          freqData = new Uint8Array(beatAnalyser.frequencyBinCount);
+        }
+        return ctx;
+      }
+
+      function playStep() {
+        const ctx = initBeatBus();
+        if (!ctx || !beatsPlaying) return;
+        const g = grooves[grooveIdx];
+        const t = ctx.currentTime;
+        const s = stepIdx % 16;
+
+        // 808 Kick
+        if (g.kick[s]) {
+          const osc = ctx.createOscillator();
+          const gn = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(145, t);
+          osc.frequency.exponentialRampToValueAtTime(38, t + 0.14);
+          gn.gain.setValueAtTime(0.9, t);
+          gn.gain.exponentialRampToValueAtTime(0.001, t + 0.22);
+          osc.connect(gn); gn.connect(beatMaster);
+          osc.start(t); osc.stop(t + 0.23);
+        }
+        // Snare
+        if (g.snare[s]) {
+          const buf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * 0.11), ctx.sampleRate);
+          const d = buf.getChannelData(0);
+          for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.exp(-i / (d.length * 0.35));
+          const src = ctx.createBufferSource();
+          src.buffer = buf;
+          const flt = ctx.createBiquadFilter();
+          flt.type = 'highpass'; flt.frequency.value = 950;
+          const gn = ctx.createGain();
+          gn.gain.setValueAtTime(0.55, t);
+          gn.gain.exponentialRampToValueAtTime(0.001, t + 0.11);
+          src.connect(flt); flt.connect(gn); gn.connect(beatMaster);
+          src.start(t);
+        }
+        // Hi-Hat
+        if (g.hat[s]) {
+          const buf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * 0.035), ctx.sampleRate);
+          const d = buf.getChannelData(0);
+          for (let i = 0; i < d.length; i++) d[i] = (Math.random() * 2 - 1) * Math.exp(-i / (d.length * 0.25));
+          const src = ctx.createBufferSource();
+          src.buffer = buf;
+          const flt = ctx.createBiquadFilter();
+          flt.type = 'highpass'; flt.frequency.value = 6500;
+          const gn = ctx.createGain();
+          gn.gain.setValueAtTime(0.22, t);
+          gn.gain.exponentialRampToValueAtTime(0.001, t + 0.035);
+          src.connect(flt); flt.connect(gn); gn.connect(beatMaster);
+          src.start(t);
+        }
+        // Funk / Synth Bass
+        if (g.bass[s] > 0) {
+          const osc = ctx.createOscillator();
+          const flt = ctx.createBiquadFilter();
+          const gn = ctx.createGain();
+          osc.type = grooveIdx === 1 ? 'triangle' : 'sawtooth';
+          osc.frequency.setValueAtTime(g.bass[s], t);
+          flt.type = 'lowpass';
+          flt.frequency.setValueAtTime(420, t);
+          flt.frequency.exponentialRampToValueAtTime(140, t + 0.18);
+          gn.gain.setValueAtTime(0.38, t);
+          gn.gain.exponentialRampToValueAtTime(0.001, t + 0.2);
+          osc.connect(flt); flt.connect(gn); gn.connect(beatMaster);
+          osc.start(t); osc.stop(t + 0.21);
+        }
+        // Lead Pluck
+        if (g.lead[s] > 0) {
+          const osc = ctx.createOscillator();
+          const gn = ctx.createGain();
+          osc.type = grooveIdx === 2 ? 'square' : 'triangle';
+          osc.frequency.setValueAtTime(g.lead[s], t);
+          gn.gain.setValueAtTime(0.14, t);
+          gn.gain.exponentialRampToValueAtTime(0.001, t + 0.19);
+          osc.connect(gn); gn.connect(beatMaster);
+          osc.start(t); osc.stop(t + 0.2);
+        }
+        stepIdx++;
+      }
+
+      function updateBeatsUI() {
+        const label = grooves[grooveIdx].name;
+        dockBeatsBtn.classList.toggle('fire-active', beatsPlaying);
+        dockBeatsBtn.textContent = beatsPlaying ? '🎹 ' + label : '🎹 313 Beats';
+        beatsHudState.textContent = beatsPlaying ? label : 'BEATS: OFF';
+      }
+
+      function startBeatLoop() {
+        if (beatTimer) clearInterval(beatTimer);
+        const stepMs = (60 / grooves[grooveIdx].bpm / 4) * 1000;
+        beatTimer = setInterval(playStep, stepMs);
+      }
+
+      function toggleBeats(cycleOnActive) {
+        if (!beatsPlaying) {
+          beatsPlaying = true;
+          stepIdx = 0;
+          initBeatBus();
+          startBeatLoop();
+          showToast('🎹 ALLEY BOOMBOX LIVE: ' + grooves[grooveIdx].name, 'Zero MP3s — 100% Web Audio synth! Flames now pulse to the bass.');
+        } else if (cycleOnActive) {
+          grooveIdx = (grooveIdx + 1) % grooves.length;
+          if (grooveIdx === 0) {
+            beatsPlaying = false;
+            clearInterval(beatTimer);
+            beatTimer = null;
+            window.__tcBassEnergy = 0;
+          } else {
+            startBeatLoop();
+            showToast('🎹 GROOVE SWITCHED: ' + grooves[grooveIdx].name, 'Click again to cycle or stop the Boombox.');
+          }
+        } else {
+          beatsPlaying = false;
+          clearInterval(beatTimer);
+          beatTimer = null;
+          window.__tcBassEnergy = 0;
+        }
+        updateBeatsUI();
+      }
+      window.__tcToggleBeats = () => toggleBeats(true);
+      dockBeatsBtn.addEventListener('click', () => toggleBeats(true));
+      hudBoomboxChip.addEventListener('click', () => toggleBeats(true));
+
+      function drawHudEq() {
+        eqCtx.clearRect(0, 0, 58, 16);
+        const bars = 10;
+        const barW = 4;
+        if (beatsPlaying && beatAnalyser && freqData) {
+          beatAnalyser.getByteFrequencyData(freqData);
+          const bassAvg = (freqData[0] + freqData[1] + freqData[2]) / (3 * 255);
+          window.__tcBassEnergy = bassAvg;
+          for (let i = 0; i < bars; i++) {
+            const val = freqData[i] / 255;
+            const bh = Math.max(2, val * 15);
+            eqCtx.fillStyle = i < 3 ? '#ff5a1f' : (i < 7 ? '#f5b429' : '#4ef028');
+            eqCtx.fillRect(i * 6, 16 - bh, barW, bh);
+          }
+        } else {
+          window.__tcBassEnergy = 0;
+          for (let i = 0; i < bars; i++) {
+            eqCtx.fillStyle = 'rgba(78, 240, 40, 0.35)';
+            eqCtx.fillRect(i * 6, 13, barW, 3);
+          }
+        }
+        requestAnimationFrame(drawHudEq);
+      }
+      drawHudEq();
+
+      /* ============================================================
+         12. WARP-CAN FRENZY — 60FPS HTML5 CANVAS ARCADE MINI-GAME
+         ============================================================ */
+      const arcadeModal = document.getElementById('arcadeModal');
+      const arcadeCanvas = document.getElementById('arcadeCanvas');
+      const gCtx = arcadeCanvas.getContext('2d');
+      const arcadeOverlay = document.getElementById('arcadeOverlay');
+      const arcOverlayTitle = document.getElementById('arcOverlayTitle');
+      const arcOverlayDesc = document.getElementById('arcOverlayDesc');
+      const arcStartBtn = document.getElementById('arcStartBtn');
+      const arcCloseBtn = document.getElementById('arcCloseBtn');
+      const dockGameBtn = document.getElementById('dockGameBtn');
+      const arcScoreEl = document.getElementById('arcScore');
+      const arcBestEl = document.getElementById('arcBest');
+      const arcLivesEl = document.getElementById('arcLives');
+
+      let arcRunning = false;
+      let arcRaf = null;
+      let arcScore = 0;
+      let arcBest = Number(localStorage.getItem('trashcat_arcade_best') || 0);
+      let arcLives = 3;
+      let arcCombo = 0;
+      let arcFireTimer = 0;
+      let arcShake = 0;
+      let arcSpawnTick = 0;
+      arcBestEl.textContent = arcBest;
+
+      const player = { x: 360, y: 392, w: 66, h: 46, vx: 0, speed: 7.4, facing: 1 };
+      const keys = { left: false, right: false };
+      let drops = [];
+      let arcParts = [];
+
+      function spawnArcBurst(x, y, col, n) {
+        for (let i = 0; i < n; i++) {
+          const ang = Math.random() * Math.PI * 2;
+          const spd = 1.5 + Math.random() * 4.5;
+          arcParts.push({
+            x, y,
+            vx: Math.cos(ang) * spd,
+            vy: Math.sin(ang) * spd - 1.2,
+            life: 1,
+            r: 2.5 + Math.random() * 3.5,
+            col
+          });
+        }
+      }
+
+      function drawMrMeow(x, y, fireOn) {
+        gCtx.save();
+        gCtx.translate(x, y);
+        if (fireOn) {
+          gCtx.shadowColor = '#ff5a1f';
+          gCtx.shadowBlur = 22;
+        }
+        // Body
+        gCtx.fillStyle = '#9c7853';
+        gCtx.strokeStyle = '#000';
+        gCtx.lineWidth = 2.5;
+        gCtx.beginPath();
+        gCtx.roundRect(-24, -14, 48, 34, 12);
+        gCtx.fill(); gCtx.stroke();
+        // Tabby stripes
+        gCtx.strokeStyle = '#3b2818';
+        gCtx.lineWidth = 2;
+        gCtx.beginPath();
+        gCtx.moveTo(-14, -10); gCtx.lineTo(-14, 4);
+        gCtx.moveTo(0, -12); gCtx.lineTo(0, 2);
+        gCtx.moveTo(14, -10); gCtx.lineTo(14, 4);
+        gCtx.stroke();
+        // Glowing Yellow Eyes
+        gCtx.fillStyle = fireOn ? '#4ef028' : '#ffe45e';
+        gCtx.beginPath();
+        gCtx.arc(-9, -2, 4.5, 0, Math.PI * 2);
+        gCtx.arc(9, -2, 4.5, 0, Math.PI * 2);
+        gCtx.fill();
+        gCtx.fillStyle = '#000';
+        gCtx.fillRect(-10, -4, 2, 4);
+        gCtx.fillRect(8, -4, 2, 4);
+        // Amber-Crimson Bowtie (no pink!)
+        gCtx.fillStyle = '#d97706';
+        gCtx.beginPath();
+        gCtx.moveTo(0, 11); gCtx.lineTo(-9, 6); gCtx.lineTo(-9, 16); gCtx.closePath();
+        gCtx.moveTo(0, 11); gCtx.lineTo(9, 6); gCtx.lineTo(9, 16); gCtx.closePath();
+        gCtx.fill();
+        // Tilted Trash-Can Lid Hat
+        gCtx.save();
+        gCtx.rotate(-0.18);
+        gCtx.fillStyle = '#94a3b8';
+        gCtx.strokeStyle = '#000';
+        gCtx.lineWidth = 2;
+        gCtx.beginPath();
+        gCtx.ellipse(0, -17, 26, 7, 0, 0, Math.PI * 2);
+        gCtx.fill(); gCtx.stroke();
+        gCtx.strokeStyle = '#475569';
+        gCtx.lineWidth = 3;
+        gCtx.beginPath();
+        gCtx.arc(0, -23, 6, Math.PI, 0);
+        gCtx.stroke();
+        gCtx.restore();
+        gCtx.restore();
+      }
+
+      function updateArcadeHUD() {
+        arcScoreEl.textContent = arcScore;
+        arcBestEl.textContent = arcBest;
+        arcLivesEl.textContent = '❤️'.repeat(Math.max(0, arcLives)) || '💀';
+      }
+
+      function startArcadeGame() {
+        arcScore = 0;
+        arcLives = 3;
+        arcCombo = 0;
+        arcFireTimer = 0;
+        arcShake = 0;
+        arcSpawnTick = 0;
+        drops = [];
+        arcParts = [];
+        player.x = 360;
+        arcRunning = true;
+        arcadeOverlay.classList.add('hidden');
+        updateArcadeHUD();
+        playSound('warp');
+        if (arcRaf) cancelAnimationFrame(arcRaf);
+        arcadeLoop();
+      }
+
+      function endArcadeGame() {
+        arcRunning = false;
+        if (arcScore > arcBest) {
+          arcBest = arcScore;
+          localStorage.setItem('trashcat_arcade_best', String(arcBest));
+        }
+        updateArcadeHUD();
+        arcOverlayTitle.textContent = '💥 ALLEY RUN OVER! SCORE: ' + arcScore;
+        arcOverlayDesc.innerHTML = 'High Score: <strong>' + arcBest + '</strong>. Mr. Meow Meow shook off the raccoon dust and is ready for Round 2.';
+        arcStartBtn.textContent = '🔥 PLAY AGAIN';
+        arcadeOverlay.classList.remove('hidden');
+        playSound('smack');
+      }
+
+      function arcadeLoop() {
+        if (!arcRunning) return;
+        const W = arcadeCanvas.width;
+        const H = arcadeCanvas.height;
+
+        // Movement
+        if (keys.left) player.x -= player.speed;
+        if (keys.right) player.x += player.speed;
+        player.x = Math.max(36, Math.min(W - 36, player.x));
+
+        // Spawn logic (ramps with score)
+        arcSpawnTick++;
+        const spawnRate = Math.max(22, 46 - Math.floor(arcScore / 120));
+        if (arcSpawnTick % spawnRate === 0) {
+          const r = Math.random();
+          let type = 'fry', emoji = '🍟', pts = 10, spd = 3.2 + Math.random() * 1.8, hazard = false;
+          if (r > 0.88) { type = 'warp'; emoji = '🟢'; pts = 50; spd = 4.2; }
+          else if (r > 0.72) { type = 'fish'; emoji = '🐟'; pts = 25; spd = 3.8; }
+          else if (r < 0.28) { type = 'raccoon'; emoji = '🦝'; pts = 0; spd = 3.4 + Math.random() * 2.2; hazard = true; }
+          else if (r < 0.36) { type = 'swipe'; emoji = '💥'; pts = 0; spd = 4.6 + Math.random() * 1.8; hazard = true; }
+          drops.push({ x: 32 + Math.random() * (W - 64), y: -24, type, emoji, pts, spd, hazard, rot: 0 });
+        }
+
+        if (arcFireTimer > 0) {
+          arcFireTimer--;
+          if (arcFireTimer % 2 === 0) spawnArcBurst(player.x + (Math.random() - 0.5) * 34, player.y + 8, '#ff5a1f', 1);
+        }
+
+        // Render Background
+        gCtx.save();
+        if (arcShake > 0) {
+          gCtx.translate((Math.random() - 0.5) * arcShake, (Math.random() - 0.5) * arcShake);
+          arcShake *= 0.86;
+          if (arcShake < 0.4) arcShake = 0;
+        }
+        const bgGrad = gCtx.createLinearGradient(0, 0, 0, H);
+        bgGrad.addColorStop(0, '#090d18');
+        bgGrad.addColorStop(0.75, '#121826');
+        bgGrad.addColorStop(1, '#1a120a');
+        gCtx.fillStyle = bgGrad;
+        gCtx.fillRect(0, 0, W, H);
+
+        // Brick skyline silhouette
+        gCtx.fillStyle = 'rgba(78, 240, 40, 0.06)';
+        for (let bx = 0; bx < W; bx += 90) {
+          const bh = 90 + ((bx * 37) % 110);
+          gCtx.fillRect(bx + 6, H - 58 - bh, 72, bh);
+        }
+        // Alley ground
+        gCtx.fillStyle = '#1c222e';
+        gCtx.fillRect(0, H - 40, W, 40);
+        gCtx.strokeStyle = arcFireTimer > 0 ? '#ff5a1f' : '#4ef028';
+        gCtx.lineWidth = 3;
+        gCtx.beginPath(); gCtx.moveTo(0, H - 40); gCtx.lineTo(W, H - 40); gCtx.stroke();
+
+        // Overdrive banner
+        if (arcFireTimer > 0) {
+          gCtx.fillStyle = '#ffae42';
+          gCtx.font = 'bold 16px "JetBrains Mono", monospace';
+          gCtx.textAlign = 'center';
+          gCtx.fillText('🔥 COMPIZ FIRE OVERDRIVE! RAM RACCOONS FOR +40 🔥', W / 2, 28);
+        } else if (arcCombo >= 3) {
+          gCtx.fillStyle = '#8bff5c';
+          gCtx.font = 'bold 15px "JetBrains Mono", monospace';
+          gCtx.textAlign = 'center';
+          gCtx.fillText('⚡ ' + arcCombo + 'x ALLEY COMBO!', W / 2, 28);
+        }
+
+        // Update & draw drops
+        gCtx.textAlign = 'center';
+        gCtx.textBaseline = 'middle';
+        gCtx.font = '28px sans-serif';
+        for (let i = drops.length - 1; i >= 0; i--) {
+          const d = drops[i];
+          d.y += d.spd;
+          gCtx.fillText(d.emoji, d.x, d.y);
+
+          // Collision
+          if (Math.abs(d.x - player.x) < 38 && Math.abs(d.y - player.y) < 32) {
+            if (d.hazard) {
+              if (arcFireTimer > 0) {
+                arcScore += 40;
+                spawnArcBurst(d.x, d.y, '#ff5a1f', 14);
+                playSound('fire');
+              } else {
+                arcLives--;
+                arcCombo = 0;
+                arcShake = 14;
+                spawnArcBurst(player.x, player.y, '#ff5a1f', 16);
+                playSound('smack');
+                if (arcLives <= 0) {
+                  drops.splice(i, 1);
+                  endArcadeGame();
+                  gCtx.restore();
+                  return;
+                }
+              }
+            } else {
+              arcCombo++;
+              const bonus = arcCombo >= 5 ? 1.5 : 1;
+              arcScore += Math.round(d.pts * bonus);
+              if (d.type === 'warp') {
+                arcFireTimer = 260;
+                playSound('warp');
+                spawnArcBurst(d.x, d.y, '#4ef028', 18);
+              } else {
+                playSound('boing');
+                spawnArcBurst(d.x, d.y, '#f5b429', 10);
+              }
+            }
+            if (arcScore > arcBest) {
+              arcBest = arcScore;
+              localStorage.setItem('trashcat_arcade_best', String(arcBest));
+            }
+            updateArcadeHUD();
+            drops.splice(i, 1);
+            continue;
+          }
+          if (d.y > H + 30) {
+            if (!d.hazard) arcCombo = 0;
+            drops.splice(i, 1);
+          }
+        }
+
+        // Particles
+        for (let i = arcParts.length - 1; i >= 0; i--) {
+          const p = arcParts[i];
+          p.x += p.vx; p.y += p.vy; p.vy += 0.14; p.life -= 0.035;
+          if (p.life <= 0) { arcParts.splice(i, 1); continue; }
+          gCtx.globalAlpha = p.life;
+          gCtx.fillStyle = p.col;
+          gCtx.beginPath(); gCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2); gCtx.fill();
+        }
+        gCtx.globalAlpha = 1;
+
+        drawMrMeow(player.x, player.y, arcFireTimer > 0);
+        gCtx.restore();
+        arcRaf = requestAnimationFrame(arcadeLoop);
+      }
+
+      function openArcade() {
+        arcadeModal.classList.add('open');
+        playSound('boing');
+      }
+      function closeArcade() {
+        arcRunning = false;
+        if (arcRaf) cancelAnimationFrame(arcRaf);
+        arcadeModal.classList.remove('open');
+        arcadeOverlay.classList.remove('hidden');
+      }
+      window.__tcOpenArcade = openArcade;
+      dockGameBtn.addEventListener('click', openArcade);
+      arcStartBtn.addEventListener('click', startArcadeGame);
+      arcCloseBtn.addEventListener('click', closeArcade);
+
+      arcadeCanvas.addEventListener('pointermove', (e) => {
+        if (!arcRunning) return;
+        const rect = arcadeCanvas.getBoundingClientRect();
+        player.x = ((e.clientX - rect.left) / rect.width) * arcadeCanvas.width;
+      });
+      window.addEventListener('keydown', (e) => {
+        if (e.key === 'ArrowLeft' || e.key.toLowerCase() === 'a') keys.left = true;
+        if (e.key === 'ArrowRight' || e.key.toLowerCase() === 'd') keys.right = true;
+      });
+      window.addEventListener('keyup', (e) => {
+        if (e.key === 'ArrowLeft' || e.key.toLowerCase() === 'a') keys.left = false;
+        if (e.key === 'ArrowRight' || e.key.toLowerCase() === 'd') keys.right = false;
+      });
+
+      /* ============================================================
+         13. COMPIZ FUSION 3D EXPO MULTI-WINDOW OVERVIEW
+         ============================================================ */
+      const expoModal = document.getElementById('expoModal');
+      const expoGrid = document.getElementById('expoGrid');
+      const dockExpoBtn = document.getElementById('dockExpoBtn');
+      const expoCloseBtn = document.getElementById('expoCloseBtn');
+      const expoBurnAllBtn = document.getElementById('expoBurnAllBtn');
+      const expoRestoreAllBtn = document.getElementById('expoRestoreAllBtn');
+
+      const expoMeta = [
+        { id: 'the-vault', winId: 'vault', icon: '📚', title: 'THE SERIES VAULT', desc: 'Book 1 (Unleashed), Book 2 (Motor City), & side-by-side 3D covers.' },
+        { id: 'free-comic', winId: 'comic', icon: '💥', title: 'OFFICIAL COMIC PDF', desc: 'Full-color Book 2 Comic (~80 MB) — read online or download free.' },
+        { id: 'warp-map', winId: 'warpmap', icon: '🌀', title: 'WARP-CAN MULTIVERSE MAP', desc: 'Jump across Wyoming, Show Low AZ, Mullins SC, and Detroit 313.' },
+        { id: 'crew-dossier', winId: 'dossier', icon: '🐾', title: 'CREW DOSSIER', desc: 'Interactive dossiers for Mr. Meow Meow, Tom, Snuggle-Ball, Mittens, Ki-Ki E & Toofee.' },
+        { id: 'warp-terminal', winId: 'terminal', icon: '💻', title: 'WARP-CAN OS TERMINAL', desc: 'Run live bash commands, drop haikus, trace Tyrone, and fire up Easter eggs.' },
+        { id: 'feed-the-trashcats', winId: 'cashapp', icon: '🍗', title: 'FEED THE TRASHCATS', desc: 'Optional Cash App tip jar ($Radiobee999) fueling Book 3 & kibble.' }
+      ];
+
+      function renderExpoGrid() {
+        expoGrid.innerHTML = '';
+        expoMeta.forEach((m, i) => {
+          const el = document.getElementById(m.id);
+          const isHidden = el && el.classList.contains('is-minimized');
+          const tile = document.createElement('button');
+          tile.type = 'button';
+          tile.className = 'expo-tile' + (isHidden ? ' burned' : '');
+          tile.innerHTML =
+            '<div class="expo-tile-bar"><span>WIN 0' + (i + 1) + '</span><span>' + (isHidden ? '🔥 BURNED' : '● LIVE') + '</span></div>' +
+            '<h3>' + m.icon + ' ' + m.title + '</h3>' +
+            '<p>' + m.desc + '</p>';
+          tile.addEventListener('click', () => {
+            closeExpo();
+            if (el) {
+              if (el.classList.contains('is-minimized')) {
+                const pill = document.querySelector('#minimizedDockSlot [data-restore="' + m.winId + '"]');
+                if (pill) pill.click();
+                else el.classList.remove('is-minimized', 'burning-out');
+              }
+              el.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              igniteElementBorder(el, 650);
+              playSound('warp');
+            }
+          });
+          expoGrid.appendChild(tile);
+        });
+      }
+
+      function openExpo() {
+        renderExpoGrid();
+        expoModal.classList.add('open');
+        playSound('warp');
+      }
+      function closeExpo() {
+        expoModal.classList.remove('open');
+        playSound('boing');
+      }
+      window.__tcOpenExpo = openExpo;
+      dockExpoBtn.addEventListener('click', openExpo);
+      expoCloseBtn.addEventListener('click', closeExpo);
+
+      expoBurnAllBtn.addEventListener('click', () => {
+        closeExpo();
+        playSound('fire');
+        document.querySelectorAll('.compiz-window:not(.is-minimized) .win-btn-burn').forEach((btn, idx) => {
+          setTimeout(() => btn.click(), idx * 140);
+        });
+      });
+      expoRestoreAllBtn.addEventListener('click', () => {
+        closeExpo();
+        playSound('warp');
+        document.querySelectorAll('#minimizedDockSlot button').forEach((pill, idx) => {
+          setTimeout(() => pill.click(), idx * 90);
+        });
+      });
+
+      /* ============================================================
+         14. COMPIZ 2D RIGID-BODY GRAVITY PHYSICS + KONAMI OVERDRIVE
+         ============================================================ */
+      const dockGravityBtn = document.getElementById('dockGravityBtn');
+      let gravityOn = false;
+      let gravBodies = [];
+      let gravRaf = null;
+      let draggedBody = null;
+
+      function toggleGravity() {
+        gravityOn = !gravityOn;
+        document.body.classList.toggle('gravity-active', gravityOn);
+        dockGravityBtn.classList.toggle('fire-active', gravityOn);
+        dockGravityBtn.textContent = gravityOn ? '🧲 Gravity: ON' : '🧲 Gravity';
+        playSound(gravityOn ? 'smack' : 'boing');
+
+        if (gravityOn) {
+          gravBodies = [];
+          const targets = document.querySelectorAll('.hud-chip, .street-pill, .wanted-tag');
+          targets.forEach((el) => {
+            const rect = el.getBoundingClientRect();
+            const body = {
+              el,
+              x: 0, y: 0,
+              vx: (Math.random() - 0.5) * 9,
+              vy: -3 - Math.random() * 5,
+              rot: 0,
+              vrot: (Math.random() - 0.5) * 6,
+              baseTop: rect.top,
+              baseLeft: rect.left,
+              w: rect.width,
+              h: rect.height
+            };
+            el.style.transition = 'none';
+            el.style.position = 'relative';
+            el.style.zIndex = '50';
+            body._down = (e) => {
+              if (!gravityOn) return;
+              e.preventDefault();
+              draggedBody = { body, lastX: e.clientX, lastY: e.clientY };
+            };
+            el.addEventListener('pointerdown', body._down);
+            gravBodies.push(body);
+          });
+          showToast('🧲 COMPIZ GRAVITY UNLEASHED!', 'Grab & fling the falling badges with your mouse! Click Gravity again to snap back.');
+          gravityStep();
+        } else {
+          if (gravRaf) cancelAnimationFrame(gravRaf);
+          gravBodies.forEach((b) => {
+            b.el.removeEventListener('pointerdown', b._down);
+            b.el.style.transition = 'transform 0.55s cubic-bezier(0.2, 1.25, 0.4, 1)';
+            b.el.style.transform = '';
+            b.el.style.zIndex = '';
+          });
+          gravBodies = [];
+        }
+      }
+
+      function gravityStep() {
+        if (!gravityOn) return;
+        const floorY = window.innerHeight - 96;
+        for (const b of gravBodies) {
+          if (draggedBody && draggedBody.body === b) continue;
+          b.vy += 0.52;
+          b.x += b.vx;
+          b.y += b.vy;
+          b.rot += b.vrot;
+
+          const curY = b.baseTop + b.y + b.h;
+          if (curY > floorY) {
+            b.y = floorY - b.baseTop - b.h;
+            b.vy *= -0.62;
+            b.vx *= 0.88;
+            b.vrot *= 0.82;
+            if (Math.abs(b.vy) < 1.2) b.vy = 0;
+          }
+          const curX = b.baseLeft + b.x;
+          if (curX < 10) { b.x = 10 - b.baseLeft; b.vx *= -0.7; }
+          if (curX + b.w > window.innerWidth - 10) {
+            b.x = window.innerWidth - 10 - b.baseLeft - b.w;
+            b.vx *= -0.7;
+          }
+          b.el.style.transform = `translate3d(${b.x.toFixed(1)}px, ${b.y.toFixed(1)}px, 0) rotate(${b.rot.toFixed(1)}deg)`;
+        }
+        gravRaf = requestAnimationFrame(gravityStep);
+      }
+
+      window.addEventListener('pointermove', (e) => {
+        if (!draggedBody) return;
+        const dx = e.clientX - draggedBody.lastX;
+        const dy = e.clientY - draggedBody.lastY;
+        draggedBody.body.x += dx;
+        draggedBody.body.y += dy;
+        draggedBody.body.vx = dx * 1.3;
+        draggedBody.body.vy = dy * 1.3;
+        draggedBody.lastX = e.clientX;
+        draggedBody.lastY = e.clientY;
+        draggedBody.body.el.style.transform = `translate3d(${draggedBody.body.x.toFixed(1)}px, ${draggedBody.body.y.toFixed(1)}px, 0) rotate(${draggedBody.body.rot.toFixed(1)}deg)`;
+      });
+      window.addEventListener('pointerup', () => { draggedBody = null; });
+      window.__tcToggleGravity = toggleGravity;
+      dockGravityBtn.addEventListener('click', toggleGravity);
+
+      // Konami Code + Panther Overdrive
+      const konamiSeq = ['arrowup','arrowup','arrowdown','arrowdown','arrowleft','arrowright','arrowleft','arrowright','b','a'];
+      let konamiPos = 0;
+
+      function triggerOverdrive() {
+        if (!firewallActive) toggleFirewall();
+        if (!beatsPlaying) toggleBeats(false);
+        playSound('warp');
+        for (let i = 0; i < 4; i++) setTimeout(spawnLightningBolt, i * 160);
+        burstFromElement(document.querySelector('header') || document.body, 28, ['🔥', '🍟', '⚡', '🐾', '🟢']);
+        showToast('⚡ PANTHER OF THE HOOD OVERDRIVE!', 'Konami Code unlocked! Alley Firewall + 313 Boombox + Static Storm active!');
+      }
+      window.__tcTriggerOverdrive = triggerOverdrive;
+
+      // Extended keyboard shortcuts (B = Beats, G = Game, E = Expo, Esc closes all)
+      window.addEventListener('keydown', (e) => {
+        const k = e.key.toLowerCase();
+        if (k === konamiSeq[konamiPos]) {
+          konamiPos++;
+          if (konamiPos === konamiSeq.length) {
+            konamiPos = 0;
+            triggerOverdrive();
+          }
+        } else {
+          konamiPos = 0;
+        }
+        if (document.activeElement === termInput) return;
+        if (e.key === 'Escape') {
+          if (arcadeModal.classList.contains('open')) closeArcade();
+          if (expoModal.classList.contains('open')) closeExpo();
+          return;
+        }
+        if (arcadeModal.classList.contains('open') || expoModal.classList.contains('open') || cubeModal.classList.contains('open')) return;
+        if (k === 'b') toggleBeats(true);
+        else if (k === 'g') openArcade();
+        else if (k === 'e') openExpo();
       });
 
       window.addEventListener('load', () => {
