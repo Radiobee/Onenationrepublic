@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Trash Cat Chronicles: Book 2 | FREE BOOK & COMIC — From Mullins to Motor City</title>
-  <meta name="description" content="Grab your FREE copy of The Trash Cat Chronicles: Book 2 — From Mullins to Motor City: The Panther of the Hood, plus the FREE Official Book 2 Comic PDF! Download on the house & Feed the Trashcats!" />
-  <meta property="og:title" content="The Trash Cat Chronicles: Book 2 | FREE BOOK & COMIC" />
-  <meta property="og:description" content="From Mullins to Motor City: The Panther of the Hood. Download or read Book 2 AND the Official Comic PDF completely FREE — on the house!" />
-  <meta property="og:image" content="https://onenationrepublic.com/Trash%20Cats%20book%202%20cover.jpeg" />
+  <title>The Trash Cat Chronicles HQ | FREE Book 1, Book 2 &amp; Official Comic</title>
+  <meta name="description" content="Official home of The Trash Cat Chronicles! Grab Book 1 (From Wyoming to the White Mountains), Book 2 (From Mullins to Motor City), and the Official Full-Color Comic PDF — 100% FREE on the house!" />
+  <meta property="og:title" content="The Trash Cat Chronicles HQ | FREE Book 1, Book 2 &amp; Comic" />
+  <meta property="og:description" content="From Wyoming to the White Mountains to Motor City. Download or read Book 1, Book 2, and the Official Comic PDF completely FREE — on the house!" />
+  <meta property="og:image" content="https://onenationrepublic.com/trashcats%20book%201%20cover.jpeg" />
   <meta property="og:url" content="https://onenationrepublic.com/trashcat.html" />
   <meta property="og:type" content="website" />
   <meta name="twitter:card" content="summary_large_image" />
@@ -17,42 +17,61 @@
   <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Bebas+Neue&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
   <style>
     :root {
-      --alley-black: #090a0f;
-      --alley-card: rgba(16, 18, 26, 0.92);
+      --alley-black: #08090d;
+      --alley-card: rgba(15, 18, 25, 0.92);
       --steel-dark: #1d222c;
       --steel-border: #3a4252;
       --toxic-green: #4ef028;
       --toxic-bright: #8bff5c;
-      --toxic-deep: #1e9e14;
+      --toxic-deep: #166534;
       --cashapp-green: #00D632;
-      --rust-gold: #f0b429;
-      --sunset-orange: #e05a1e;
+      --rust-gold: #f5b429;
+      --fire-orange: #ff5a1f;
+      --fire-red: #dc2626;
+      --fire-yellow: #fde047;
       --electric-cyan: #38e8ff;
-      --neon-pink: #ff3e9d;
       --text-primary: #f8fafc;
       --text-secondary: #cbd5e1;
       --text-muted: #94a3b8;
       --bg-grad-1: rgba(78, 240, 40, 0.16);
       --bg-grad-2: rgba(56, 232, 255, 0.14);
-      --bg-grad-3: rgba(224, 90, 30, 0.24);
-      --bg-grad-4: rgba(58, 26, 62, 0.28);
+      --bg-grad-3: rgba(255, 90, 31, 0.24);
+      --bg-grad-4: rgba(20, 38, 32, 0.45);
     }
 
-    /* Mullins, SC Shingle Roof Twilight Theme */
-    body.theme-mullins {
-      --bg-grad-1: rgba(240, 180, 41, 0.22);
-      --bg-grad-2: rgba(224, 90, 30, 0.22);
-      --bg-grad-3: rgba(140, 45, 95, 0.30);
-      --bg-grad-4: rgba(28, 18, 42, 0.40);
+    /* 4-Zone Warp-Can Atmospheric Themes */
+    body.zone-wyoming {
+      --bg-grad-1: rgba(245, 180, 41, 0.24);
+      --bg-grad-2: rgba(78, 240, 40, 0.18);
+      --bg-grad-3: rgba(180, 83, 9, 0.28);
+      --bg-grad-4: rgba(18, 24, 20, 0.55);
+    }
+    body.zone-whitemountains {
+      --bg-grad-1: rgba(78, 240, 40, 0.24);
+      --bg-grad-2: rgba(56, 232, 255, 0.22);
+      --bg-grad-3: rgba(20, 83, 45, 0.42);
+      --bg-grad-4: rgba(10, 22, 18, 0.65);
+    }
+    body.zone-mullins {
+      --bg-grad-1: rgba(245, 180, 41, 0.28);
+      --bg-grad-2: rgba(255, 90, 31, 0.24);
+      --bg-grad-3: rgba(180, 83, 9, 0.34);
+      --bg-grad-4: rgba(32, 20, 14, 0.55);
+    }
+    body.zone-detroit {
+      --bg-grad-1: rgba(78, 240, 40, 0.18);
+      --bg-grad-2: rgba(56, 232, 255, 0.18);
+      --bg-grad-3: rgba(255, 90, 31, 0.30);
+      --bg-grad-4: rgba(22, 18, 16, 0.55);
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
     html, body { max-width: 100%; overflow-x: hidden; scroll-behavior: smooth; }
     ::selection { background: var(--toxic-green); color: #000; }
     ::-webkit-scrollbar { width: 9px; }
     ::-webkit-scrollbar-track { background: #07080c; }
     ::-webkit-scrollbar-thumb {
-      background: linear-gradient(180deg, var(--toxic-green), var(--rust-gold), var(--sunset-orange));
+      background: linear-gradient(180deg, var(--toxic-green), var(--rust-gold), var(--fire-orange));
       border-radius: 4px;
     }
 
@@ -64,11 +83,10 @@
       -webkit-font-smoothing: antialiased;
       position: relative;
       overflow-wrap: anywhere;
-      padding-bottom: 92px;
+      padding-bottom: 108px;
       transition: filter 0.3s ease;
     }
 
-    /* Screen Shake for Toofee's SMACK */
     body.screen-shake {
       animation: smackShake 0.42s cubic-bezier(0.36, 0.07, 0.19, 0.97) both;
     }
@@ -81,42 +99,50 @@
       75% { transform: translate3d(-4px, 2px, 0) rotate(-0.4deg); }
     }
 
-    /* Static Paint Cursor Mode */
-    body.paint-mode {
+    body.fire-write-mode {
       cursor: crosshair;
       user-select: none;
     }
 
-    /* Gritty Motor City Twilight & Alley Backdrop */
+    /* Atmospheric Alley & Multiverse Backdrop */
     .alley-bg {
       position: fixed;
       inset: 0;
       z-index: -3;
       background:
-        radial-gradient(circle at 18% 85%, var(--bg-grad-1) 0%, transparent 45%),
-        radial-gradient(circle at 84% 72%, var(--bg-grad-2) 0%, transparent 40%),
-        radial-gradient(circle at 50% 8%, var(--bg-grad-3) 0%, var(--bg-grad-4) 38%, #090a0f 78%);
+        radial-gradient(circle at 16% 86%, var(--bg-grad-1) 0%, transparent 46%),
+        radial-gradient(circle at 84% 72%, var(--bg-grad-2) 0%, transparent 42%),
+        radial-gradient(circle at 50% 6%, var(--bg-grad-3) 0%, var(--bg-grad-4) 40%, #08090d 80%);
       transition: background 0.8s ease;
     }
 
-    /* Subtle Comic Halftone Texture Overlay */
     .halftone-overlay {
       position: fixed;
       inset: 0;
       z-index: -2;
       pointer-events: none;
-      opacity: 0.12;
+      opacity: 0.11;
       background-image: radial-gradient(rgba(255, 255, 255, 0.35) 1px, transparent 1px);
       background-size: 14px 14px;
     }
 
-    /* Multi-layer Living Compiz Canvas */
-    #trashcat-canvas {
+    /* Multi-Layer Living Compiz Canvas (Behind content for ambient + rain) */
+    #ambient-canvas {
       position: fixed;
       inset: 0;
       width: 100vw;
       height: 100vh;
       z-index: 0;
+      pointer-events: none;
+    }
+
+    /* Foreground Compiz Fire & Lightning Canvas (Renders flames OVER windows!) */
+    #fire-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100vw;
+      height: 100vh;
+      z-index: 850;
       pointer-events: none;
     }
 
@@ -130,19 +156,19 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: radial-gradient(circle at center, rgba(78, 240, 40, 0.9) 0%, rgba(16, 120, 20, 0.75) 30%, rgba(0, 0, 0, 0.95) 75%);
+      background: radial-gradient(circle at center, rgba(78, 240, 40, 0.92) 0%, rgba(16, 120, 20, 0.78) 32%, rgba(0, 0, 0, 0.96) 76%);
       transition: opacity 0.25s ease;
     }
     #warp-vortex.active {
       opacity: 1;
-      animation: vortexSpin 1s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
+      animation: vortexSpin 1.05s cubic-bezier(0.2, 0.8, 0.2, 1) forwards;
     }
     .vortex-ring {
-      width: 240px;
-      height: 240px;
+      width: 260px;
+      height: 260px;
       border-radius: 50%;
       border: 8px dashed var(--toxic-bright);
-      box-shadow: 0 0 60px var(--toxic-green), inset 0 0 50px var(--electric-cyan);
+      box-shadow: 0 0 65px var(--toxic-green), inset 0 0 55px var(--electric-cyan);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -150,14 +176,15 @@
       font-size: 2rem;
       letter-spacing: 0.08em;
       color: #000;
-      background: rgba(78, 240, 40, 0.85);
+      background: rgba(78, 240, 40, 0.88);
       text-align: center;
-      padding: 16px;
+      padding: 18px;
+      white-space: pre-line;
       animation: spinFast 0.9s linear infinite;
     }
     @keyframes spinFast {
-      from { transform: rotate(0deg) scale(0.7); }
-      50% { transform: rotate(180deg) scale(1.25); }
+      from { transform: rotate(0deg) scale(0.72); }
+      50% { transform: rotate(180deg) scale(1.22); }
       to { transform: rotate(360deg) scale(0.8); }
     }
     @keyframes vortexSpin {
@@ -167,12 +194,42 @@
       100% { opacity: 0; }
     }
 
-    /* City Status Ribbon */
+    /* Main Container */
+    .wrapper {
+      max-width: 960px;
+      width: 100%;
+      margin: 0 auto;
+      padding: 24px 16px 80px;
+      position: relative;
+      z-index: 2;
+      animation: slamIn 0.7s cubic-bezier(0.2, 0.85, 0.3, 1) forwards;
+    }
+
+    @keyframes slamIn {
+      from { opacity: 0; transform: translateY(20px) scale(0.985); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes toxicPulse {
+      0%, 100% { filter: drop-shadow(0 0 10px rgba(78, 240, 40, 0.5)); }
+      50% { filter: drop-shadow(0 0 24px rgba(78, 240, 40, 0.9)); }
+    }
+    @keyframes fireGlowPulse {
+      0%, 100% { box-shadow: 0 0 18px rgba(255, 90, 31, 0.32), 6px 6px 0 #000; }
+      50% { box-shadow: 0 0 34px rgba(245, 180, 41, 0.7), 6px 6px 0 #000; }
+    }
+    @keyframes zapFlicker {
+      0%, 92%, 100% { box-shadow: 0 0 18px rgba(56, 232, 255, 0.22), 6px 6px 0 #000; }
+      94% { box-shadow: 0 0 32px rgba(56, 232, 255, 0.75), 6px 6px 0 #000; }
+      96% { box-shadow: 0 0 10px rgba(56, 232, 255, 0.2), 6px 6px 0 #000; }
+      98% { box-shadow: 0 0 38px rgba(56, 232, 255, 0.9), 6px 6px 0 #000; }
+    }
+
+    /* Live HUD Status Bar */
     .city-hud-bar {
       display: flex;
       justify-content: center;
       align-items: center;
-      gap: 10px;
+      gap: 9px;
       flex-wrap: wrap;
       margin-bottom: 16px;
       font-family: 'JetBrains Mono', monospace;
@@ -180,7 +237,7 @@
       color: var(--toxic-bright);
     }
     .hud-chip {
-      background: rgba(12, 16, 24, 0.88);
+      background: rgba(12, 16, 24, 0.9);
       border: 1px solid rgba(78, 240, 40, 0.45);
       padding: 4px 11px;
       border-radius: 999px;
@@ -188,6 +245,10 @@
       align-items: center;
       gap: 6px;
       box-shadow: 2px 2px 0 #000;
+    }
+    .hud-chip.fire-chip {
+      border-color: rgba(255, 90, 31, 0.65);
+      color: #fde047;
     }
     .hud-dot {
       width: 8px;
@@ -202,31 +263,6 @@
       50% { opacity: 0.3; }
     }
 
-    .wrapper {
-      max-width: 900px;
-      width: 100%;
-      margin: 0 auto;
-      padding: 28px 16px 80px;
-      position: relative;
-      z-index: 2;
-      animation: slamIn 0.7s cubic-bezier(0.2, 0.85, 0.3, 1) forwards;
-    }
-
-    @keyframes slamIn {
-      from { opacity: 0; transform: translateY(22px) scale(0.98); }
-      to { opacity: 1; transform: translateY(0) scale(1); }
-    }
-    @keyframes toxicPulse {
-      0%, 100% { filter: drop-shadow(0 0 10px rgba(78, 240, 40, 0.45)); }
-      50% { filter: drop-shadow(0 0 22px rgba(78, 240, 40, 0.85)); }
-    }
-    @keyframes zapFlicker {
-      0%, 92%, 100% { box-shadow: 0 0 18px rgba(56, 232, 255, 0.22), 6px 6px 0 #000; }
-      94% { box-shadow: 0 0 32px rgba(56, 232, 255, 0.75), 6px 6px 0 #000; }
-      96% { box-shadow: 0 0 10px rgba(56, 232, 255, 0.2), 6px 6px 0 #000; }
-      98% { box-shadow: 0 0 38px rgba(56, 232, 255, 0.9), 6px 6px 0 #000; }
-    }
-
     /* Top Street Sign Nav */
     .top-nav {
       display: flex;
@@ -239,11 +275,11 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
-      padding: 7px 14px;
+      padding: 7px 13px;
       background: #141821;
       color: var(--rust-gold);
       border: 2px solid #000;
-      outline: 1px solid rgba(240, 180, 41, 0.45);
+      outline: 1px solid rgba(245, 180, 41, 0.45);
       border-radius: 5px;
       font-family: 'Bebas Neue', sans-serif;
       font-size: 0.95rem;
@@ -262,7 +298,7 @@
     /* Hero Comic Header */
     header {
       text-align: center;
-      margin-bottom: 34px;
+      margin-bottom: 36px;
     }
 
     .wanted-tag {
@@ -275,14 +311,14 @@
       padding: 5px 16px;
       border: 2px solid #000;
       box-shadow: 4px 4px 0 #000;
-      transform: rotate(-1.5deg);
-      margin-bottom: 18px;
+      transform: rotate(-1.4deg);
+      margin-bottom: 16px;
     }
 
     .comic-title {
       font-family: 'Bangers', Impact, sans-serif;
-      font-size: clamp(2.5rem, 8.5vw, 4.7rem);
-      line-height: 0.96;
+      font-size: clamp(2.6rem, 8.5vw, 5rem);
+      line-height: 0.95;
       letter-spacing: 0.05em;
       text-transform: uppercase;
       margin-bottom: 12px;
@@ -292,18 +328,18 @@
         -2px -2px 0 #000,
         2px -2px 0 #000,
         -2px 2px 0 #000,
-        0 8px 24px rgba(0, 0, 0, 0.85);
+        0 8px 26px rgba(0, 0, 0, 0.9);
     }
     .title-gold { color: var(--rust-gold); }
     .title-toxic {
       color: var(--toxic-green);
-      animation: toxicPulse 3.2s ease-in-out infinite;
+      animation: toxicPulse 3s ease-in-out infinite;
     }
-    .title-book2 {
+    .title-sub-line {
       display: block;
-      font-size: clamp(1.55rem, 4.5vw, 2.3rem);
-      color: #ffdd70;
-      margin-top: 6px;
+      font-size: clamp(1.35rem, 4vw, 2.05rem);
+      color: #fde047;
+      margin-top: 8px;
       letter-spacing: 0.08em;
     }
 
@@ -321,7 +357,7 @@
       border-radius: 5px;
       box-shadow: 0 8px 22px rgba(0, 0, 0, 0.85), 5px 5px 0 #000;
       font-family: 'Bebas Neue', sans-serif;
-      font-size: clamp(1.02rem, 3.2vw, 1.48rem);
+      font-size: clamp(1rem, 3vw, 1.42rem);
       letter-spacing: 0.09em;
       color: #f7e4b4;
       text-shadow: 2px 2px 0 #000;
@@ -339,6 +375,37 @@
     .rivet.bl { bottom: 6px; left: 8px; }
     .rivet.br { bottom: 6px; right: 8px; }
 
+    /* Quick Fire Banner CTA */
+    .fire-playground-strip {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 18px;
+    }
+    .fire-quick-btn {
+      background: linear-gradient(135deg, #fde047 0%, #ff5a1f 55%, #dc2626 100%);
+      color: #000;
+      border: 2.5px solid #000;
+      border-radius: 6px;
+      padding: 8px 16px;
+      font-family: 'Bangers', sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.06em;
+      cursor: pointer;
+      box-shadow: 4px 4px 0 #000, 0 0 18px rgba(255, 90, 31, 0.45);
+      transition: transform 0.15s ease, box-shadow 0.15s ease;
+    }
+    .fire-quick-btn:hover {
+      transform: translate(-2px, -2px) scale(1.03);
+      box-shadow: 6px 6px 0 #000, 0 0 28px rgba(255, 90, 31, 0.8);
+    }
+    .fire-quick-btn.toxic-btn {
+      background: linear-gradient(135deg, #8bff5c 0%, #4ef028 55%, #166534 100%);
+      box-shadow: 4px 4px 0 #000, 0 0 18px rgba(78, 240, 40, 0.4);
+    }
+
     /* ============================================================
        COMPIZ WOBBLY WINDOW SHELL
        ============================================================ */
@@ -349,7 +416,7 @@
       border: 3px solid #000;
       background: var(--alley-card);
       box-shadow:
-        0 0 0 2px rgba(78, 240, 40, 0.38),
+        0 0 0 2px rgba(78, 240, 40, 0.4),
         8px 8px 0 #000,
         0 18px 40px rgba(0, 0, 0, 0.85);
       transform-origin: center center;
@@ -358,9 +425,15 @@
     }
     .compiz-window.variant-gold {
       box-shadow:
-        0 0 0 2px rgba(240, 180, 41, 0.55),
+        0 0 0 2px rgba(245, 180, 41, 0.58),
         8px 8px 0 #000,
         0 18px 40px rgba(0, 0, 0, 0.85);
+    }
+    .compiz-window.variant-fire {
+      box-shadow:
+        0 0 0 2px rgba(255, 90, 31, 0.65),
+        8px 8px 0 #000,
+        0 0 28px rgba(255, 90, 31, 0.2);
     }
     .compiz-window.variant-cyan {
       box-shadow:
@@ -375,29 +448,35 @@
         0 0 35px rgba(0, 214, 50, 0.22);
     }
 
-    /* Magic Lamp / Burn-Up Minimize Animation */
+    /* Compiz Magic Lamp & REAL Burn-Up Animations */
     .compiz-window.minimizing {
       animation: magicLampShrink 0.45s cubic-bezier(0.55, 0.06, 0.68, 0.19) forwards;
       pointer-events: none;
     }
-    .compiz-window.minimized {
-      display: none;
+    .compiz-window.burning-up {
+      animation: compizBurnUp 0.72s cubic-bezier(0.4, 0, 0.9, 0.4) forwards;
+      pointer-events: none;
     }
+    .compiz-window.minimized { display: none; }
     .compiz-window.restoring {
       animation: magicLampExpand 0.48s cubic-bezier(0.18, 0.89, 0.32, 1.28) forwards;
     }
     @keyframes magicLampShrink {
-      0% { transform: scale(1) skewX(0deg); opacity: 1; filter: brightness(1); }
-      40% { transform: scale(0.85, 0.95) skewX(8deg); opacity: 0.9; filter: brightness(1.6) hue-rotate(40deg); }
-      100% { transform: translateY(220px) scale(0.15, 0.05) skewX(-18deg); opacity: 0; filter: brightness(2.2); }
+      0% { transform: scale(1) skewX(0deg); opacity: 1; }
+      40% { transform: scale(0.85, 0.95) skewX(8deg); opacity: 0.9; filter: brightness(1.5); }
+      100% { transform: translateY(220px) scale(0.15, 0.05) skewX(-18deg); opacity: 0; }
+    }
+    @keyframes compizBurnUp {
+      0% { clip-path: inset(0 0 0 0); filter: brightness(1.2) saturate(1.4); opacity: 1; }
+      40% { clip-path: inset(0 0 42% 0); filter: brightness(1.7) sepia(0.5) hue-rotate(-25deg); opacity: 0.95; }
+      100% { clip-path: inset(0 0 100% 0); filter: brightness(2.5) sepia(1) hue-rotate(-30deg); opacity: 0; }
     }
     @keyframes magicLampExpand {
-      0% { transform: translateY(180px) scale(0.2, 0.08) skewX(14deg); opacity: 0; }
+      0% { transform: translateY(160px) scale(0.22, 0.1) skewX(12deg); opacity: 0; }
       65% { transform: translateY(-6px) scale(1.02, 0.98) skewX(-3deg); opacity: 1; }
       100% { transform: translateY(0) scale(1) skewX(0deg); opacity: 1; }
     }
 
-    /* Compiz Celebratory Wobble Wave */
     .compiz-window.wobble-wave {
       animation: jellyWave 0.85s cubic-bezier(0.25, 0.46, 0.45, 0.94);
     }
@@ -408,7 +487,6 @@
       70% { transform: scale(1.015, 0.985) skew(2deg, -1deg); }
     }
 
-    /* Riveted Compiz Titlebar */
     .compiz-titlebar {
       display: flex;
       align-items: center;
@@ -422,12 +500,8 @@
       user-select: none;
       touch-action: none;
     }
-    .compiz-titlebar:active {
-      cursor: grabbing;
-    }
-    .compiz-titlebar.glitching {
-      animation: titleGlitch 0.35s steps(2) 3;
-    }
+    .compiz-titlebar:active { cursor: grabbing; }
+    .compiz-titlebar.glitching { animation: titleGlitch 0.35s steps(2) 3; }
     @keyframes titleGlitch {
       0% { filter: hue-rotate(0deg); transform: translateX(0); }
       33% { filter: hue-rotate(90deg) contrast(1.8); transform: translateX(-4px); }
@@ -452,24 +526,18 @@
       font-size: 0.66rem;
       color: var(--text-muted);
       font-weight: 400;
-      display: inline-block;
     }
 
-    .win-controls {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      flex-shrink: 0;
-    }
+    .win-controls { display: flex; align-items: center; gap: 6px; flex-shrink: 0; }
     .win-btn {
-      width: 24px;
-      height: 24px;
+      width: 25px;
+      height: 25px;
       border-radius: 5px;
       border: 2px solid #000;
       background: #252b38;
       color: #fff;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.75rem;
+      font-size: 0.76rem;
       font-weight: 800;
       cursor: pointer;
       display: inline-flex;
@@ -478,24 +546,13 @@
       box-shadow: 2px 2px 0 #000;
       transition: transform 0.12s ease, background 0.15s ease;
     }
-    .win-btn:hover {
-      transform: translate(-1px, -1px);
-      background: var(--rust-gold);
-      color: #000;
-    }
-    .win-btn.btn-burn:hover {
-      background: var(--sunset-orange);
-      color: #fff;
-    }
+    .win-btn:hover { transform: translate(-1px, -1px); background: var(--rust-gold); color: #000; }
+    .win-btn.btn-burn:hover { background: var(--fire-orange); color: #fff; box-shadow: 0 0 12px var(--fire-orange), 2px 2px 0 #000; }
 
-    .window-body {
-      padding: 28px 24px 30px;
-      position: relative;
-      border-radius: 0 0 7px 7px;
-    }
+    .window-body { padding: 26px 24px 28px; position: relative; border-radius: 0 0 7px 7px; }
 
     /* ============================================================
-       ROOFTOP KI-KI E MASCOT (PERCHED ON BOOK 2 PANEL)
+       ROOFTOP KI-KI E LIVING MASCOT
        ============================================================ */
     .rooftop-kiki-wrap {
       position: absolute;
@@ -514,32 +571,20 @@
       filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.9)) drop-shadow(0 0 10px rgba(78, 240, 40, 0.35));
       transition: opacity 0.35s ease, transform 0.25s ease;
     }
-    .rooftop-kiki-wrap:hover .kiki-svg {
-      transform: translateY(-4px) scale(1.06);
-    }
-    .rooftop-kiki-wrap.invisible-mode .kiki-svg {
-      opacity: 0.16;
-      filter: drop-shadow(0 0 14px var(--electric-cyan));
-    }
-    .kiki-tail {
-      transform-origin: 60px 54px;
-      animation: tailSwish 2.6s ease-in-out infinite;
-    }
-    @keyframes tailSwish {
-      0%, 100% { transform: rotate(-6deg); }
-      50% { transform: rotate(14deg); }
-    }
+    .rooftop-kiki-wrap:hover .kiki-svg { transform: translateY(-4px) scale(1.06); }
+    .rooftop-kiki-wrap.invisible-mode .kiki-svg { opacity: 0.16; filter: drop-shadow(0 0 14px var(--electric-cyan)); }
+    .kiki-tail { transform-origin: 60px 54px; animation: tailSwish 2.6s ease-in-out infinite; }
+    @keyframes tailSwish { 0%, 100% { transform: rotate(-6deg); } 50% { transform: rotate(14deg); } }
     .kiki-speech {
       position: absolute;
       bottom: 76px;
       right: -10px;
-      width: 225px;
+      width: 230px;
       background: #fff;
       color: #000;
       border: 3px solid #000;
       border-radius: 10px;
       padding: 9px 12px;
-      font-family: 'Inter', sans-serif;
       font-size: 0.78rem;
       font-weight: 800;
       line-height: 1.3;
@@ -559,12 +604,47 @@
       border-style: solid;
       border-color: #000 transparent transparent transparent;
     }
-    .kiki-speech.show {
-      opacity: 1;
-      transform: translateY(0) scale(1);
+    .kiki-speech.show { opacity: 1; transform: translateY(0) scale(1); }
+
+    /* ============================================================
+       SERIES LIBRARY TABS + BOOK SHOWCASE
+       ============================================================ */
+    .vault-tabs {
+      display: flex;
+      gap: 10px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 24px;
+    }
+    .vault-tab {
+      background: #141923;
+      color: var(--text-secondary);
+      border: 2.5px solid #000;
+      border-radius: 6px;
+      padding: 9px 18px;
+      font-family: 'Bebas Neue', sans-serif;
+      font-size: 1.15rem;
+      letter-spacing: 0.09em;
+      cursor: pointer;
+      box-shadow: 3px 3px 0 #000;
+      transition: all 0.16s ease;
+    }
+    .vault-tab:hover { transform: translate(-1px, -2px); color: #fff; border-color: var(--rust-gold); }
+    .vault-tab.active {
+      background: linear-gradient(135deg, var(--toxic-bright), var(--toxic-green));
+      color: #000;
+      box-shadow: 4px 4px 0 #000, 0 0 18px rgba(78, 240, 40, 0.45);
+    }
+    .vault-tab.active.tab-fire {
+      background: linear-gradient(135deg, #fde047, #ff5a1f);
+      color: #000;
+      box-shadow: 4px 4px 0 #000, 0 0 18px rgba(255, 90, 31, 0.5);
     }
 
-    /* Book 2 Showcase Layout */
+    .vault-pane { display: none; animation: paneFade 0.32s ease; }
+    .vault-pane.active { display: block; }
+    @keyframes paneFade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+
     .book-grid {
       display: grid;
       grid-template-columns: minmax(220px, 310px) 1fr;
@@ -583,33 +663,38 @@
       width: 100%;
       max-width: 310px;
       border: 4px solid #000;
-      border-radius: 6px;
+      border-radius: 8px;
       background: #0d1117;
       box-shadow:
-        0 0 28px rgba(78, 240, 40, 0.3),
-        0 0 55px rgba(224, 90, 30, 0.2),
+        0 0 28px rgba(78, 240, 40, 0.34),
+        0 0 52px rgba(255, 90, 31, 0.2),
         8px 8px 0 #000;
-      transition: transform 0.25s ease, box-shadow 0.25s ease;
+      transition: transform 0.14s ease-out, box-shadow 0.25s ease;
       cursor: pointer;
       overflow: hidden;
+      transform-style: preserve-3d;
     }
     .cover-frame:hover {
-      transform: translateY(-5px) rotate(-1deg) scale(1.02);
       box-shadow:
-        0 0 36px rgba(78, 240, 40, 0.6),
-        0 0 40px rgba(56, 232, 255, 0.35),
+        0 0 38px rgba(78, 240, 40, 0.65),
+        0 0 42px rgba(255, 90, 31, 0.4),
         12px 12px 0 #000;
     }
-    .cover-frame img {
-      width: 100%;
-      height: auto;
-      display: block;
+    .cover-frame img { width: 100%; height: auto; display: block; }
+    .cover-sheen {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(125deg, rgba(255,255,255,0) 30%, rgba(255,255,255,0.22) 50%, rgba(255,255,255,0) 70%);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease;
     }
+    .cover-frame:hover .cover-sheen { opacity: 1; }
     .cover-fallback {
       display: none;
-      padding: 42px 20px;
+      padding: 46px 20px;
       text-align: center;
-      background: linear-gradient(160deg, #1b2419, #090a0f);
+      background: linear-gradient(160deg, #1b2a1e, #090a0f);
       color: var(--rust-gold);
       font-family: 'Bangers', sans-serif;
       font-size: 1.8rem;
@@ -618,33 +703,34 @@
 
     .free-stamp {
       position: absolute;
-      top: -12px;
-      right: -12px;
+      top: 10px;
+      right: 10px;
       background: var(--toxic-green);
       color: #000;
       font-family: 'Bangers', sans-serif;
-      font-size: 1.25rem;
+      font-size: 1.15rem;
       letter-spacing: 0.08em;
-      padding: 6px 14px;
+      padding: 5px 12px;
       border: 3px solid #000;
       box-shadow: 4px 4px 0 #000;
-      transform: rotate(9deg);
+      transform: rotate(7deg);
       z-index: 4;
       pointer-events: none;
     }
+    .free-stamp.stamp-gold { background: var(--rust-gold); }
 
     .book-copy { text-align: left; }
     .panel-kicker {
       display: inline-block;
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 0.95rem;
+      font-size: 0.96rem;
       letter-spacing: 0.16em;
       color: var(--electric-cyan);
       margin-bottom: 6px;
     }
     .book-copy h2, .section-heading {
       font-family: 'Bangers', sans-serif;
-      font-size: clamp(1.8rem, 4.4vw, 2.5rem);
+      font-size: clamp(1.85rem, 4.4vw, 2.55rem);
       letter-spacing: 0.05em;
       color: var(--rust-gold);
       -webkit-text-stroke: 1px #000;
@@ -652,24 +738,11 @@
       line-height: 1.08;
       margin-bottom: 12px;
     }
-    .book-copy p {
-      color: var(--text-secondary);
-      font-size: 0.96rem;
-      margin-bottom: 14px;
-    }
+    .book-copy p { color: var(--text-secondary); font-size: 0.96rem; margin-bottom: 13px; }
     .book-copy p strong { color: #fff; }
 
-    /* Crew Callout Pills */
-    .crew-tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 14px 0 22px;
-    }
-    .crew-tags.centered {
-      justify-content: center;
-      margin: 14px 0 18px;
-    }
+    .crew-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 20px; }
+    .crew-tags.centered { justify-content: center; margin: 14px 0 18px; }
     .crew-tag {
       font-size: 0.76rem;
       font-weight: 700;
@@ -681,25 +754,62 @@
     }
     .crew-tag.green { border-color: rgba(78, 240, 40, 0.5); color: var(--toxic-bright); }
     .crew-tag.cyan { border-color: rgba(56, 232, 255, 0.5); color: var(--electric-cyan); }
-    .crew-tag.gold { border-color: rgba(240, 180, 41, 0.5); color: #ffe08a; }
+    .crew-tag.gold { border-color: rgba(245, 180, 41, 0.5); color: #fde047; }
+    .crew-tag.fire { border-color: rgba(255, 90, 31, 0.6); color: #fdba74; }
 
-    /* Action Buttons */
-    .btn-stack {
+    /* Dual Books Side-by-Side Overview Strip */
+    .dual-books-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .mini-book-card {
+      background: linear-gradient(160deg, #151b26 0%, #0d1016 100%);
+      border: 3px solid #000;
+      border-radius: 8px;
+      padding: 18px;
+      box-shadow: 5px 5px 0 #000;
       display: flex;
       flex-direction: column;
       gap: 12px;
     }
+    .mini-book-top {
+      display: flex;
+      gap: 14px;
+      align-items: center;
+    }
+    .mini-book-thumb {
+      width: 92px;
+      flex-shrink: 0;
+      border: 2.5px solid #000;
+      border-radius: 5px;
+      box-shadow: 3px 3px 0 #000;
+      display: block;
+    }
+    .mini-book-card h3 {
+      font-family: 'Bangers', sans-serif;
+      font-size: 1.5rem;
+      letter-spacing: 0.05em;
+      color: var(--rust-gold);
+      text-shadow: 2px 2px 0 #000;
+      line-height: 1.1;
+    }
+    .mini-book-card p { font-size: 0.84rem; color: var(--text-secondary); margin: 0; }
+    .mini-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: auto; }
+
+    /* Action Buttons */
+    .btn-stack { display: flex; flex-direction: column; gap: 11px; }
     .btn-download {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       gap: 10px;
       width: 100%;
-      padding: 15px 22px;
+      padding: 14px 20px;
       background: linear-gradient(135deg, var(--toxic-bright) 0%, var(--toxic-green) 55%, #2bc919 100%);
       color: #000;
       font-family: 'Bangers', sans-serif;
-      font-size: 1.45rem;
+      font-size: 1.42rem;
       letter-spacing: 0.07em;
       text-decoration: none;
       border: 3px solid #000;
@@ -717,14 +827,14 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      gap: 10px;
+      gap: 8px;
       width: 100%;
-      padding: 13px 20px;
+      padding: 12px 18px;
       background: linear-gradient(135deg, #162230 0%, #0d131d 100%);
       color: var(--electric-cyan);
       font-family: 'Bebas Neue', sans-serif;
-      font-size: 1.2rem;
-      letter-spacing: 0.12em;
+      font-size: 1.18rem;
+      letter-spacing: 0.11em;
       text-decoration: none;
       border: 2px solid var(--electric-cyan);
       border-radius: 6px;
@@ -745,8 +855,8 @@
       justify-content: center;
       gap: 10px;
       width: 100%;
-      padding: 15px 20px;
-      background: linear-gradient(135deg, #ffe066 0%, var(--rust-gold) 55%, var(--sunset-orange) 100%);
+      padding: 14px 20px;
+      background: linear-gradient(135deg, #fde047 0%, var(--rust-gold) 52%, var(--fire-orange) 100%);
       color: #000;
       font-family: 'Bangers', sans-serif;
       font-size: 1.4rem;
@@ -754,31 +864,26 @@
       text-decoration: none;
       border: 3px solid #000;
       border-radius: 6px;
-      box-shadow: 5px 5px 0 #000, 0 0 22px rgba(240, 180, 41, 0.35);
+      box-shadow: 5px 5px 0 #000, 0 0 22px rgba(245, 180, 41, 0.35);
       transition: all 0.18s ease;
     }
     .btn-comic-primary:hover {
       transform: translate(-2px, -3px);
-      box-shadow: 7px 8px 0 #000, 0 0 32px rgba(240, 180, 41, 0.65);
+      box-shadow: 7px 8px 0 #000, 0 0 32px rgba(255, 90, 31, 0.65);
     }
 
-    .file-note {
-      margin-top: 12px;
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      margin-bottom: 0;
-    }
+    .file-note { margin-top: 12px; font-size: 0.78rem; color: var(--text-muted); margin-bottom: 0; }
 
-    /* Bonus Comic Drop Body */
+    /* Bonus Comic Drop */
     .comic-bonus-body {
       background:
-        radial-gradient(circle at 90% 10%, rgba(224, 90, 30, 0.2) 0%, transparent 45%),
+        radial-gradient(circle at 90% 10%, rgba(255, 90, 31, 0.22) 0%, transparent 45%),
         radial-gradient(circle at 10% 90%, rgba(56, 232, 255, 0.16) 0%, transparent 45%);
       text-align: center;
     }
     .comic-bonus-stamp {
       display: inline-block;
-      background: var(--sunset-orange);
+      background: var(--fire-orange);
       color: #fff;
       font-family: 'Bangers', sans-serif;
       font-size: 1.15rem;
@@ -789,33 +894,56 @@
       transform: rotate(-2deg);
       margin-bottom: 14px;
     }
-    .comic-bonus-body p {
-      color: var(--text-secondary);
-      font-size: 0.98rem;
-      max-width: 640px;
-      margin: 0 auto 14px;
-    }
+    .comic-bonus-body p { color: var(--text-secondary); font-size: 0.98rem; max-width: 660px; margin: 0 auto 14px; }
     .comic-bonus-body p strong { color: #fff; }
-    .bonus-btn-row {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-      max-width: 620px;
-      margin: 18px auto 0;
-    }
+    .bonus-btn-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 620px; margin: 18px auto 0; }
 
     /* ============================================================
-       INTERACTIVE "MEET THE GANG" CREW DOSSIER CARDS
+       WARP-CAN MULTIVERSE ROUTE STRIP
        ============================================================ */
-    .dossier-header {
-      text-align: center;
-      margin-bottom: 22px;
-    }
-    .dossier-grid {
+    .route-nodes {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 16px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 14px;
     }
+    .route-node {
+      background: #111620;
+      border: 2.5px solid #000;
+      border-radius: 8px;
+      padding: 13px 12px;
+      text-align: center;
+      cursor: pointer;
+      box-shadow: 4px 4px 0 #000;
+      transition: all 0.18s ease;
+    }
+    .route-node:hover { transform: translateY(-3px); border-color: var(--toxic-green); }
+    .route-node.active-zone {
+      background: linear-gradient(160deg, rgba(78, 240, 40, 0.18), #111620);
+      border-color: var(--toxic-green);
+      box-shadow: 0 0 18px rgba(78, 240, 40, 0.35), 4px 4px 0 #000;
+    }
+    .route-code {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.7rem;
+      font-weight: 800;
+      color: var(--electric-cyan);
+      margin-bottom: 4px;
+    }
+    .route-node h4 {
+      font-family: 'Bangers', sans-serif;
+      font-size: 1.25rem;
+      letter-spacing: 0.05em;
+      color: var(--rust-gold);
+      margin-bottom: 4px;
+    }
+    .route-node p { font-size: 0.75rem; color: var(--text-secondary); margin: 0; line-height: 1.35; }
+
+    /* ============================================================
+       CREW DOSSIER CARDS
+       ============================================================ */
+    .dossier-header { text-align: center; margin-bottom: 22px; }
+    .dossier-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
     .crew-card {
       position: relative;
       background: linear-gradient(160deg, #161b26 0%, #0d1017 100%);
@@ -840,23 +968,14 @@
       transform: translateY(-4px) scale(1.015);
       box-shadow: 7px 9px 0 #000, 0 0 22px rgba(78, 240, 40, 0.25);
     }
-    .crew-card.stealth-active {
-      opacity: 0.22;
-      box-shadow: 0 0 22px var(--electric-cyan);
-    }
+    .crew-card.stealth-active { opacity: 0.22; box-shadow: 0 0 22px var(--electric-cyan); }
     .crew-card.boss-inflated {
-      transform: scale(1.07);
+      transform: scale(1.06);
       box-shadow: 0 0 36px var(--rust-gold), 8px 8px 0 #000;
       border-color: var(--rust-gold);
       z-index: 5;
     }
-    .crew-avatar {
-      font-size: 2.1rem;
-      margin-bottom: 6px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-    }
+    .crew-avatar { font-size: 2rem; margin-bottom: 6px; display: flex; align-items: center; justify-content: space-between; }
     .crew-role-badge {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.65rem;
@@ -875,23 +994,13 @@
       text-shadow: 2px 2px 0 #000;
       margin-bottom: 4px;
     }
-    .crew-sub {
-      font-size: 0.74rem;
-      color: var(--electric-cyan);
-      font-weight: 700;
-      margin-bottom: 8px;
-    }
-    .crew-bio {
-      font-size: 0.8rem;
-      color: var(--text-secondary);
-      margin-bottom: 12px;
-      line-height: 1.45;
-    }
+    .crew-sub { font-size: 0.74rem; color: var(--electric-cyan); font-weight: 700; margin-bottom: 8px; }
+    .crew-bio { font-size: 0.8rem; color: var(--text-secondary); margin-bottom: 12px; line-height: 1.45; }
     .crew-output {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.71rem;
       color: var(--toxic-bright);
-      background: rgba(0, 0, 0, 0.6);
+      background: rgba(0, 0, 0, 0.65);
       border: 1px dashed rgba(78, 240, 40, 0.45);
       border-radius: 5px;
       padding: 7px 8px;
@@ -915,12 +1024,7 @@
       box-shadow: 3px 3px 0 #000;
       transition: all 0.15s ease;
     }
-    .crew-btn:hover {
-      background: var(--toxic-green);
-      color: #000;
-      transform: translate(-1px, -1px);
-      box-shadow: 4px 4px 0 #000;
-    }
+    .crew-btn:hover { background: var(--toxic-green); color: #000; transform: translate(-1px, -1px); box-shadow: 4px 4px 0 #000; }
 
     /* ============================================================
        WARP-CAN OS LINUX TERMINAL
@@ -935,25 +1039,14 @@
       color: var(--toxic-bright);
       box-shadow: inset 0 0 24px rgba(0, 0, 0, 0.9);
     }
-    .terminal-output {
-      height: 200px;
-      overflow-y: auto;
-      margin-bottom: 12px;
-      padding-right: 6px;
-      line-height: 1.5;
-    }
+    .terminal-output { height: 210px; overflow-y: auto; margin-bottom: 12px; padding-right: 6px; line-height: 1.5; }
     .term-line { margin-bottom: 6px; word-break: break-word; }
     .term-line.cmd { color: var(--electric-cyan); }
     .term-line.warn { color: var(--rust-gold); }
-    .term-line.err { color: #ff5c77; }
+    .term-line.err { color: #fb923c; }
     .term-line.sys { color: #94a3b8; }
 
-    .term-chips {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 7px;
-      margin-bottom: 12px;
-    }
+    .term-chips { display: flex; flex-wrap: wrap; gap: 7px; margin-bottom: 12px; }
     .term-chip {
       background: #121b18;
       color: var(--toxic-bright);
@@ -965,10 +1058,9 @@
       cursor: pointer;
       transition: all 0.15s ease;
     }
-    .term-chip:hover {
-      background: var(--toxic-green);
-      color: #000;
-    }
+    .term-chip:hover { background: var(--toxic-green); color: #000; }
+    .term-chip.fire-chip-btn { border-color: rgba(255, 90, 31, 0.65); color: #fde047; }
+    .term-chip.fire-chip-btn:hover { background: var(--fire-orange); color: #000; }
 
     .term-input-row {
       display: flex;
@@ -979,12 +1071,7 @@
       border-radius: 5px;
       padding: 8px 10px;
     }
-    .term-prompt {
-      color: var(--rust-gold);
-      font-weight: 700;
-      white-space: nowrap;
-      font-size: 0.76rem;
-    }
+    .term-prompt { color: var(--rust-gold); font-weight: 700; white-space: nowrap; font-size: 0.76rem; }
     #terminalInput {
       flex: 1;
       background: transparent;
@@ -1007,7 +1094,7 @@
       cursor: pointer;
     }
 
-    /* Electric Zap Share Callout */
+    /* Share Callout */
     .zap-note {
       background: linear-gradient(135deg, rgba(16, 24, 34, 0.94), rgba(10, 12, 18, 0.97));
       border: 2px solid var(--electric-cyan);
@@ -1022,11 +1109,7 @@
       flex-wrap: wrap;
       gap: 12px;
     }
-    .zap-note p {
-      font-size: 0.92rem;
-      color: #d8f8ff;
-      margin: 0;
-    }
+    .zap-note p { font-size: 0.92rem; color: #d8f8ff; margin: 0; }
     .zap-note strong { color: var(--electric-cyan); }
     .btn-copy-link {
       background: var(--electric-cyan);
@@ -1041,10 +1124,7 @@
       box-shadow: 3px 3px 0 #000;
       transition: transform 0.15s ease;
     }
-    .btn-copy-link:hover {
-      transform: translate(-1px, -2px);
-      background: var(--toxic-green);
-    }
+    .btn-copy-link:hover { transform: translate(-1px, -2px); background: var(--toxic-green); }
 
     /* FEED THE TRASHCATS CASH APP BLOCK */
     .tip-body {
@@ -1099,14 +1179,7 @@
       box-shadow: 8px 9px 0 #000, 0 0 38px rgba(0, 214, 50, 0.75);
       background: #4aff76;
     }
-    .snack-menu {
-      display: flex;
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin: 18px auto 8px;
-      max-width: 660px;
-    }
+    .snack-menu { display: flex; justify-content: center; flex-wrap: wrap; gap: 8px; margin: 18px auto 8px; max-width: 660px; }
     .snack-chip {
       background: rgba(0, 0, 0, 0.45);
       border: 1px dashed rgba(78, 240, 40, 0.45);
@@ -1122,22 +1195,15 @@
       text-align: center;
       background: rgba(12, 14, 20, 0.92);
       border: 2px solid #000;
-      outline: 1px solid rgba(240, 180, 41, 0.35);
+      outline: 1px solid rgba(245, 180, 41, 0.35);
       border-radius: 6px;
       padding: 20px 16px;
       color: var(--text-muted);
       font-size: 0.84rem;
       box-shadow: 5px 5px 0 #000;
     }
-    .footer-note a {
-      color: var(--rust-gold);
-      text-decoration: none;
-      font-weight: 700;
-    }
-    .footer-note a:hover {
-      color: var(--toxic-green);
-      text-decoration: underline;
-    }
+    .footer-note a { color: var(--rust-gold); text-decoration: none; font-weight: 700; }
+    .footer-note a:hover { color: var(--toxic-green); text-decoration: underline; }
 
     /* ============================================================
        COMPIZ // WARP-OS FLOATING BOTTOM DOCK
@@ -1148,14 +1214,14 @@
       left: 50%;
       transform: translateX(-50%);
       z-index: 900;
-      max-width: 96vw;
+      max-width: 97vw;
       display: flex;
       flex-direction: column;
       align-items: center;
       gap: 6px;
     }
     .dock-toggle-tab {
-      background: rgba(14, 18, 26, 0.92);
+      background: rgba(14, 18, 26, 0.94);
       color: var(--toxic-bright);
       border: 2px solid #000;
       outline: 1px solid rgba(78, 240, 40, 0.5);
@@ -1173,27 +1239,24 @@
       gap: 6px;
       flex-wrap: wrap;
       justify-content: center;
-      padding: 8px 12px;
-      background: rgba(12, 16, 24, 0.88);
+      padding: 8px 11px;
+      background: rgba(12, 16, 24, 0.9);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border: 2px solid #000;
       outline: 1px solid rgba(78, 240, 40, 0.45);
       border-radius: 14px;
       box-shadow: 0 10px 30px rgba(0, 0, 0, 0.85), 4px 4px 0 #000;
-      transition: all 0.25s ease;
     }
-    .compiz-dock.collapsed {
-      display: none;
-    }
+    .compiz-dock.collapsed { display: none; }
     .dock-btn {
       background: #1a2130;
       color: #e2e8f0;
       border: 2px solid #000;
       border-radius: 8px;
-      padding: 7px 11px;
+      padding: 7px 10px;
       font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72rem;
+      font-size: 0.71rem;
       font-weight: 700;
       cursor: pointer;
       display: inline-flex;
@@ -1202,24 +1265,21 @@
       box-shadow: 2px 2px 0 #000;
       transition: transform 0.15s ease, background 0.15s ease, color 0.15s ease;
     }
-    .dock-btn:hover {
-      transform: translateY(-3px) scale(1.05);
-      background: var(--rust-gold);
+    .dock-btn:hover { transform: translateY(-3px) scale(1.05); background: var(--rust-gold); color: #000; }
+    .dock-btn.active { background: var(--toxic-green); color: #000; box-shadow: 0 0 14px rgba(78, 240, 40, 0.55), 2px 2px 0 #000; }
+    .dock-btn.fire-active {
+      background: linear-gradient(135deg, #fde047, #ff5a1f);
       color: #000;
-    }
-    .dock-btn.active {
-      background: var(--toxic-green);
-      color: #000;
-      box-shadow: 0 0 14px rgba(78, 240, 40, 0.55), 2px 2px 0 #000;
+      box-shadow: 0 0 18px rgba(255, 90, 31, 0.75), 2px 2px 0 #000;
     }
     .dock-btn.restorable {
-      background: var(--sunset-orange);
+      background: var(--fire-orange);
       color: #fff;
       animation: dockPulse 1.4s infinite;
     }
     @keyframes dockPulse {
-      0%, 100% { box-shadow: 0 0 0 0 rgba(224, 90, 30, 0.7); }
-      50% { box-shadow: 0 0 14px 2px rgba(224, 90, 30, 0.9); }
+      0%, 100% { box-shadow: 0 0 0 0 rgba(255, 90, 31, 0.7); }
+      50% { box-shadow: 0 0 14px 2px rgba(255, 90, 31, 0.9); }
     }
 
     /* ============================================================
@@ -1238,11 +1298,7 @@
       user-select: none;
     }
     .cube-modal.open { display: flex; }
-
-    .cube-topbar {
-      text-align: center;
-      margin-bottom: 18px;
-    }
+    .cube-topbar { text-align: center; margin-bottom: 18px; }
     .cube-topbar h2 {
       font-family: 'Bangers', sans-serif;
       font-size: clamp(1.7rem, 4.5vw, 2.5rem);
@@ -1250,40 +1306,21 @@
       letter-spacing: 0.06em;
       text-shadow: 3px 3px 0 #000;
     }
-    .cube-topbar p {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.76rem;
-      color: var(--electric-cyan);
-    }
+    .cube-topbar p { font-family: 'JetBrains Mono', monospace; font-size: 0.76rem; color: var(--electric-cyan); }
 
-    .cube-scene {
-      width: min(340px, 84vw);
-      height: min(360px, 56vh);
-      perspective: 1100px;
-      cursor: grab;
-      touch-action: none;
-    }
+    .cube-scene { width: min(350px, 84vw); height: min(370px, 56vh); perspective: 1100px; cursor: grab; touch-action: none; }
     .cube-scene:active { cursor: grabbing; }
-
-    .cube-obj {
-      width: 100%;
-      height: 100%;
-      position: relative;
-      transform-style: preserve-3d;
-      transition: transform 0.45s cubic-bezier(0.2, 0.85, 0.3, 1);
-    }
-    .cube-obj.dragging {
-      transition: none;
-    }
+    .cube-obj { width: 100%; height: 100%; position: relative; transform-style: preserve-3d; transition: transform 0.45s cubic-bezier(0.2, 0.85, 0.3, 1); }
+    .cube-obj.dragging { transition: none; }
 
     .cube-face {
       position: absolute;
       inset: 0;
-      background: rgba(14, 18, 28, 0.96);
+      background: rgba(14, 18, 28, 0.97);
       border: 3px solid var(--toxic-green);
       border-radius: 10px;
       padding: 18px 16px;
-      box-shadow: inset 0 0 30px rgba(78, 240, 40, 0.18), 0 0 24px rgba(0, 0, 0, 0.8);
+      box-shadow: inset 0 0 30px rgba(78, 240, 40, 0.18), 0 0 24px rgba(0, 0, 0, 0.85);
       display: flex;
       flex-direction: column;
       align-items: center;
@@ -1291,37 +1328,15 @@
       text-align: center;
       backface-visibility: hidden;
     }
-    .cube-face h3 {
-      font-family: 'Bangers', sans-serif;
-      font-size: 1.65rem;
-      color: var(--rust-gold);
-      letter-spacing: 0.05em;
-      text-shadow: 2px 2px 0 #000;
-      margin-bottom: 8px;
-    }
-    .cube-face p {
-      font-size: 0.82rem;
-      color: var(--text-secondary);
-      margin-bottom: 12px;
-    }
-    .cube-face-tag {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.68rem;
-      color: var(--electric-cyan);
-      margin-bottom: 8px;
-    }
-    .cube-face.f-front  { transform: rotateY(0deg) translateZ(min(170px, 42vw)); }
-    .cube-face.f-right  { transform: rotateY(90deg) translateZ(min(170px, 42vw)); border-color: var(--rust-gold); }
-    .cube-face.f-back   { transform: rotateY(180deg) translateZ(min(170px, 42vw)); border-color: var(--electric-cyan); }
-    .cube-face.f-left   { transform: rotateY(-90deg) translateZ(min(170px, 42vw)); border-color: var(--cashapp-green); }
+    .cube-face h3 { font-family: 'Bangers', sans-serif; font-size: 1.6rem; color: var(--rust-gold); letter-spacing: 0.05em; text-shadow: 2px 2px 0 #000; margin-bottom: 8px; }
+    .cube-face p { font-size: 0.82rem; color: var(--text-secondary); margin-bottom: 12px; }
+    .cube-face-tag { font-family: 'JetBrains Mono', monospace; font-size: 0.68rem; color: var(--electric-cyan); margin-bottom: 8px; }
+    .cube-face.f-front  { transform: rotateY(0deg) translateZ(min(175px, 42vw)); }
+    .cube-face.f-right  { transform: rotateY(90deg) translateZ(min(175px, 42vw)); border-color: var(--rust-gold); }
+    .cube-face.f-back   { transform: rotateY(180deg) translateZ(min(175px, 42vw)); border-color: var(--fire-orange); }
+    .cube-face.f-left   { transform: rotateY(-90deg) translateZ(min(175px, 42vw)); border-color: var(--cashapp-green); }
 
-    .cube-controls {
-      display: flex;
-      gap: 10px;
-      margin-top: 24px;
-      flex-wrap: wrap;
-      justify-content: center;
-    }
+    .cube-controls { display: flex; gap: 10px; margin-top: 24px; flex-wrap: wrap; justify-content: center; }
     .cube-ctrl-btn {
       background: #1a2232;
       color: #fff;
@@ -1336,9 +1351,9 @@
       box-shadow: 3px 3px 0 #000;
     }
     .cube-ctrl-btn:hover { background: var(--toxic-green); color: #000; }
-    .cube-ctrl-btn.exit { background: var(--sunset-orange); color: #fff; }
+    .cube-ctrl-btn.exit { background: var(--fire-orange); color: #fff; }
 
-    /* Floating Snack Burst & Comic Onomatopoeia Popups */
+    /* Floating Snack Burst & Comic Popups */
     .snack-burst {
       position: fixed;
       pointer-events: none;
@@ -1360,7 +1375,7 @@
       font-family: 'Bangers', sans-serif;
       font-size: 2.3rem;
       letter-spacing: 0.06em;
-      color: #ffe066;
+      color: #fde047;
       -webkit-text-stroke: 2px #000;
       text-shadow: 4px 4px 0 #000;
       animation: comicPopAnim 0.95s cubic-bezier(0.18, 0.89, 0.32, 1.28) forwards;
@@ -1371,74 +1386,64 @@
       100% { opacity: 0; transform: translate(-50%, -120%) scale(1.0) rotate(-4deg); }
     }
 
-    /* Toofee SMACK Toast Banner */
+    /* Toofee SMACK / Fire Toast Banner (ZERO PINK — Blazing Fire Orange & Gold) */
     #smack-banner {
       position: fixed;
       top: 18px;
       left: 50%;
-      transform: translateX(-50%) translateY(-140px);
+      transform: translateX(-50%) translateY(-150px);
       z-index: 10001;
-      background: linear-gradient(135deg, #ff3e9d, #e05a1e);
+      background: linear-gradient(135deg, #ff5a1f, #b45309);
       color: #fff;
       border: 3px solid #000;
       border-radius: 8px;
       padding: 12px 20px;
       max-width: 92vw;
       text-align: center;
-      box-shadow: 6px 6px 0 #000;
+      box-shadow: 6px 6px 0 #000, 0 0 24px rgba(255, 90, 31, 0.55);
       transition: transform 0.32s cubic-bezier(0.18, 0.89, 0.32, 1.28);
       pointer-events: none;
     }
-    #smack-banner.show {
-      transform: translateX(-50%) translateY(0);
-    }
-    #smack-banner strong {
-      font-family: 'Bangers', sans-serif;
-      font-size: 1.5rem;
-      letter-spacing: 0.06em;
-      display: block;
-      text-shadow: 2px 2px 0 #000;
-    }
-    #smack-banner span {
-      font-size: 0.84rem;
-      font-weight: 700;
-    }
+    #smack-banner.show { transform: translateX(-50%) translateY(0); }
+    #smack-banner strong { font-family: 'Bangers', sans-serif; font-size: 1.5rem; letter-spacing: 0.06em; display: block; text-shadow: 2px 2px 0 #000; }
+    #smack-banner span { font-size: 0.84rem; font-weight: 700; }
 
     /* Responsive Adjustments */
-    @media (max-width: 780px) {
+    @media (max-width: 820px) {
+      .dual-books-grid { grid-template-columns: 1fr; }
+      .route-nodes { grid-template-columns: repeat(2, 1fr); }
       .dossier-grid { grid-template-columns: repeat(2, 1fr); }
       .book-grid { grid-template-columns: 1fr; text-align: center; }
       .book-copy { text-align: center; }
       .crew-tags { justify-content: center; }
       .cover-frame { max-width: 280px; }
-      .free-stamp { right: -8px; top: -10px; font-size: 1.1rem; }
       .bonus-btn-row { grid-template-columns: 1fr; }
       .rooftop-kiki-wrap { right: 12px; top: -60px; }
       .kiki-svg { width: 72px; height: 62px; }
     }
     @media (max-width: 540px) {
-      .dossier-grid { grid-template-columns: 1fr; }
-      .wrapper { padding: 20px 12px 84px; }
-      .window-body { padding: 20px 15px 22px; }
-      .steel-plaque { padding: 10px 22px; }
+      .dossier-grid, .route-nodes { grid-template-columns: 1fr; }
+      .wrapper { padding: 18px 12px 92px; }
+      .window-body { padding: 20px 14px 22px; }
+      .steel-plaque { padding: 10px 20px; }
       .cashapp-btn { width: 100%; font-size: 1.32rem; padding: 14px 16px; }
-      .win-drag-hint { display: none; }
-      .term-prompt { display: none; }
+      .win-drag-hint, .term-prompt { display: none; }
     }
   </style>
 </head>
-<body>
+<body class="zone-detroit">
 
   <div class="alley-bg"></div>
   <div class="halftone-overlay"></div>
-  <canvas id="trashcat-canvas" aria-hidden="true"></canvas>
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <canvas id="fire-canvas" aria-hidden="true"></canvas>
 
   <!-- Warp-Can Vortex Transition Overlay -->
   <div id="warp-vortex" aria-hidden="true">
     <div class="vortex-ring" id="vortexText">WARPING...</div>
   </div>
 
-  <!-- Toofee SMACK / Notification Toast -->
+  <!-- Toast Banner -->
   <div id="smack-banner" role="status" aria-live="polite">
     <strong id="smackTitle">💥 SMACK!!</strong>
     <span id="smackSubtitle">Crown off the brick wall. Watch the wrist.</span>
@@ -1447,70 +1452,69 @@
   <div class="wrapper">
     <!-- LIVE WARP-OS HUD BAR -->
     <div class="city-hud-bar">
-      <span class="hud-chip"><span class="hud-dot"></span> WARP-CAN OS v2.313</span>
+      <span class="hud-chip"><span class="hud-dot"></span> WARP-CAN OS v3.0 COMPIZ</span>
       <span class="hud-chip" id="cityHudBadge">📍 ZONE: DETROIT 313 (MOTOR CITY)</span>
-      <span class="hud-chip">🫧 COMPIZ WOBBLE: <strong id="wobbleHudState">ON</strong></span>
+      <span class="hud-chip fire-chip">🔥 FIRE ENGINE: <strong id="fireHudState">INFERNO</strong></span>
+      <span class="hud-chip">🫧 WOBBLE: <strong id="wobbleHudState">ON</strong></span>
     </div>
 
-    <!-- TOP STREET NAV -->
+    <!-- TOP STREET SIGN NAV -->
     <nav class="top-nav">
-      <a href="#free-book" class="street-pill">📖 Grab Book 2</a>
+      <a href="#the-vault" class="street-pill">📚 Book 1 &amp; 2 Vault</a>
       <a href="#free-comic" class="street-pill">💥 Free Comic PDF</a>
+      <a href="#warp-map" class="street-pill">🌀 Warp-Can Map</a>
       <a href="#crew-dossier" class="street-pill">🐾 Meet The Gang</a>
       <a href="#warp-terminal" class="street-pill">💻 Warp-Can OS</a>
       <a href="#feed-the-trashcats" class="street-pill">🍗 Feed The Trashcats</a>
-      <a href="links.html" class="street-pill">❖ Official Links</a>
-      <a href="index.html" class="street-pill">🏛 One Nation Main</a>
+      <a href="https://onenationrepublic.com/links.html" target="_blank" rel="noopener noreferrer" class="street-pill">❖ Official Links</a>
+      <a href="https://onenationrepublic.com/index.html" target="_blank" rel="noopener noreferrer" class="street-pill">🏛 One Nation Main</a>
     </nav>
 
     <!-- HERO HEADER -->
     <header>
-      <span class="wanted-tag">🐾 OFFICIAL FREE DROP • NO PAYWALL • NO EMAIL WALL 🐾</span>
+      <span class="wanted-tag">🐾 OFFICIAL SERIES HQ • BOOK 1 + BOOK 2 + COMIC • 100% FREE 🐾</span>
       <h1 class="comic-title">
         <span class="title-gold">THE</span>
         <span class="title-toxic">TRASH CAT</span>
         <span class="title-gold">CHRONICLES</span>
-        <span class="title-book2">BOOK 2</span>
+        <span class="title-sub-line">WYOMING • WHITE MOUNTAINS • MULLINS • MOTOR CITY</span>
       </h1>
       <div class="steel-plaque">
         <span class="rivet tl"></span>
         <span class="rivet tr"></span>
         <span class="rivet bl"></span>
         <span class="rivet br"></span>
-        FROM MULLINS TO MOTOR CITY: THE PANTHER OF THE HOOD
+        THE WORLD IS TRASH. THE DIGNITY IS MADE UP. DON'T TOUCH THE FRENCH FRY.
+      </div>
+
+      <div class="fire-playground-strip">
+        <button type="button" class="fire-quick-btn" id="heroFireWriteBtn">🔥 WRITE WITH COMPIZ FIRE</button>
+        <button type="button" class="fire-quick-btn toxic-btn" id="heroTorchBtn">🔥 IGNITE ALLEY FIREWALL</button>
       </div>
     </header>
 
     <!-- ============================================================
-         WINDOW 1: COVER + FREE BOOK 2 PDF DROP + ROOFTOP KI-KI E
+         WINDOW 1: THE TRASH CAT VAULT (BOOK 1 + BOOK 2 INTERACTIVE HUB)
          ============================================================ -->
-    <section id="free-book" class="compiz-window" data-win-id="book2" data-win-label="📖 Book 2">
+    <section id="the-vault" class="compiz-window variant-fire" data-win-id="vault" data-win-label="📚 The Vault">
       <!-- Rooftop Ki-Ki E Living Mascot -->
       <div class="rooftop-kiki-wrap" id="kikiMascot" title="Click Ki-Ki E on the roof!">
         <div class="kiki-speech" id="kikiSpeech">I'm invisible up here. You literally cannot see me.</div>
         <svg class="kiki-svg" viewBox="0 0 100 84" xmlns="http://www.w3.org/2000/svg" aria-label="Ki-Ki E perched on the roof">
-          <!-- Swishing Tail -->
           <path class="kiki-tail" d="M62 62 C78 62, 88 46, 80 34 C76 28, 71 32, 74 37 C78 44, 72 54, 62 54" fill="none" stroke="#0b0c10" stroke-width="7" stroke-linecap="round"/>
-          <!-- Body -->
           <ellipse cx="48" cy="58" rx="18" ry="15" fill="#0b0c10" stroke="#4ef028" stroke-width="1.5"/>
-          <!-- Paws perched on rim -->
           <ellipse cx="38" cy="72" rx="6" ry="4" fill="#0b0c10" stroke="#4ef028" stroke-width="1.2"/>
           <ellipse cx="56" cy="72" rx="6" ry="4" fill="#0b0c10" stroke="#4ef028" stroke-width="1.2"/>
-          <!-- Ears -->
           <polygon points="34,34 30,18 44,28" fill="#0b0c10" stroke="#4ef028" stroke-width="1.3"/>
           <polygon points="62,34 66,18 52,28" fill="#0b0c10" stroke="#4ef028" stroke-width="1.3"/>
-          <!-- Head -->
           <circle cx="48" cy="37" r="14" fill="#0b0c10" stroke="#4ef028" stroke-width="1.5"/>
-          <!-- Frayed Miniature Carhartt Beanie -->
           <path d="M35 28 C37 14, 59 14, 61 28 Z" fill="#c77d24" stroke="#000" stroke-width="2"/>
           <rect x="33" y="24" width="30" height="7" rx="3" fill="#e09a38" stroke="#000" stroke-width="2"/>
           <rect x="44" y="25" width="8" height="5" rx="1" fill="#f5ebd1" stroke="#000" stroke-width="1"/>
-          <!-- Glowing Panther Eyes -->
           <ellipse cx="42" cy="38" rx="3.2" ry="2.4" fill="#4ef028"/>
           <ellipse cx="54" cy="38" rx="3.2" ry="2.4" fill="#4ef028"/>
           <circle cx="42" cy="38" r="1" fill="#000"/>
           <circle cx="54" cy="38" r="1" fill="#000"/>
-          <!-- Whiskers -->
           <line x1="25" y1="40" x2="36" y2="41" stroke="#8bff5c" stroke-width="1.2"/>
           <line x1="26" y1="44" x2="36" y2="43" stroke="#8bff5c" stroke-width="1.2"/>
           <line x1="60" y1="41" x2="71" y2="40" stroke="#8bff5c" stroke-width="1.2"/>
@@ -1520,59 +1524,156 @@
 
       <div class="compiz-titlebar">
         <div class="win-title-left">
-          <span>🗑️ trashcat://book2.pdf</span>
-          <span class="win-drag-hint">[drag titlebar to wobble]</span>
+          <span>📚 trashcat://series_vault (Book 1 &amp; Book 2)</span>
+          <span class="win-drag-hint">[drag titlebar to wobble • click 🔥 to burn!]</span>
         </div>
         <div class="win-controls">
           <button type="button" class="win-btn btn-min" title="Magic Lamp Minimize">_</button>
-          <button type="button" class="win-btn btn-burn" title="Burn-Up Minimize">🔥</button>
+          <button type="button" class="win-btn btn-burn" title="Compiz Fire Burn-Up">🔥</button>
         </div>
       </div>
 
       <div class="window-body">
-        <div class="book-grid">
-          <div class="cover-stage">
-            <div class="cover-frame" id="bookCoverCard" title="Click for a Trash Cat zap!">
-              <span class="free-stamp">100% FREE!</span>
-              <img
-                src="https://onenationrepublic.com/Trash%20Cats%20book%202%20cover.jpeg"
-                alt="The Trash Cat Chronicles Book 2 Cover — From Mullins to Motor City: The Panther of the Hood"
-                onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
-              />
-              <div class="cover-fallback">
-                🐾 THE TRASH CAT CHRONICLES<br>BOOK 2<br><span style="font-size:1rem;color:#4ef028;">FROM MULLINS TO MOTOR CITY</span>
+        <div class="vault-tabs" role="tablist">
+          <button type="button" class="vault-tab active" data-tab="book1" role="tab" aria-selected="true">📖 BOOK 1: ORIGIN (UNLEASHED)</button>
+          <button type="button" class="vault-tab" data-tab="book2" role="tab" aria-selected="false">🔥 BOOK 2: MOTOR CITY</button>
+          <button type="button" class="vault-tab" data-tab="both" role="tab" aria-selected="false">⚡ BOTH BOOKS SIDE-BY-SIDE</button>
+        </div>
+
+        <!-- TAB 1: BOOK 1 -->
+        <div class="vault-pane active" id="pane-book1">
+          <div class="book-grid">
+            <div class="cover-stage">
+              <div class="cover-frame tilt-cover" id="book1CoverCard" title="Click to ignite Compiz Fire!">
+                <span class="free-stamp">START HERE!</span>
+                <img
+                  src="https://onenationrepublic.com/trashcats%20book%201%20cover.jpeg"
+                  alt="The Trash Cat Chronicles Book 1 Cover — From Wyoming to the White Mountains: Birth of the Trash Cats"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                />
+                <div class="cover-fallback">
+                  🐾 THE TRASH CAT CHRONICLES<br>BOOK 1<br><span style="font-size:1rem;color:#4ef028;">FROM WYOMING TO THE WHITE MOUNTAINS</span>
+                </div>
+                <div class="cover-sheen"></div>
               </div>
             </div>
+
+            <div class="book-copy">
+              <span class="panel-kicker">🔥 BOOK 1 • UNLEASHED EDITION • FREE PDF</span>
+              <h2>FROM WYOMING TO THE WHITE MOUNTAINS</h2>
+              <p>
+                <strong>Where it all began!</strong> One chunky, beat-up Wyoming outside cat with a hole in his left ear screams into a humming metal trash can over a single crinkle-cut French fry—and gets blasted a thousand miles southwest into Show Low &amp; Pinetop, Arizona.
+              </p>
+              <p>
+                Meet <strong>Mr. Meow Meow</strong>, <strong>Tom Tom</strong>, crackling calico <strong>Snuggle-Up-A-Puss</strong>, and opposable-thumbed mastermind <strong>Mittens</strong> as they form the Trash Cats Gang and route The Tools!
+              </p>
+
+              <div class="crew-tags">
+                <span class="crew-tag green">🍟 The French Fry Incident</span>
+                <span class="crew-tag gold">👑 Tin-Can Crown Origin</span>
+                <span class="crew-tag cyan">⚡ The Matriarch's Grid</span>
+                <span class="crew-tag fire">🔥 100% Free PDF</span>
+              </div>
+
+              <div class="btn-stack">
+                <a href="https://drive.google.com/uc?export=download&id=17HkP3w6zcHWbq7xoXMA45hFlYxCeuBkw" target="_blank" rel="noopener noreferrer" class="btn-download" id="downloadBook1Btn">
+                  ⬇ DOWNLOAD BOOK 1 FREE PDF
+                </a>
+                <a href="https://drive.google.com/file/d/17HkP3w6zcHWbq7xoXMA45hFlYxCeuBkw/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-read" id="readBook1Btn">
+                  👁 READ BOOK 1 IN BROWSER
+                </a>
+              </div>
+
+              <p class="file-note">
+                Edition: <strong>Unleashed Edition (28 Pages)</strong> &nbsp;•&nbsp; Dedicated to Taliesin, Cerridwyn, Betty, Chloe &amp; Cierra.
+              </p>
+            </div>
           </div>
+        </div>
 
-          <div class="book-copy">
-            <span class="panel-kicker">⚡ DIRECT PDF DROP • ON THE HOUSE</span>
-            <h2>GRAB YOUR FREE COPY OF BOOK 2</h2>
-            <p>
-              Want to read <strong>The Trash Cat Chronicles: Book 2</strong>? Take it—it’s hosted right here <strong>completely free</strong> for anybody who wants a copy. No sign-ups, no paywalls, no hoops.
-            </p>
-            <p>
-              Download the full PDF straight to your phone, tablet, or computer, or crack it open right now in your browser.
-            </p>
-
-            <div class="crew-tags">
-              <span class="crew-tag green">🗑️ Fresh Out The Alley</span>
-              <span class="crew-tag gold">🐈‍⬛ Panther of the Hood</span>
-              <span class="crew-tag cyan">⚡ High-Voltage Chaos</span>
+        <!-- TAB 2: BOOK 2 -->
+        <div class="vault-pane" id="pane-book2">
+          <div class="book-grid">
+            <div class="cover-stage">
+              <div class="cover-frame tilt-cover" id="book2CoverCard" title="Click for a Trash Cat zap!">
+                <span class="free-stamp stamp-gold">100% FREE!</span>
+                <img
+                  src="https://onenationrepublic.com/Trash%20Cats%20book%202%20cover.jpeg"
+                  alt="The Trash Cat Chronicles Book 2 Cover — From Mullins to Motor City: The Panther of the Hood"
+                  onerror="this.style.display='none'; this.nextElementSibling.style.display='block';"
+                />
+                <div class="cover-fallback">
+                  🐾 THE TRASH CAT CHRONICLES<br>BOOK 2<br><span style="font-size:1rem;color:#4ef028;">FROM MULLINS TO MOTOR CITY</span>
+                </div>
+                <div class="cover-sheen"></div>
+              </div>
             </div>
 
-            <div class="btn-stack">
-              <a href="TheTrashCatChroniclesBook2.pdf" download="TheTrashCatChroniclesBook2.pdf" class="btn-download" id="downloadBookBtn">
-                ⬇ DOWNLOAD FREE PDF
-              </a>
-              <a href="TheTrashCatChroniclesBook2.pdf" target="_blank" rel="noopener noreferrer" class="btn-read" id="readBookBtn">
-                👁 READ BOOK 2 IN BROWSER
-              </a>
+            <div class="book-copy">
+              <span class="panel-kicker">⚡ BOOK 2 • DIRECT PDF DROP • ON THE HOUSE</span>
+              <h2>FROM MULLINS TO MOTOR CITY</h2>
+              <p>
+                <strong>The Great Leap East!</strong> A three-pound South Carolina black cat in a Carhartt beanie (<strong>Ki-Ki E</strong>) and his ice-cold, heavy-handed porch queen neighbor (<strong>Toofee</strong>) collide with the Wyoming crew in a freezing Detroit alley.
+              </p>
+              <p>
+                8 Mile rap cyphers, Juggalo Faygo ambushes, Red Wings Zamboni heists, and the greatest courthouse misunderstanding in Michigan history.
+              </p>
+
+              <div class="crew-tags">
+                <span class="crew-tag green">🗑️ Fresh Out The 313</span>
+                <span class="crew-tag gold">🐈‍⬛ Panther of the Hood</span>
+                <span class="crew-tag cyan">⚡ High-Voltage Chaos</span>
+                <span class="crew-tag fire">💥 No Paywall Ever</span>
+              </div>
+
+              <div class="btn-stack">
+                <a href="https://onenationrepublic.com/TheTrashCatChroniclesBook2.pdf" download="TheTrashCatChroniclesBook2.pdf" class="btn-download" id="downloadBook2Btn">
+                  ⬇ DOWNLOAD BOOK 2 FREE PDF
+                </a>
+                <a href="https://onenationrepublic.com/TheTrashCatChroniclesBook2.pdf" target="_blank" rel="noopener noreferrer" class="btn-read" id="readBook2Btn">
+                  👁 READ BOOK 2 IN BROWSER
+                </a>
+              </div>
+
+              <p class="file-note">
+                File: <strong>TheTrashCatChroniclesBook2.pdf</strong> &nbsp;•&nbsp; Share this page with anyone who needs a laugh!
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 3: BOTH SIDE-BY-SIDE -->
+        <div class="vault-pane" id="pane-both">
+          <div class="dual-books-grid">
+            <div class="mini-book-card">
+              <div class="mini-book-top">
+                <img class="mini-book-thumb" src="https://onenationrepublic.com/trashcats%20book%201%20cover.jpeg" alt="Book 1 Cover">
+                <div>
+                  <span class="panel-kicker" style="margin-bottom:2px;">BOOK 1 • ORIGIN</span>
+                  <h3>FROM WYOMING TO THE WHITE MOUNTAINS</h3>
+                  <p style="margin-top:6px;">Birth of the Trash Cats. French fry feuds, Arizona pine warp-cans, and the Battle of the Tools.</p>
+                </div>
+              </div>
+              <div class="mini-btn-row">
+                <a href="https://drive.google.com/uc?export=download&id=17HkP3w6zcHWbq7xoXMA45hFlYxCeuBkw" target="_blank" rel="noopener noreferrer" class="btn-download" style="font-size:1.05rem;padding:10px 8px;">⬇ BOOK 1 PDF</a>
+                <a href="https://drive.google.com/file/d/17HkP3w6zcHWbq7xoXMA45hFlYxCeuBkw/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-read" style="font-size:1rem;padding:9px 8px;">👁 READ</a>
+              </div>
             </div>
 
-            <p class="file-note">
-              File: <strong>TheTrashCatChroniclesBook2.pdf</strong> &nbsp;•&nbsp; Share this page with anyone who needs a copy!
-            </p>
+            <div class="mini-book-card">
+              <div class="mini-book-top">
+                <img class="mini-book-thumb" src="https://onenationrepublic.com/Trash%20Cats%20book%202%20cover.jpeg" alt="Book 2 Cover">
+                <div>
+                  <span class="panel-kicker" style="margin-bottom:2px;">BOOK 2 • SEQUEL</span>
+                  <h3>FROM MULLINS TO MOTOR CITY</h3>
+                  <p style="margin-top:6px;">The Panther of the Hood. Ki-Ki E, Toofee, 8 Mile cyphers, Zamboni heists, and Tyrone's trial.</p>
+                </div>
+              </div>
+              <div class="mini-btn-row">
+                <a href="https://onenationrepublic.com/TheTrashCatChroniclesBook2.pdf" download="TheTrashCatChroniclesBook2.pdf" class="btn-download" style="font-size:1.05rem;padding:10px 8px;">⬇ BOOK 2 PDF</a>
+                <a href="https://onenationrepublic.com/TheTrashCatChroniclesBook2.pdf" target="_blank" rel="noopener noreferrer" class="btn-read" style="font-size:1rem;padding:9px 8px;">👁 READ</a>
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -1589,7 +1690,7 @@
         </div>
         <div class="win-controls">
           <button type="button" class="win-btn btn-min" title="Magic Lamp Minimize">_</button>
-          <button type="button" class="win-btn btn-burn" title="Burn-Up Minimize">🔥</button>
+          <button type="button" class="win-btn btn-burn" title="Compiz Fire Burn-Up">🔥</button>
         </div>
       </div>
 
@@ -1622,104 +1723,147 @@
     </section>
 
     <!-- ============================================================
-         WINDOW 3: INTERACTIVE "MEET THE GANG" CREW DOSSIER
+         WINDOW 3: LIVE 4-ZONE WARP-CAN MULTIVERSE MAP
          ============================================================ -->
-    <section id="crew-dossier" class="compiz-window variant-cyan" data-win-id="dossier" data-win-label="🐾 Crew Dossier">
+    <section id="warp-map" class="compiz-window" data-win-id="warpmap" data-win-label="🌀 Warp Map">
       <div class="compiz-titlebar">
         <div class="win-title-left">
-          <span>🐾 warp-os://crew_dossier</span>
-          <span class="win-drag-hint">[interactive 3D cards]</span>
+          <span>🌀 warp-os://matriarch_grid.map</span>
+          <span class="win-drag-hint">[click any node to warp the entire page!]</span>
         </div>
         <div class="win-controls">
           <button type="button" class="win-btn btn-min" title="Magic Lamp Minimize">_</button>
-          <button type="button" class="win-btn btn-burn" title="Burn-Up Minimize">🔥</button>
+          <button type="button" class="win-btn btn-burn" title="Compiz Fire Burn-Up">🔥</button>
         </div>
       </div>
 
       <div class="window-body">
-        <div class="dossier-header">
-          <span class="panel-kicker">⚡ CLASSIFIED 313 &amp; MULLINS INTEL</span>
-          <h2 class="section-heading">MEET THE TRASH CATS GANG</h2>
+        <div class="dossier-header" style="margin-bottom: 14px;">
+          <span class="panel-kicker">🗑️ POWERED BY RUSTY STEEL, PIZZA GREASE, STATIC &amp; VOLUME</span>
+          <h2 class="section-heading">THE MATRIARCH'S WARP-CAN NETWORK</h2>
+          <p style="font-size:0.9rem;color:var(--text-secondary);max-width:650px;margin:0 auto;">
+            Click any active Warp-Can node below to jump the entire website's atmosphere straight into that Trash Cat territory.
+          </p>
         </div>
 
-        <div class="dossier-grid">
-          <!-- Card 1: Ki-Ki E -->
-          <div class="crew-card" id="card-kiki">
-            <div>
-              <div class="crew-avatar"><span>🐈‍⬛</span><span class="crew-role-badge">PANTHER</span></div>
-              <h3>KI-KI E</h3>
-              <div class="crew-sub">All-Black Panther • Carhartt Beanie</div>
-              <p class="crew-bio">Three pounds of pure Mullins, SC swagger. Sleeps on weathered roof shingles and believes he is 100% invisible and invincible.</p>
-              <div class="crew-output" id="out-kiki"></div>
-            </div>
-            <button type="button" class="crew-btn" id="btn-kiki">👻 GO "INVISIBLE"</button>
+        <div class="route-nodes">
+          <div class="route-node" data-zone="wyoming">
+            <div class="route-code">NODE 01 // BOOK 1</div>
+            <h4>🍟 WYOMING ALLEY</h4>
+            <p>Big Al's 24-Hour Diner. Greasy concrete, Phil the Rat, and the first emerald blast.</p>
           </div>
-
-          <!-- Card 2: Toofee -->
-          <div class="crew-card" id="card-toofee">
-            <div>
-              <div class="crew-avatar"><span>🤍</span><span class="crew-role-badge">QUEEN</span></div>
-              <h3>TOOFEE</h3>
-              <div class="crew-sub">White w/ Black Patches • Pink Collar</div>
-              <p class="crew-bio">Ultimate LEAVE-ME-ALONE-ISH porch queen. Did NOT ask to be in Detroit. Hands out left hooks to kings, raccoons, and hipsters.</p>
-              <div class="crew-output" id="out-toofee"></div>
-            </div>
-            <button type="button" class="crew-btn" id="btn-toofee">💥 TEST HER PATIENCE</button>
+          <div class="route-node" data-zone="whitemountains">
+            <div class="route-code">NODE 02 // BOOK 1</div>
+            <h4>🌲 SHOW LOW &amp; PINETOP</h4>
+            <p>White Mountains pines, Tom Tom's back deck, and Mittens' cop-house alibi.</p>
           </div>
-
-          <!-- Card 3: Mr. Meow Meow -->
-          <div class="crew-card" id="card-meow">
-            <div>
-              <div class="crew-avatar"><span>👑</span><span class="crew-role-badge">ALLEY KING</span></div>
-              <h3>MR. MEOW MEOW</h3>
-              <div class="crew-sub">Tabby • Crooked Bow Tie &amp; Tin Crown</div>
-              <p class="crew-bio">Sovereign of the Wyoming Alley. Obsessed with "Strategic Dignity Reserves" and chili cheese fries, even when covered in trash.</p>
-              <div class="crew-output" id="out-meow"></div>
-            </div>
-            <button type="button" class="crew-btn" id="btn-meow">👑 BOSS-FIELD</button>
+          <div class="route-node" data-zone="mullins">
+            <div class="route-code">NODE 03 // BOOK 2</div>
+            <h4>🏠 MULLINS, SC</h4>
+            <p>Weathered shingle roof, Ki-Ki E's perch, Toofee's porch, and Big Dog's chain.</p>
           </div>
-
-          <!-- Card 4: Tom Putin -->
-          <div class="crew-card" id="card-tom">
-            <div>
-              <div class="crew-avatar"><span>🎖️</span><span class="crew-role-badge">STRATEGIST</span></div>
-              <h3>TOM PUTIN</h3>
-              <div class="crew-sub">Gray-and-White Tuxedo • White Spats</div>
-              <p class="crew-bio">Dead-serious tactical soldier-poet. Executes completely unnecessary combat rolls and drops devastating 5-7-5 alley haikus.</p>
-              <div class="crew-output" id="out-tom"></div>
-            </div>
-            <button type="button" class="crew-btn" id="btn-tom">📜 DROP TACTICAL HAIKU</button>
-          </div>
-
-          <!-- Card 5: Snuggle-Up-A-Puss -->
-          <div class="crew-card" id="card-snuggle">
-            <div>
-              <div class="crew-avatar"><span>⚡</span><span class="crew-role-badge">HIGH-VOLT</span></div>
-              <h3>SNUGGLE-UP-A-PUSS</h3>
-              <div class="crew-sub">All-Gray Static Fuzzball • Blink-Step</div>
-              <p class="crew-bio">Walking blue lightning bolt. Hotwires Pontiac boomboxes, hijacks Zambonis, and fries Ass Clown electronics with Static Surge.</p>
-              <div class="crew-output" id="out-snuggle"></div>
-            </div>
-            <button type="button" class="crew-btn" id="btn-snuggle">⚡ STATIC SURGE</button>
-          </div>
-
-          <!-- Card 6: Mittens & The Crew -->
-          <div class="crew-card" id="card-mittens">
-            <div>
-              <div class="crew-avatar"><span>📡</span><span class="crew-role-badge">NETWORK</span></div>
-              <h3>MITTENS &amp; THE CREW</h3>
-              <div class="crew-sub">Mittens, Tank, Gary, Floof + Porch Crew</div>
-              <p class="crew-bio">Mittens reads the Warp-Can Network alongside Tank, Gary, Floof, plus Mullins legends Big Dog (chain), Dolly, and tiny Popeye.</p>
-              <div class="crew-output" id="out-mittens"></div>
-            </div>
-            <button type="button" class="crew-btn" id="btn-mittens">📡 PING WARP-CAN</button>
+          <div class="route-node active-zone" data-zone="detroit">
+            <div class="route-code">NODE 04 // BOOK 2</div>
+            <h4>🔥 DETROIT 313</h4>
+            <p>Burn barrels, 8 Mile cyphers, Faygo ambushes, and Red Wings Zamboni heists.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- ============================================================
-         WINDOW 4: INTERACTIVE WARP-CAN OS LINUX TERMINAL
+         WINDOW 4: INTERACTIVE "MEET THE GANG" CREW DOSSIER
+         ============================================================ -->
+    <section id="crew-dossier" class="compiz-window variant-cyan" data-win-id="dossier" data-win-label="🐾 Crew Dossier">
+      <div class="compiz-titlebar">
+        <div class="win-title-left">
+          <span>🐾 warp-os://crew_dossier (Book 1 + Book 2 Cast)</span>
+          <span class="win-drag-hint">[click buttons for live reactions]</span>
+        </div>
+        <div class="win-controls">
+          <button type="button" class="win-btn btn-min" title="Magic Lamp Minimize">_</button>
+          <button type="button" class="win-btn btn-burn" title="Compiz Fire Burn-Up">🔥</button>
+        </div>
+      </div>
+
+      <div class="window-body">
+        <div class="dossier-header">
+          <span class="panel-kicker">⚡ CLASSIFIED WYOMING • ARIZONA • MULLINS • 313 INTEL</span>
+          <h2 class="section-heading">MEET THE TRASH CATS GANG</h2>
+        </div>
+
+        <div class="dossier-grid">
+          <div class="crew-card" id="card-meow">
+            <div>
+              <div class="crew-avatar"><span>👑</span><span class="crew-role-badge">ALLEY KING</span></div>
+              <h3>MR. MEOW MEOW</h3>
+              <div class="crew-sub">Tabby • Ear Hole, Velvet Bow Tie &amp; Tin Crown</div>
+              <p class="crew-bio">Self-proclaimed King of the Wyoming Alley. Zero fear, zero filter, and will fight anybody over a crinkle-cut French fry.</p>
+              <div class="crew-output" id="out-meow"></div>
+            </div>
+            <button type="button" class="crew-btn" id="btn-meow">👑 BOSS-FIELD</button>
+          </div>
+
+          <div class="crew-card" id="card-tom">
+            <div>
+              <div class="crew-avatar"><span>🎖️</span><span class="crew-role-badge">MASTERMIND</span></div>
+              <h3>TOM TOM (TOM PUTIN)</h3>
+              <div class="crew-sub">Show Low, AZ • Gray-and-White Tuxedo</div>
+              <p class="crew-bio">Smartest, most sarcastic cat in Navajo County. Spotless white spats, deadpan strategy, and lethal 5-7-5 alley haikus.</p>
+              <div class="crew-output" id="out-tom"></div>
+            </div>
+            <button type="button" class="crew-btn" id="btn-tom">📜 DROP TACTICAL HAIKU</button>
+          </div>
+
+          <div class="crew-card" id="card-snuggle">
+            <div>
+              <div class="crew-avatar"><span>⚡</span><span class="crew-role-badge">HIGH-VOLT</span></div>
+              <h3>SNUGGLE-UP-A-PUSS</h3>
+              <div class="crew-sub">Mesa, AZ • Crackling Fluffy Calico</div>
+              <p class="crew-bio">Walking car battery wrapped in calico fluff. Piggy the Matriarch's kid—fries flashlights, juices Warp-Cans, and Blink-Steps.</p>
+              <div class="crew-output" id="out-snuggle"></div>
+            </div>
+            <button type="button" class="crew-btn" id="btn-snuggle">⚡ STATIC SURGE</button>
+          </div>
+
+          <div class="crew-card" id="card-mittens">
+            <div>
+              <div class="crew-avatar"><span>📡</span><span class="crew-role-badge">INTEL CHIEF</span></div>
+              <h3>MITTENS</h3>
+              <div class="crew-sub">Pinetop, AZ • Silvery-Gray w/ Opposable Thumbs</div>
+              <p class="crew-bio">Lives at a cop's house and guards the Pinetop Alibi like witness protection. Never puts a single paw outside the glass door.</p>
+              <div class="crew-output" id="out-mittens"></div>
+            </div>
+            <button type="button" class="crew-btn" id="btn-mittens">📡 PING WARP-CAN</button>
+          </div>
+
+          <div class="crew-card" id="card-kiki">
+            <div>
+              <div class="crew-avatar"><span>🐈‍⬛</span><span class="crew-role-badge">PANTHER</span></div>
+              <h3>KI-KI E</h3>
+              <div class="crew-sub">Mullins, SC • All-Black w/ Carhartt Beanie</div>
+              <p class="crew-bio">Three pounds of pure South Carolina swagger. Sleeps on weathered roof shingles and believes he is 100% invisible and invincible.</p>
+              <div class="crew-output" id="out-kiki"></div>
+            </div>
+            <button type="button" class="crew-btn" id="btn-kiki">👻 GO "INVISIBLE"</button>
+          </div>
+
+          <div class="crew-card" id="card-toofee">
+            <div>
+              <div class="crew-avatar"><span>💥</span><span class="crew-role-badge">PORCH QUEEN</span></div>
+              <h3>TOOFEE</h3>
+              <div class="crew-sub">Mullins, SC • Unbothered Heavy-Hitter</div>
+              <p class="crew-bio">Ultimate LEAVE-ME-ALONE-ISH porch queen. Did NOT ask to be in Detroit. Hands out lightning left hooks to kings and hipsters alike.</p>
+              <div class="crew-output" id="out-toofee"></div>
+            </div>
+            <button type="button" class="crew-btn" id="btn-toofee">💥 TEST HER PATIENCE</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         WINDOW 5: INTERACTIVE WARP-CAN OS LINUX TERMINAL
          ============================================================ -->
     <section id="warp-terminal" class="compiz-window" data-win-id="terminal" data-win-label="💻 Warp-Can OS">
       <div class="compiz-titlebar">
@@ -1729,19 +1873,21 @@
         </div>
         <div class="win-controls">
           <button type="button" class="win-btn btn-min" title="Magic Lamp Minimize">_</button>
-          <button type="button" class="win-btn btn-burn" title="Burn-Up Minimize">🔥</button>
+          <button type="button" class="win-btn btn-burn" title="Compiz Fire Burn-Up">🔥</button>
         </div>
       </div>
 
       <div class="window-body">
         <div class="terminal-box">
           <div class="terminal-output" id="terminalOutput">
-            <div class="term-line sys">Warp-Can OS 2.313 LTS (GNU/Linux 6.9-trashcat-compiz)</div>
-            <div class="term-line">Welcome to the Motor City Alley Shell. Click a command chip or type <strong style="color:#f0b429;">help</strong> below.</div>
+            <div class="term-line sys">Warp-Can OS 3.0 LTS (GNU/Linux 6.12-trashcat-compiz-fire)</div>
+            <div class="term-line">Welcome to the Trash Cat Alley Shell. Click a chip or type <strong style="color:#f5b429;">help</strong> or <strong style="color:#ff5a1f;">fire</strong> below!</div>
           </div>
 
           <div class="term-chips">
-            <button type="button" class="term-chip" data-cmd="help">help</button>
+            <button type="button" class="term-chip fire-chip-btn" data-cmd="fire">🔥 fire</button>
+            <button type="button" class="term-chip" data-cmd="book1">book1</button>
+            <button type="button" class="term-chip" data-cmd="book2">book2</button>
             <button type="button" class="term-chip" data-cmd="find tyrone">find tyrone</button>
             <button type="button" class="term-chip" data-cmd="warp">warp</button>
             <button type="button" class="term-chip" data-cmd="smack">smack</button>
@@ -1752,22 +1898,22 @@
           </div>
 
           <form class="term-input-row" id="terminalForm" autocomplete="off">
-            <span class="term-prompt">trashcat@warp-os:~/motor-city$</span>
-            <input type="text" id="terminalInput" placeholder="Type command (e.g. find tyrone, compiz, smack)..." aria-label="Warp-Can OS terminal command input" />
+            <span class="term-prompt">trashcat@warp-os:~/alley$</span>
+            <input type="text" id="terminalInput" placeholder="Type command (fire, book1, warp, compiz, smack)..." aria-label="Warp-Can OS terminal command input" />
             <button type="submit" class="term-run-btn">RUN</button>
           </form>
         </div>
       </div>
     </section>
 
-    <!-- ELECTRIC CALICO SHARE CALLOUT -->
+    <!-- ELECTRIC SHARE CALLOUT -->
     <div class="zap-note">
-      <p>⚡ <strong>SPREAD THE CHAOS:</strong> Loved the book &amp; comic? Send <strong>onenationrepublic.com/trashcat.html</strong> to a friend so they can grab both free downloads too!</p>
+      <p>⚡ <strong>SPREAD THE CHAOS:</strong> Loved the books &amp; comic? Send <strong>onenationrepublic.com/trashcat.html</strong> to a friend so they can grab Book 1, Book 2 &amp; the Comic FREE!</p>
       <button type="button" class="btn-copy-link" id="copyLinkBtn">📋 COPY LINK</button>
     </div>
 
     <!-- ============================================================
-         WINDOW 5: FEED THE TRASHCATS CASH APP BLOCK ($Radiobee999)
+         WINDOW 6: FEED THE TRASHCATS CASH APP BLOCK ($Radiobee999)
          ============================================================ -->
     <section id="feed-the-trashcats" class="compiz-window variant-cashapp" data-win-id="cashapp" data-win-label="🍗 Feed Cats">
       <div class="compiz-titlebar">
@@ -1777,27 +1923,27 @@
         </div>
         <div class="win-controls">
           <button type="button" class="win-btn btn-min" title="Magic Lamp Minimize">_</button>
-          <button type="button" class="win-btn btn-burn" title="Burn-Up Minimize">🔥</button>
+          <button type="button" class="win-btn btn-burn" title="Compiz Fire Burn-Up">🔥</button>
         </div>
       </div>
 
       <div class="window-body tip-body">
-        <span class="tip-badge">🗑️ Free Book &amp; Comic • 100% Optional Tip Jar 🐾</span>
+        <span class="tip-badge">🗑️ Free Books &amp; Comic • 100% Optional Tip Jar 🐾</span>
         <h2>FEED THE TRASHCATS! 🐈‍⬛🍗</h2>
         <p style="max-width: 650px; margin: 0 auto 12px; color: var(--text-primary); font-size: 1.04rem;">
-          <strong>The Trash Cat Chronicles: Book 2</strong> and the <strong>Official Comic</strong> are hosted here completely <strong>on the house</strong> for anyone who wants them—from Mullins to Motor City.
+          <strong>Book 1</strong>, <strong>Book 2</strong>, and the <strong>Official Comic</strong> are all hosted right here completely <strong>on the house</strong>—from Wyoming to the White Mountains to Mullins to Motor City.
         </p>
         <p style="max-width: 650px; margin: 0 auto 14px; color: var(--text-secondary);">
-          You never owe a dime to grab the book or comic—but if the Trash Cats gave you a laugh and you want to help <strong>Feed the Trashcats</strong> (toss in a bag of kibble, some alley snacks, a coffee, or an energy drink for the next chapter), you can drop a thank-you straight into Cash App below!
+          You never owe a dime to grab any of them—but if the Trash Cats gave you a laugh and you want to help <strong>Feed the Trashcats</strong> (toss in a bag of kibble, some alley snacks, a coffee, or an energy drink for Book 3), you can drop a thank-you straight into Cash App below!
         </p>
 
         <div class="snack-menu">
+          <span class="snack-chip">🍟 Crinkle-Cut Fries</span>
           <span class="snack-chip">🐟 Alley Sardines</span>
           <span class="snack-chip">🍗 Hood Chicken</span>
           <span class="snack-chip">☕ Late-Night Coffee</span>
           <span class="snack-chip">🐾 Kibble Fund</span>
           <span class="snack-chip">🥤 Cherry Kool-Aid</span>
-          <span class="snack-chip">🍟 Detroit Coney Fries</span>
         </div>
 
         <a href="https://cash.app/$Radiobee999" target="_blank" rel="noopener noreferrer" class="cashapp-btn" id="feedTrashcatsBtn">
@@ -1811,10 +1957,10 @@
     </section>
 
     <div class="footer-note">
-      <p>&copy; 2026 The Trash Cat Chronicles &bull; Hosted on OneNationRepublic.com</p>
+      <p>&copy; 2025&ndash;2026 The Trash Cat Chronicles &bull; Bee Family Holdings LLC &bull; Hosted on OneNationRepublic.com</p>
       <p style="margin-top: 8px;">
-        <a href="index.html">&larr; One Nation Main Foundation Page</a> &nbsp;|&nbsp;
-        <a href="links.html">❖ Official Links Hub &rarr;</a>
+        <a href="https://onenationrepublic.com/index.html" target="_blank" rel="noopener noreferrer">&larr; One Nation Main Foundation Page</a> &nbsp;|&nbsp;
+        <a href="https://onenationrepublic.com/links.html" target="_blank" rel="noopener noreferrer">❖ Official Links Hub &rarr;</a>
       </p>
     </div>
   </div>
@@ -1823,13 +1969,16 @@
        COMPIZ // WARP-OS FLOATING BOTTOM DOCK
        ============================================================ -->
   <div class="compiz-dock-wrap">
-    <button type="button" class="dock-toggle-tab" id="dockCollapseBtn">▼ COMPIZ // WARP-OS DOCK</button>
+    <button type="button" class="dock-toggle-tab" id="dockCollapseBtn">▼ COMPIZ // FIRE &amp; WARP-OS DOCK</button>
     <div class="compiz-dock" id="compizDock">
+      <button type="button" class="dock-btn" id="dockFireWriteBtn" title="Compiz Fire Writing — draw real flames anywhere! (Shortcut: F)">🔥 Fire Paint</button>
+      <button type="button" class="dock-btn" id="dockFireStyleBtn" title="Cycle Fire Color: Inferno / Toxic Warp / Static Blue">🎨 Flame: Inferno</button>
+      <button type="button" class="dock-btn" id="dockTorchBtn" title="Toggle Blazing Alley Firewall along bottom edge">🌋 Firewall</button>
+      <button type="button" class="dock-btn" id="dockTrailBtn" title="Toggle Flaming Cursor Trail">☄️ Flame Trail</button>
       <button type="button" class="dock-btn" id="dockCubeBtn" title="Launch 3D Compiz Cube (Shortcut: C)">🧊 3D Cube</button>
       <button type="button" class="dock-btn active" id="dockWobbleBtn" title="Toggle Wobbly Windows Physics">🫧 Wobbly: ON</button>
-      <button type="button" class="dock-btn" id="dockPaintBtn" title="Toggle Compiz Fire & Static Paint">🔥 Static Paint</button>
       <button type="button" class="dock-btn" id="dockRainBtn" title="Toggle Detroit 313 Neon Rain">🌧️ 313 Rain</button>
-      <button type="button" class="dock-btn" id="dockWarpBtn" title="Warp between Detroit 313 and Mullins, SC">🌀 Warp City</button>
+      <button type="button" class="dock-btn" id="dockWarpBtn" title="Warp across WY / AZ / SC / 313">🌀 Warp Zone</button>
       <button type="button" class="dock-btn active" id="dockSfxBtn" title="Toggle Web Audio Synth SFX">🔊 SFX: ON</button>
       <div id="minimizedDockSlot" style="display:flex;gap:6px;flex-wrap:wrap;"></div>
     </div>
@@ -1846,42 +1995,38 @@
 
     <div class="cube-scene" id="cubeScene">
       <div class="cube-obj" id="cubeObj">
-        <!-- Face 1: Book 2 -->
+        <!-- Face 1: Book 1 -->
         <div class="cube-face f-front">
-          <span class="cube-face-tag">FACE 01 // BOOK 2 PDF</span>
-          <h3>📖 BOOK 2: FREE DROP</h3>
-          <p>From Mullins to Motor City: The Panther of the Hood. 100% free, zero paywalls.</p>
-          <a href="TheTrashCatChroniclesBook2.pdf" download="TheTrashCatChroniclesBook2.pdf" class="btn-download" style="font-size:1.15rem;padding:10px 14px;margin-bottom:8px;">⬇ DOWNLOAD PDF</a>
-          <a href="TheTrashCatChroniclesBook2.pdf" target="_blank" rel="noopener noreferrer" class="btn-read" style="font-size:1rem;padding:8px 12px;">👁 READ IN BROWSER</a>
+          <span class="cube-face-tag">FACE 01 // BOOK 1 ORIGIN</span>
+          <h3>📖 BOOK 1: UNLEASHED</h3>
+          <p>From Wyoming to the White Mountains: Birth of the Trash Cats. 100% Free PDF!</p>
+          <a href="https://drive.google.com/uc?export=download&id=17HkP3w6zcHWbq7xoXMA45hFlYxCeuBkw" target="_blank" rel="noopener noreferrer" class="btn-download" style="font-size:1.1rem;padding:10px 14px;margin-bottom:8px;">⬇ DOWNLOAD BOOK 1</a>
+          <a href="https://drive.google.com/file/d/17HkP3w6zcHWbq7xoXMA45hFlYxCeuBkw/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-read" style="font-size:1rem;padding:8px 12px;">👁 READ IN BROWSER</a>
         </div>
 
-        <!-- Face 2: Official Comic -->
+        <!-- Face 2: Book 2 -->
         <div class="cube-face f-right">
-          <span class="cube-face-tag">FACE 02 // FULL COLOR COMIC</span>
+          <span class="cube-face-tag">FACE 02 // BOOK 2 SEQUEL</span>
+          <h3>🔥 BOOK 2: MOTOR CITY</h3>
+          <p>From Mullins to Motor City: The Panther of the Hood. 100% free, zero paywalls.</p>
+          <a href="https://onenationrepublic.com/TheTrashCatChroniclesBook2.pdf" download="TheTrashCatChroniclesBook2.pdf" class="btn-download" style="font-size:1.1rem;padding:10px 14px;margin-bottom:8px;">⬇ DOWNLOAD BOOK 2</a>
+          <a href="https://onenationrepublic.com/TheTrashCatChroniclesBook2.pdf" target="_blank" rel="noopener noreferrer" class="btn-read" style="font-size:1rem;padding:8px 12px;">👁 READ IN BROWSER</a>
+        </div>
+
+        <!-- Face 3: Official Comic -->
+        <div class="cube-face f-back">
+          <span class="cube-face-tag">FACE 03 // FULL COLOR COMIC</span>
           <h3>💥 OFFICIAL COMIC PDF</h3>
-          <p>Motor City chaos in full color (~80 MB). Read online or download free!</p>
+          <p>Motor City chaos in full illustrated color (~80 MB). Read online or download free!</p>
           <a href="https://drive.google.com/file/d/1ZjDB0K38VxiUUAp9J_sCT4KrqhDfbghs/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="btn-comic-primary" style="font-size:1.1rem;padding:10px 14px;margin-bottom:8px;">📖 READ COMIC</a>
           <a href="https://drive.google.com/uc?export=download&id=1ZjDB0K38VxiUUAp9J_sCT4KrqhDfbghs" target="_blank" rel="noopener noreferrer" class="btn-read" style="font-size:1rem;padding:8px 12px;">⬇ DOWNLOAD (~80 MB)</a>
-        </div>
-
-        <!-- Face 3: Warp-Can Network Map -->
-        <div class="cube-face f-back">
-          <span class="cube-face-tag">FACE 03 // WARP-CAN NETWORK</span>
-          <h3>🌀 ACTIVE NODES</h3>
-          <p style="font-family:'JetBrains Mono',monospace;font-size:0.75rem;color:#8bff5c;line-height:1.7;">
-            [WY] Wyoming Alley ── ONLINE<br>
-            [AZ] Desert Patio ─── ONLINE<br>
-            [SC] Mullins Yard ─── OVERCHARGED<br>
-            [MI] Detroit 313 ──── ACTIVE 🔥
-          </p>
-          <p style="font-size:0.74rem;color:#cbd5e1;">Powered by pizza crusts, static fur, &amp; loud MEOWs.</p>
         </div>
 
         <!-- Face 4: Feed The Trashcats -->
         <div class="cube-face f-left">
           <span class="cube-face-tag">FACE 04 // OPTIONAL TIP JAR</span>
           <h3>🍗 FEED THE TRASHCATS</h3>
-          <p>Toss in some kibble, Cherry Kool-Aid, or Detroit Coney Fries for the next chapter!</p>
+          <p>Toss in some kibble, Crinkle-Cut Fries, or Cherry Kool-Aid for Book 3!</p>
           <a href="https://cash.app/$Radiobee999" target="_blank" rel="noopener noreferrer" class="cashapp-btn" style="font-size:1.15rem;padding:11px 16px;margin-top:4px;">💸 $Radiobee999</a>
         </div>
       </div>
@@ -1899,7 +2044,7 @@
       'use strict';
 
       /* ============================================================
-         1. ZERO-DEPENDENCY WEB AUDIO API SYNTHESIZER (SFX)
+         1. WEB AUDIO SYNTHESIZER (SFX + REALISTIC FIRE ROAR/CRACKLE)
          ============================================================ */
       let audioCtx = null;
       let sfxEnabled = true;
@@ -1920,7 +2065,6 @@
         const ctx = ensureAudio();
         if (!ctx) return;
         const now = ctx.currentTime;
-
         try {
           if (type === 'boing') {
             const osc = ctx.createOscillator();
@@ -1945,9 +2089,29 @@
             osc.connect(gain).connect(ctx.destination);
             osc.start(now);
             osc.stop(now + 0.19);
+          } else if (type === 'fire') {
+            // Compiz Fire Whoosh + Crackle burst
+            const bufferSize = Math.floor(ctx.sampleRate * 0.45);
+            const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+            const data = buffer.getChannelData(0);
+            for (let i = 0; i < bufferSize; i++) {
+              const env = Math.sin((i / bufferSize) * Math.PI);
+              const crackle = Math.random() > 0.985 ? 2.4 : 1.0;
+              data[i] = (Math.random() * 2 - 1) * env * crackle * 0.5;
+            }
+            const noise = ctx.createBufferSource();
+            noise.buffer = buffer;
+            const filter = ctx.createBiquadFilter();
+            filter.type = 'lowpass';
+            filter.frequency.setValueAtTime(650, now);
+            filter.frequency.exponentialRampToValueAtTime(180, now + 0.44);
+            const gain = ctx.createGain();
+            gain.gain.setValueAtTime(0.32, now);
+            gain.gain.exponentialRampToValueAtTime(0.001, now + 0.45);
+            noise.connect(filter).connect(gain).connect(ctx.destination);
+            noise.start(now);
           } else if (type === 'smack') {
-            // White noise burst + low punch
-            const bufferSize = ctx.sampleRate * 0.16;
+            const bufferSize = Math.floor(ctx.sampleRate * 0.16);
             const buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
             const data = buffer.getChannelData(0);
             for (let i = 0; i < bufferSize; i++) {
@@ -1976,52 +2140,78 @@
             osc.start(now);
             osc.stop(now + 0.9);
           }
-        } catch (e) {
-          // Ignore audio errors on restricted devices
-        }
+        } catch (e) {}
       }
 
       /* ============================================================
-         2. MULTI-LAYER LIVING COMPIZ CANVAS
-            (Fumes + Sparks + Water Ripples + Static Paint + 313 Rain + Lightning)
+         2. DUAL-CANVAS COMPIZ ENGINE:
+            - ambientCanvas: fumes, water ripples, 313 rain
+            - fireCanvas: VOLUMETRIC COMPIZ FIRE + BURN-UP + LIGHTNING
          ============================================================ */
-      const canvas = document.getElementById('trashcat-canvas');
-      const ctx = canvas.getContext('2d');
+      const ambCanvas = document.getElementById('ambient-canvas');
+      const ambCtx = ambCanvas.getContext('2d');
+      const fireCanvas = document.getElementById('fire-canvas');
+      const fireCtx = fireCanvas.getContext('2d');
       let w = 0, h = 0;
 
-      const particles = [];
+      const ambientParticles = [];
       const ripples = [];
-      const paintSparks = [];
       const rainDrops = [];
+      const flames = [];
+      const embers = [];
       const bolts = [];
 
-      let paintMode = false;
-      let isPainting = false;
+      let fireWriteMode = false;
+      let isDrawingFire = false;
+      let firewallActive = false;
+      let flameTrailActive = false;
       let rainMode = false;
 
-      function resizeCanvas() {
-        w = canvas.width = window.innerWidth;
-        h = canvas.height = window.innerHeight;
-      }
-      resizeCanvas();
-      window.addEventListener('resize', resizeCanvas);
+      // 3 Compiz Fire Palettes: Inferno (Classic 2007 Compiz!), Toxic Warp, Static Blue
+      const FIRE_PALETTES = {
+        inferno: {
+          label: 'Inferno',
+          stops: ['255, 250, 200', '255, 200, 40', '255, 90, 15', '185, 28, 28'],
+          ember: '255, 210, 80'
+        },
+        toxic: {
+          label: 'Toxic Warp',
+          stops: ['230, 255, 200', '139, 255, 92', '78, 240, 40', '22, 101, 52'],
+          ember: '139, 255, 92'
+        },
+        static: {
+          label: 'Static Blue',
+          stops: ['235, 252, 255', '125, 242, 255', '56, 232, 255', '29, 78, 216'],
+          ember: '125, 242, 255'
+        }
+      };
+      const paletteOrder = ['inferno', 'toxic', 'static'];
+      let paletteIdx = 0;
 
-      // Ambient fumes & embers
-      for (let i = 0; i < 44; i++) {
+      function getFirePalette() {
+        return FIRE_PALETTES[paletteOrder[paletteIdx]];
+      }
+
+      function resizeCanvases() {
+        w = ambCanvas.width = fireCanvas.width = window.innerWidth;
+        h = ambCanvas.height = fireCanvas.height = window.innerHeight;
+      }
+      resizeCanvases();
+      window.addEventListener('resize', resizeCanvases);
+
+      for (let i = 0; i < 42; i++) {
         const isSpark = i % 4 === 0;
-        particles.push({
+        ambientParticles.push({
           x: Math.random() * w,
           y: Math.random() * h,
-          r: isSpark ? Math.random() * 2 + 1 : Math.random() * 4.5 + 1.5,
+          r: isSpark ? Math.random() * 2 + 1 : Math.random() * 4 + 1.4,
           vx: (Math.random() - 0.5) * (isSpark ? 1.1 : 0.35),
-          vy: -(Math.random() * (isSpark ? 1.2 : 0.65) + 0.25),
-          alpha: Math.random() * 0.5 + 0.15,
-          color: isSpark ? '56, 232, 255' : (i % 3 === 0 ? '240, 180, 41' : '78, 240, 40'),
-          isSpark
+          vy: -(Math.random() * (isSpark ? 1.2 : 0.6) + 0.25),
+          alpha: Math.random() * 0.45 + 0.14,
+          color: isSpark ? '56, 232, 255' : (i % 3 === 0 ? '245, 180, 41' : '78, 240, 40')
         });
       }
 
-      // Rain drops pool
       for (let i = 0; i < 95; i++) {
         rainDrops.push({
           x: Math.random() * w,
@@ -2033,27 +2223,56 @@
 
       function addRipple(x, y, color) {
         ripples.push({
-          x, y,
-          r: 6,
-          maxR: 75 + Math.random() * 55,
-          alpha: 0.7,
+          x, y, r: 6, maxR: 70 + Math.random() * 50, alpha: 0.65,
           color: color || (Math.random() > 0.5 ? '78, 240, 40' : '56, 232, 255')
         });
       }
 
-      function addPaintFlame(x, y) {
-        for (let i = 0; i < 3; i++) {
-          const isCyan = Math.random() > 0.45;
-          paintSparks.push({
-            x: x + (Math.random() - 0.5) * 14,
-            y: y + (Math.random() - 0.5) * 14,
-            vx: (Math.random() - 0.5) * 2.2,
-            vy: -(Math.random() * 3.2 + 1.2),
-            r: Math.random() * 6 + 3,
+      function spawnFlameBurst(x, y, intensity, customPaletteKey) {
+        const pal = customPaletteKey ? FIRE_PALETTES[customPaletteKey] : getFirePalette();
+        const count = intensity || 5;
+        for (let i = 0; i < count; i++) {
+          if (flames.length > 420) flames.shift();
+          flames.push({
+            x: x + (Math.random() - 0.5) * 18,
+            y: y + (Math.random() - 0.5) * 10,
+            vx: (Math.random() - 0.5) * 1.8,
+            vy: -(Math.random() * 3.8 + 1.8),
+            r: Math.random() * 14 + 10,
             life: 1.0,
-            color: isCyan ? '56, 232, 255' : '78, 240, 40'
+            decay: 0.022 + Math.random() * 0.018,
+            pal
           });
         }
+        // Rising glowing embers
+        if (Math.random() > 0.35) {
+          embers.push({
+            x: x + (Math.random() - 0.5) * 20,
+            y: y,
+            vx: (Math.random() - 0.5) * 2.8,
+            vy: -(Math.random() * 5.2 + 2.5),
+            r: Math.random() * 2.4 + 1.0,
+            life: 1.0,
+            color: pal.ember
+          });
+        }
+      }
+
+      function igniteElementBorder(el, durationMs) {
+        if (!el) return;
+        const rect = el.getBoundingClientRect();
+        const start = performance.now();
+        function step(now) {
+          const t = (now - start) / durationMs;
+          if (t >= 1) return;
+          const burnY = rect.bottom - rect.height * t;
+          for (let k = 0; k < 6; k++) {
+            const rx = rect.left + Math.random() * rect.width;
+            spawnFlameBurst(rx, burnY, 2, 'inferno');
+          }
+          requestAnimationFrame(step);
+        }
+        requestAnimationFrame(step);
       }
 
       function spawnLightningBolt() {
@@ -2068,86 +2287,66 @@
         bolts.push({ points, life: 1.0 });
       }
 
-      // Pointer listeners for Compiz Water Ripples & Static Paint
+      // Pointer listeners for Compiz Fire Writing, Flame Trail, and Water Ripples
       let lastMoveRipple = 0;
+      let lastTrailTime = 0;
       window.addEventListener('pointerdown', (e) => {
         addRipple(e.clientX, e.clientY);
-        if (paintMode) {
-          isPainting = true;
-          addPaintFlame(e.clientX, e.clientY);
+        if (fireWriteMode || e.shiftKey) {
+          isDrawingFire = true;
+          spawnFlameBurst(e.clientX, e.clientY, 7);
+          playSound('fire');
         }
       });
       window.addEventListener('pointermove', (e) => {
         const now = performance.now();
-        if (paintMode && isPainting) {
-          addPaintFlame(e.clientX, e.clientY);
-        } else if (now - lastMoveRipple > 110) {
+        if ((fireWriteMode || e.shiftKey) && isDrawingFire) {
+          spawnFlameBurst(e.clientX, e.clientY, 5);
+        } else if (flameTrailActive && now - lastTrailTime > 24) {
+          spawnFlameBurst(e.clientX, e.clientY, 2);
+          lastTrailTime = now;
+        } else if (now - lastMoveRipple > 115) {
           addRipple(e.clientX, e.clientY);
           lastMoveRipple = now;
         }
       });
-      window.addEventListener('pointerup', () => { isPainting = false; });
+      window.addEventListener('pointerup', () => { isDrawingFire = false; });
 
-      function animateCanvas() {
-        ctx.clearRect(0, 0, w, h);
+      function animateCanvases() {
+        // --- AMBIENT CANVAS ---
+        ambCtx.clearRect(0, 0, w, h);
 
-        // 1. Ambient alley fumes
-        for (const p of particles) {
+        for (const p of ambientParticles) {
           p.x += p.vx;
           p.y += p.vy;
           if (p.y < -15) { p.y = h + 15; p.x = Math.random() * w; }
           if (p.x < -15) p.x = w + 15;
           if (p.x > w + 15) p.x = -15;
-          ctx.beginPath();
-          ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(${p.color}, ${p.alpha})`;
-          ctx.fill();
+          ambCtx.beginPath();
+          ambCtx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+          ambCtx.fillStyle = `rgba(${p.color}, ${p.alpha})`;
+          ambCtx.fill();
         }
 
-        // 2. Compiz Water Ripples
         for (let i = ripples.length - 1; i >= 0; i--) {
           const rp = ripples[i];
           rp.r += 2.6;
           rp.alpha -= 0.018;
-          if (rp.alpha <= 0 || rp.r >= rp.maxR) {
-            ripples.splice(i, 1);
-            continue;
-          }
-          ctx.beginPath();
-          ctx.arc(rp.x, rp.y, rp.r, 0, Math.PI * 2);
-          ctx.strokeStyle = `rgba(${rp.color}, ${rp.alpha})`;
-          ctx.lineWidth = 2;
-          ctx.stroke();
+          if (rp.alpha <= 0 || rp.r >= rp.maxR) { ripples.splice(i, 1); continue; }
+          ambCtx.beginPath();
+          ambCtx.arc(rp.x, rp.y, rp.r, 0, Math.PI * 2);
+          ambCtx.strokeStyle = `rgba(${rp.color}, ${rp.alpha})`;
+          ambCtx.lineWidth = 2;
+          ambCtx.stroke();
         }
 
-        // 3. Compiz Fire & Static Paint Sparks
-        for (let i = paintSparks.length - 1; i >= 0; i--) {
-          const s = paintSparks[i];
-          s.x += s.vx;
-          s.y += s.vy;
-          s.r *= 0.96;
-          s.life -= 0.03;
-          if (s.life <= 0) {
-            paintSparks.splice(i, 1);
-            continue;
-          }
-          ctx.beginPath();
-          ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
-          ctx.fillStyle = `rgba(${s.color}, ${s.life})`;
-          ctx.shadowBlur = 14;
-          ctx.shadowColor = `rgba(${s.color}, 0.9)`;
-          ctx.fill();
-        }
-        ctx.shadowBlur = 0;
-
-        // 4. Motor City 313 Rain
         if (rainMode) {
-          ctx.strokeStyle = 'rgba(56, 232, 255, 0.32)';
-          ctx.lineWidth = 1.4;
-          ctx.beginPath();
+          ambCtx.strokeStyle = 'rgba(56, 232, 255, 0.34)';
+          ambCtx.lineWidth = 1.4;
+          ambCtx.beginPath();
           for (const d of rainDrops) {
-            ctx.moveTo(d.x, d.y);
-            ctx.lineTo(d.x - 3, d.y + d.len);
+            ambCtx.moveTo(d.x, d.y);
+            ambCtx.lineTo(d.x - 3, d.y + d.len);
             d.y += d.speed;
             d.x -= 1.2;
             if (d.y > h) {
@@ -2156,32 +2355,119 @@
               if (Math.random() > 0.88) addRipple(d.x, h - 10, '56, 232, 255');
             }
           }
-          ctx.stroke();
+          ambCtx.stroke();
         }
 
-        // 5. Snuggle-Up-A-Puss Lightning Bolts
+        // --- FOREGROUND COMPIZ FIRE & LIGHTNING CANVAS ---
+        fireCtx.clearRect(0, 0, w, h);
+
+        // Continuous Bottom Alley Firewall when toggled ON
+        if (firewallActive) {
+          for (let k = 0; k < 5; k++) {
+            spawnFlameBurst(Math.random() * w, h - 8, 1);
+          }
+        }
+
+        fireCtx.save();
+        fireCtx.globalCompositeOperation = 'lighter';
+
+        for (let i = flames.length - 1; i >= 0; i--) {
+          const f = flames[i];
+          f.x += f.vx + Math.sin(f.life * 10) * 0.45;
+          f.y += f.vy;
+          f.vy *= 0.985;
+          f.r *= 0.968;
+          f.life -= f.decay;
+          if (f.life <= 0 || f.r < 1.2) { flames.splice(i, 1); continue; }
+
+          // Select color stage based on remaining life (white-hot -> yellow -> orange -> red)
+          const stops = f.pal.stops;
+          const col = f.life > 0.78 ? stops[0] : (f.life > 0.5 ? stops[1] : (f.life > 0.25 ? stops[2] : stops[3]));
+          const grad = fireCtx.createRadialGradient(f.x, f.y, 0, f.x, f.y, f.r);
+          grad.addColorStop(0, `rgba(${col}, ${Math.min(1, f.life * 0.9)})`);
+          grad.addColorStop(0.55, `rgba(${stops[2]}, ${f.life * 0.45})`);
+          grad.addColorStop(1, `rgba(${stops[3]}, 0)`);
+
+          fireCtx.beginPath();
+          fireCtx.arc(f.x, f.y, f.r, 0, Math.PI * 2);
+          fireCtx.fillStyle = grad;
+          fireCtx.fill();
+        }
+
+        for (let i = embers.length - 1; i >= 0; i--) {
+          const em = embers[i];
+          em.x += em.vx;
+          em.y += em.vy;
+          em.life -= 0.025;
+          if (em.life <= 0) { embers.splice(i, 1); continue; }
+          fireCtx.beginPath();
+          fireCtx.arc(em.x, em.y, em.r, 0, Math.PI * 2);
+          fireCtx.fillStyle = `rgba(${em.color}, ${em.life})`;
+          fireCtx.fill();
+        }
+
+        fireCtx.restore();
+
+        // Lightning Bolts
         for (let i = bolts.length - 1; i >= 0; i--) {
           const b = bolts[i];
           b.life -= 0.06;
           if (b.life <= 0) { bolts.splice(i, 1); continue; }
-          ctx.beginPath();
-          ctx.moveTo(b.points[0].x, b.points[0].y);
-          for (let j = 1; j < b.points.length; j++) {
-            ctx.lineTo(b.points[j].x, b.points[j].y);
-          }
-          ctx.strokeStyle = `rgba(56, 232, 255, ${b.life})`;
-          ctx.lineWidth = 3.5;
-          ctx.shadowBlur = 18;
-          ctx.shadowColor = '#38e8ff';
-          ctx.stroke();
-          ctx.shadowBlur = 0;
+          fireCtx.beginPath();
+          fireCtx.moveTo(b.points[0].x, b.points[0].y);
+          for (let j = 1; j < b.points.length; j++) fireCtx.lineTo(b.points[j].x, b.points[j].y);
+          fireCtx.strokeStyle = `rgba(56, 232, 255, ${b.life})`;
+          fireCtx.lineWidth = 3.5;
+          fireCtx.shadowBlur = 18;
+          fireCtx.shadowColor = '#38e8ff';
+          fireCtx.stroke();
+          fireCtx.shadowBlur = 0;
         }
 
-        requestAnimationFrame(animateCanvas);
+        requestAnimationFrame(animateCanvases);
       }
 
       /* ============================================================
-         3. COMPIZ WOBBLY WINDOWS PHYSICS (SCROLL + DRAG TUG + MINIMIZE)
+         3. SERIES VAULT TABS + 3D HOLOGRAPHIC COVER TILT
+         ============================================================ */
+      const vaultTabs = document.querySelectorAll('.vault-tab');
+      const vaultPanes = document.querySelectorAll('.vault-pane');
+      vaultTabs.forEach((tab) => {
+        tab.addEventListener('click', () => {
+          const target = tab.dataset.tab;
+          vaultTabs.forEach(t => {
+            t.classList.remove('active', 'tab-fire');
+            t.setAttribute('aria-selected', 'false');
+          });
+          tab.classList.add('active');
+          if (target === 'book2') tab.classList.add('tab-fire');
+          tab.setAttribute('aria-selected', 'true');
+          vaultPanes.forEach(p => p.classList.toggle('active', p.id === 'pane-' + target));
+          playSound('boing');
+        });
+      });
+
+      // 3D Mouse-Tracking Tilt on Book Covers
+      document.querySelectorAll('.tilt-cover').forEach((card) => {
+        card.addEventListener('pointermove', (e) => {
+          const r = card.getBoundingClientRect();
+          const px = (e.clientX - r.left) / r.width - 0.5;
+          const py = (e.clientY - r.top) / r.height - 0.5;
+          card.style.transform = `rotateY(${(px * 16).toFixed(1)}deg) rotateX(${(-py * 16).toFixed(1)}deg) scale(1.025)`;
+        });
+        card.addEventListener('pointerleave', () => {
+          card.style.transform = '';
+        });
+        card.addEventListener('click', (e) => {
+          playSound('fire');
+          spawnFlameBurst(e.clientX, e.clientY, 18);
+          burstFromElement(card, 12, ['🔥', '🐾', '🍟', '⚡', '👑']);
+          comicPop('IGNITED!!', e.clientX, e.clientY, '#fde047');
+        });
+      });
+
+      /* ============================================================
+         4. COMPIZ WOBBLY WINDOWS PHYSICS + REAL BURN-UP MINIMIZE
          ============================================================ */
       let wobblyEnabled = true;
       const compizWindows = Array.from(document.querySelectorAll('.compiz-window'));
@@ -2217,7 +2503,6 @@
         requestAnimationFrame(wobblePhysicsLoop);
       }
 
-      // Rubber-Tug Drag on Titlebars + Magic Lamp Minimize
       const minimizedSlot = document.getElementById('minimizedDockSlot');
 
       compizWindows.forEach((win) => {
@@ -2225,7 +2510,6 @@
         const minBtn = win.querySelector('.btn-min');
         const burnBtn = win.querySelector('.btn-burn');
 
-        // Dragging titlebar stretches the window like Compiz Wobbly Windows
         if (titlebar) {
           let startX = 0, startY = 0;
           titlebar.addEventListener('pointerdown', (e) => {
@@ -2255,30 +2539,36 @@
           titlebar.addEventListener('pointercancel', endDrag);
         }
 
-        // Minimize into Dock
         function minimizeWin(isBurn) {
           if (win.classList.contains('minimized')) return;
-          playSound(isBurn ? 'zap' : 'boing');
-          if (isBurn) burstFromElement(win, 12, ['🔥', '⚡', '💥', '🗑️']);
-          win.classList.add('minimizing');
+          if (isBurn) {
+            playSound('fire');
+            igniteElementBorder(win, 680);
+            win.classList.add('burning-up');
+          } else {
+            playSound('boing');
+            win.classList.add('minimizing');
+          }
+          const delay = isBurn ? 700 : 420;
           setTimeout(() => {
-            win.classList.remove('minimizing');
+            win.classList.remove('minimizing', 'burning-up');
             win.classList.add('minimized');
             const pill = document.createElement('button');
             pill.type = 'button';
             pill.className = 'dock-btn restorable';
-            pill.textContent = '⬆ ' + (win.dataset.winLabel || 'Window');
+            pill.textContent = (isBurn ? '🔥 ' : '⬆ ') + (win.dataset.winLabel || 'Window');
             pill.addEventListener('click', () => {
               win.classList.remove('minimized');
               win.classList.add('restoring');
-              playSound('boing');
-              burstFromElement(pill, 10);
+              playSound(isBurn ? 'fire' : 'boing');
+              const r = pill.getBoundingClientRect();
+              spawnFlameBurst(r.left + r.width / 2, r.top, 12);
               pill.remove();
               setTimeout(() => win.classList.remove('restoring'), 500);
               win.scrollIntoView({ behavior: 'smooth', block: 'center' });
             });
             minimizedSlot.appendChild(pill);
-          }, 420);
+          }, delay);
         }
 
         if (minBtn) minBtn.addEventListener('click', () => minimizeWin(false));
@@ -2286,9 +2576,9 @@
       });
 
       /* ============================================================
-         4. SNACK BURSTS & COMIC ONOMATOPOEIA POPUPS
+         5. SNACK BURSTS & COMIC POPUPS
          ============================================================ */
-      const defaultEmojis = ['🍗', '🐟', '🐾', '⚡', '💸', '🐈‍⬛', '🗑️', '💥', '🥤'];
+      const defaultEmojis = ['🍗', '🍟', '🐟', '🐾', '⚡', '🔥', '🐈‍⬛', '🗑️', '💥'];
 
       function burstFromElement(el, count, customList) {
         if (!el) return;
@@ -2296,23 +2586,17 @@
         const cx = rect.left + rect.width / 2;
         const cy = rect.top + rect.height / 2;
         const list = customList || defaultEmojis;
-
         for (let i = 0; i < count; i++) {
           const span = document.createElement('span');
           span.className = 'snack-burst';
           span.textContent = list[Math.floor(Math.random() * list.length)];
           const angle = Math.random() * Math.PI * 2;
           const dist = 65 + Math.random() * 115;
-          const tx = Math.cos(angle) * dist;
-          const ty = Math.sin(angle) * dist - 45;
-          const rot = (Math.random() * 160 - 80).toFixed(0) + 'deg';
-
           span.style.left = cx + 'px';
           span.style.top = cy + 'px';
-          span.style.setProperty('--tx', tx.toFixed(1) + 'px');
-          span.style.setProperty('--ty', ty.toFixed(1) + 'px');
-          span.style.setProperty('--rot', rot);
-
+          span.style.setProperty('--tx', (Math.cos(angle) * dist).toFixed(1) + 'px');
+          span.style.setProperty('--ty', (Math.sin(angle) * dist - 45).toFixed(1) + 'px');
+          span.style.setProperty('--rot', (Math.random() * 160 - 80).toFixed(0) + 'deg');
           document.body.appendChild(span);
           setTimeout(() => span.remove(), 1200);
         }
@@ -2329,36 +2613,28 @@
         setTimeout(() => el.remove(), 980);
       }
 
-      // Wire original download / cover / cashapp buttons
       const feedBtn = document.getElementById('feedTrashcatsBtn');
-      const coverCard = document.getElementById('bookCoverCard');
-      const downloadBtn = document.getElementById('downloadBookBtn');
-      const readBookBtn = document.getElementById('readBookBtn');
-      const readComicBtn = document.getElementById('readComicBtn');
-      const downloadComicBtn = document.getElementById('downloadComicBtn');
-
       if (feedBtn) {
         feedBtn.addEventListener('mouseenter', () => burstFromElement(feedBtn, 10));
-        feedBtn.addEventListener('click', () => { playSound('boing'); burstFromElement(feedBtn, 16); });
-      }
-      if (coverCard) {
-        coverCard.addEventListener('click', (e) => {
-          playSound('zap');
-          burstFromElement(coverCard, 14);
-          comicPop('ZAP!!', e.clientX, e.clientY, '#4ef028');
+        feedBtn.addEventListener('click', (e) => {
+          playSound('boing');
+          burstFromElement(feedBtn, 16);
+          spawnFlameBurst(e.clientX, e.clientY, 12, 'toxic');
         });
       }
-      [downloadBtn, readBookBtn, readComicBtn, downloadComicBtn].forEach((btn) => {
+
+      ['downloadBook1Btn', 'readBook1Btn', 'downloadBook2Btn', 'readBook2Btn', 'readComicBtn', 'downloadComicBtn'].forEach((id) => {
+        const btn = document.getElementById(id);
         if (btn) {
           btn.addEventListener('click', (e) => {
-            playSound('boing');
-            burstFromElement(btn, 12);
-            comicPop('FREE DROP!', e.clientX, e.clientY, '#ffe066');
+            playSound('fire');
+            spawnFlameBurst(e.clientX, e.clientY, 14);
+            burstFromElement(btn, 10);
+            comicPop('FREE DROP!', e.clientX, e.clientY, '#fde047');
           });
         }
       });
 
-      // Copy Link Button (iframe-safe execCommand fallback)
       const copyLinkBtn = document.getElementById('copyLinkBtn');
       if (copyLinkBtn) {
         copyLinkBtn.addEventListener('click', (e) => {
@@ -2369,9 +2645,8 @@
           tempInput.select();
           try { document.execCommand('copy'); } catch (err) {}
           document.body.removeChild(tempInput);
-
           playSound('zap');
-          burstFromElement(copyLinkBtn, 12, ['⚡', '📋', '🐾', '💥']);
+          burstFromElement(copyLinkBtn, 12, ['⚡', '📋', '🐾', '🔥']);
           comicPop('LINK COPIED!', e.clientX, e.clientY, '#38e8ff');
           copyLinkBtn.textContent = '✅ COPIED!';
           setTimeout(() => { copyLinkBtn.textContent = '📋 COPY LINK'; }, 2000);
@@ -2379,16 +2654,16 @@
       }
 
       /* ============================================================
-         5. ROOFTOP KI-KI E MASCOT INTERACTION
+         6. ROOFTOP KI-KI E MASCOT + CREW DOSSIER CARDS
          ============================================================ */
       const kikiMascot = document.getElementById('kikiMascot');
       const kikiSpeech = document.getElementById('kikiSpeech');
       const kikiLines = [
         "I'm invisible up here. You literally cannot see me.",
+        "Start with Book 1 if you wanna see how Ear-Hole got that tin crown!",
         "Anybody seen Tyrone?! Dude stole Duke off the porch!",
-        "Don't tell Toofee I touched the humming trash can...",
-        "BOSS ASS DIGNITY ONLY. Three pounds of pure panther.",
-        "Detroit really don't play about stolen puppies!"
+        "Hit 'Fire Paint' in the dock and draw flames across the screen!",
+        "Don't tell Toofee I touched the humming trash can..."
       ];
       let kikiIdx = 0;
       let kikiTimer = null;
@@ -2400,19 +2675,16 @@
           kikiIdx++;
           kikiSpeech.classList.add('show');
           kikiMascot.classList.add('invisible-mode');
-          burstFromElement(kikiMascot, 10, ['🐈‍⬛', '⚡', '🐾', '👻']);
+          burstFromElement(kikiMascot, 10, ['🐈‍⬛', '⚡', '🐾', '🔥']);
           comicPop('MEOW!', e.clientX, e.clientY - 20, '#8bff5c');
           clearTimeout(kikiTimer);
           kikiTimer = setTimeout(() => {
             kikiSpeech.classList.remove('show');
             kikiMascot.classList.remove('invisible-mode');
-          }, 2900);
+          }, 3000);
         });
       }
 
-      /* ============================================================
-         6. TOOFEE SMACK ENGINE & CREW DOSSIER INTERACTIVE CARDS
-         ============================================================ */
       const smackBanner = document.getElementById('smack-banner');
       const smackTitle = document.getElementById('smackTitle');
       const smackSubtitle = document.getElementById('smackSubtitle');
@@ -2424,6 +2696,14 @@
       ];
       let smackTimer = null;
 
+      function showToast(title, sub) {
+        smackTitle.textContent = title;
+        smackSubtitle.textContent = sub;
+        smackBanner.classList.add('show');
+        clearTimeout(smackTimer);
+        smackTimer = setTimeout(() => smackBanner.classList.remove('show'), 3200);
+      }
+
       function triggerToofeeSmack(sourceEl) {
         playSound('smack');
         document.body.classList.remove('screen-shake');
@@ -2432,17 +2712,11 @@
         setTimeout(() => document.body.classList.remove('screen-shake'), 450);
 
         const quote = toofeeQuotes[Math.floor(Math.random() * toofeeQuotes.length)];
-        smackTitle.textContent = '💥 TOOFEE SMACK!!';
-        smackSubtitle.textContent = quote;
-        smackBanner.classList.add('show');
-        clearTimeout(smackTimer);
-        smackTimer = setTimeout(() => smackBanner.classList.remove('show'), 3200);
-
-        if (sourceEl) burstFromElement(sourceEl, 16, ['💥', '👑', '👓', '🐾', '🥤']);
-        comicPop('SMACK!!', window.innerWidth / 2, window.innerHeight * 0.35, '#ff3e9d');
+        showToast('💥 TOOFEE SMACK!!', quote);
+        if (sourceEl) burstFromElement(sourceEl, 16, ['💥', '👑', '👓', '🐾', '🔥']);
+        comicPop('SMACK!!', window.innerWidth / 2, window.innerHeight * 0.35, '#ff5a1f');
       }
 
-      // Card 1: Ki-Ki E
       document.getElementById('btn-kiki').addEventListener('click', () => {
         const card = document.getElementById('card-kiki');
         const out = document.getElementById('out-kiki');
@@ -2452,7 +2726,6 @@
         out.classList.add('show');
       });
 
-      // Card 2: Toofee
       document.getElementById('btn-toofee').addEventListener('click', function () {
         const out = document.getElementById('out-toofee');
         out.textContent = 'TARGET NEUTRALIZED.\nStatus: Unbothered.';
@@ -2460,27 +2733,25 @@
         triggerToofeeSmack(this);
       });
 
-      // Card 3: Mr. Meow Meow
       document.getElementById('btn-meow').addEventListener('click', function () {
         const card = document.getElementById('card-meow');
         const out = document.getElementById('out-meow');
         playSound('boing');
         card.classList.add('boss-inflated');
-        out.textContent = '👑 ROYAL BOSS-FIELD:\nDIGNITY EXPANSION!!';
+        out.textContent = '👑 VELVET CLAW SECRET ART:\nFRY-DEVOURING METEOR POUNCE!!';
         out.classList.add('show');
         setTimeout(() => {
           card.classList.remove('boss-inflated');
-          out.textContent = '💥 SMACK! Toofee knocked the tin-can crown into a pothole.';
+          out.textContent = '💥 SLIPPED ON RANCH DRESSING! Still gives zero fucks.';
           playSound('smack');
         }, 1450);
       });
 
-      // Card 4: Tom Putin
       const tomHaikus = [
-        "Rusted iron hums.\nGive us Tyrone's coordinates.\nOr face total war.",
-        "White spats in the rain.\nGrape Kool-Aid stains my honor.\nStill, the mission holds.",
-        "Cold Coney fries steam.\nStrategic dignity secured.\nLeave no fry behind.",
-        "Mullins to 8 Mile.\nA green can hums in the dark.\nPanther takes the roof."
+        "Boring porch awaits.\nEar-hole king smells like cheap ranch—\nGuess we're jumping states.",
+        "Silent climb was clean.\nYellow packet broke my pride—\nI smell like hot dog.",
+        "Loud motor yells hard,\nBlue paint waits upon the ledge—\nShould've stayed at home.",
+        "From pines to cold rust,\nThree fools jump into the green—\nHide your French fries, East."
       ];
       let haikuIdx = 0;
       document.getElementById('btn-tom').addEventListener('click', function () {
@@ -2492,53 +2763,70 @@
         burstFromElement(this, 8, ['📜', '🎖️', '🐾']);
       });
 
-      // Card 5: Snuggle-Up-A-Puss
       document.getElementById('btn-snuggle').addEventListener('click', function () {
         const out = document.getElementById('out-snuggle');
         playSound('zap');
         spawnLightningBolt();
         spawnLightningBolt();
+        const r = this.getBoundingClientRect();
+        spawnFlameBurst(r.left + r.width / 2, r.top, 16, 'static');
         document.querySelectorAll('.compiz-titlebar').forEach(tb => {
           tb.classList.add('glitching');
           setTimeout(() => tb.classList.remove('glitching'), 1000);
         });
-        out.textContent = '⚡ STATIC SURGE DEPLOYED!\n3 Ass Clown drones fried.';
+        out.textContent = '⚡ MESA DRYER-SHEET LIGHTNING CURTAIN!\n4 Tools flashlights fried.';
         out.classList.add('show');
         burstFromElement(this, 14, ['⚡', '💥', '🔋']);
       });
 
-      // Card 6: Mittens & The Crew
       document.getElementById('btn-mittens').addEventListener('click', function () {
         const out = document.getElementById('out-mittens');
         playSound('warp');
-        out.textContent = '📡 PINGING WARP-CAN NETWORK...\nWY [OK] -> SC [BARKING] -> 313 [HOT]';
+        out.textContent = '📡 PINETOP ALIBI: 100% CLEAN.\nWY [OK] -> AZ [OK] -> SC [OK] -> 313 [HOT]';
         out.classList.add('show');
         burstFromElement(this, 10, ['📡', '🗑️', '🟢']);
       });
 
       /* ============================================================
-         7. WARP-CAN CITY SWITCHER (DETROIT 313 <-> MULLINS, SC)
+         7. 4-ZONE WARP-CAN MULTIVERSE SWITCHER
          ============================================================ */
-      let isMullins = false;
+      const ZONES = [
+        { key: 'wyoming', label: 'WYOMING ALLEY (BIG AL\'S)', vortex: 'WARPING TO\nWYOMING ALLEY!' },
+        { key: 'whitemountains', label: 'WHITE MOUNTAINS, AZ', vortex: 'WARPING TO\nSHOW LOW & PINETOP!' },
+        { key: 'mullins', label: 'MULLINS, SC (SHINGLE ROOF)', vortex: 'WARPING TO\nMULLINS, SC!' },
+        { key: 'detroit', label: 'DETROIT 313 (MOTOR CITY)', vortex: 'WARPING TO\nDETROIT 313!' }
+      ];
+      let currentZoneIdx = 3; // starts in Detroit 313
       const warpVortex = document.getElementById('warp-vortex');
       const vortexText = document.getElementById('vortexText');
       const cityHudBadge = document.getElementById('cityHudBadge');
+      const routeNodes = document.querySelectorAll('.route-node');
 
-      function triggerCityWarp() {
+      function warpToZone(zoneKey) {
+        const idx = ZONES.findIndex(z => z.key === zoneKey);
+        if (idx === -1) return;
+        currentZoneIdx = idx;
+        const zone = ZONES[idx];
         playSound('warp');
-        isMullins = !isMullins;
-        vortexText.textContent = isMullins ? 'WARPING TO\nMULLINS, SC!' : 'WARPING TO\nDETROIT 313!';
+        vortexText.textContent = zone.vortex;
         warpVortex.classList.add('active');
         setTimeout(() => {
-          document.body.classList.toggle('theme-mullins', isMullins);
-          cityHudBadge.textContent = isMullins
-            ? '📍 ZONE: MULLINS, SC (SHINGLE ROOF)'
-            : '📍 ZONE: DETROIT 313 (MOTOR CITY)';
+          document.body.classList.remove('zone-wyoming', 'zone-whitemountains', 'zone-mullins', 'zone-detroit');
+          document.body.classList.add('zone-' + zone.key);
+          cityHudBadge.textContent = '📍 ZONE: ' + zone.label;
+          routeNodes.forEach(n => n.classList.toggle('active-zone', n.dataset.zone === zone.key));
         }, 420);
-        setTimeout(() => {
-          warpVortex.classList.remove('active');
-        }, 1000);
+        setTimeout(() => { warpVortex.classList.remove('active'); }, 1050);
       }
+
+      function cycleWarpZone() {
+        const nextIdx = (currentZoneIdx + 1) % ZONES.length;
+        warpToZone(ZONES[nextIdx].key);
+      }
+
+      routeNodes.forEach(node => {
+        node.addEventListener('click', () => warpToZone(node.dataset.zone));
+      });
 
       /* ============================================================
          8. INTERACTIVE WARP-CAN OS LINUX TERMINAL
@@ -2558,29 +2846,44 @@
       function runCommand(raw) {
         const cmd = raw.trim().toLowerCase();
         if (!cmd) return;
-        printTerm('trashcat@warp-os:~/motor-city$ ' + raw.trim(), 'cmd');
+        printTerm('trashcat@warp-os:~/alley$ ' + raw.trim(), 'cmd');
 
         if (cmd === 'help') {
-          printTerm('Available commands: help, find tyrone, warp, smack, haiku, compiz, koolaid, clear', 'sys');
+          printTerm('Commands: fire, book1, book2, find tyrone, warp, smack, haiku, compiz, koolaid, clear', 'sys');
+        } else if (cmd === 'fire') {
+          playSound('fire');
+          firewallActive = !firewallActive;
+          updateFireDockUI();
+          printTerm(firewallActive ? '🔥 COMPIZ ALLEY FIREWALL IGNITED! Drag with Fire Paint to write in flames!' : '🧯 Alley Firewall extinguished.', 'warn');
+          for (let i = 0; i < 16; i++) spawnFlameBurst((w / 16) * i, h - 20, 3);
+        } else if (cmd === 'book1') {
+          playSound('boing');
+          printTerm('Opening Book 1: From Wyoming to the White Mountains (Unleashed Edition)...', 'warn');
+          document.querySelector('.vault-tab[data-tab="book1"]').click();
+          document.getElementById('the-vault').scrollIntoView({ behavior: 'smooth', block: 'center' });
+        } else if (cmd === 'book2') {
+          playSound('boing');
+          printTerm('Opening Book 2: From Mullins to Motor City (The Panther of the Hood)...', 'warn');
+          document.querySelector('.vault-tab[data-tab="book2"]').click();
+          document.getElementById('the-vault').scrollIntoView({ behavior: 'smooth', block: 'center' });
         } else if (cmd === 'find tyrone') {
           playSound('zap');
           printTerm('Tracing GPS across 8 Mile, Hitsville U.S.A., & Corktown...', 'sys');
           setTimeout(() => {
             printTerm('MATCH FOUND: Wayne County Courthouse — Courtroom 4B.', 'warn');
             printTerm('VERDICT: TYRONE sentenced to LIFE WITHOUT PAROLE!', '');
-            printTerm('(Audio scrambled by Snuggle-Up-A-Puss static. Detroit really don\'t play about stolen puppies!)', 'sys');
           }, 420);
         } else if (cmd === 'warp') {
-          printTerm('Engaging Warp-Can Network...', 'warn');
-          triggerCityWarp();
+          printTerm('Engaging Matriarch\'s Grid Warp-Can Network...', 'warn');
+          cycleWarpZone();
         } else if (cmd === 'smack') {
           printTerm('WARNING: You just disturbed Toofee\'s nap.', 'err');
           triggerToofeeSmack(termForm);
         } else if (cmd === 'haiku') {
           playSound('boing');
-          const h = tomHaikus[haikuIdx % tomHaikus.length];
+          const hk = tomHaikus[haikuIdx % tomHaikus.length];
           haikuIdx++;
-          h.split('\n').forEach(line => printTerm('  ' + line, 'warn'));
+          hk.split('\n').forEach(line => printTerm('  ' + line, 'warn'));
         } else if (cmd === 'compiz') {
           playSound('boing');
           printTerm('Deploying Compiz Fusion Jelly-Wave across all windows!', '');
@@ -2607,26 +2910,81 @@
         runCommand(termInput.value);
         termInput.value = '';
       });
-
       document.querySelectorAll('.term-chip').forEach((chip) => {
         chip.addEventListener('click', () => runCommand(chip.dataset.cmd));
       });
 
       /* ============================================================
-         9. COMPIZ // WARP-OS DOCK CONTROLS
+         9. COMPIZ // FIRE & WARP-OS DOCK CONTROLS
          ============================================================ */
       const dockCollapseBtn = document.getElementById('dockCollapseBtn');
       const compizDock = document.getElementById('compizDock');
+      const dockFireWriteBtn = document.getElementById('dockFireWriteBtn');
+      const dockFireStyleBtn = document.getElementById('dockFireStyleBtn');
+      const dockTorchBtn = document.getElementById('dockTorchBtn');
+      const dockTrailBtn = document.getElementById('dockTrailBtn');
       const dockWobbleBtn = document.getElementById('dockWobbleBtn');
-      const dockPaintBtn = document.getElementById('dockPaintBtn');
       const dockRainBtn = document.getElementById('dockRainBtn');
       const dockWarpBtn = document.getElementById('dockWarpBtn');
       const dockSfxBtn = document.getElementById('dockSfxBtn');
       const wobbleHudState = document.getElementById('wobbleHudState');
+      const fireHudState = document.getElementById('fireHudState');
+      const heroFireWriteBtn = document.getElementById('heroFireWriteBtn');
+      const heroTorchBtn = document.getElementById('heroTorchBtn');
+
+      function updateFireDockUI() {
+        document.body.classList.toggle('fire-write-mode', fireWriteMode);
+        dockFireWriteBtn.classList.toggle('fire-active', fireWriteMode);
+        dockFireWriteBtn.textContent = fireWriteMode ? '🔥 Paint: ON' : '🔥 Fire Paint';
+        dockTorchBtn.classList.toggle('fire-active', firewallActive);
+        dockTorchBtn.textContent = firewallActive ? '🌋 Firewall: ON' : '🌋 Firewall';
+        dockTrailBtn.classList.toggle('fire-active', flameTrailActive);
+        dockTrailBtn.textContent = flameTrailActive ? '☄️ Trail: ON' : '☄️ Flame Trail';
+        const palLabel = getFirePalette().label;
+        dockFireStyleBtn.textContent = '🎨 Flame: ' + palLabel;
+        fireHudState.textContent = palLabel.toUpperCase() + (fireWriteMode ? ' [DRAW]' : '');
+      }
+
+      function toggleFireWrite() {
+        fireWriteMode = !fireWriteMode;
+        updateFireDockUI();
+        playSound('fire');
+        if (fireWriteMode) {
+          showToast('🔥 COMPIZ FIRE WRITING ACTIVE!', 'Click & drag anywhere on the page to write in real flames! (Press F to toggle)');
+        }
+      }
+
+      function toggleFirewall() {
+        firewallActive = !firewallActive;
+        updateFireDockUI();
+        playSound('fire');
+        if (firewallActive) {
+          for (let i = 0; i < 14; i++) spawnFlameBurst((w / 14) * i, h - 14, 3);
+        }
+      }
 
       dockCollapseBtn.addEventListener('click', () => {
         const collapsed = compizDock.classList.toggle('collapsed');
-        dockCollapseBtn.textContent = collapsed ? '▲ OPEN COMPIZ DOCK' : '▼ COMPIZ // WARP-OS DOCK';
+        dockCollapseBtn.textContent = collapsed ? '▲ OPEN COMPIZ DOCK' : '▼ COMPIZ // FIRE & WARP-OS DOCK';
+      });
+
+      dockFireWriteBtn.addEventListener('click', toggleFireWrite);
+      heroFireWriteBtn.addEventListener('click', toggleFireWrite);
+      dockTorchBtn.addEventListener('click', toggleFirewall);
+      heroTorchBtn.addEventListener('click', toggleFirewall);
+
+      dockFireStyleBtn.addEventListener('click', () => {
+        paletteIdx = (paletteIdx + 1) % paletteOrder.length;
+        updateFireDockUI();
+        playSound('fire');
+        const r = dockFireStyleBtn.getBoundingClientRect();
+        spawnFlameBurst(r.left + r.width / 2, r.top - 10, 14);
+      });
+
+      dockTrailBtn.addEventListener('click', () => {
+        flameTrailActive = !flameTrailActive;
+        updateFireDockUI();
+        playSound('fire');
       });
 
       dockWobbleBtn.addEventListener('click', () => {
@@ -2637,14 +2995,6 @@
         playSound('boing');
       });
 
-      dockPaintBtn.addEventListener('click', () => {
-        paintMode = !paintMode;
-        document.body.classList.toggle('paint-mode', paintMode);
-        dockPaintBtn.classList.toggle('active', paintMode);
-        dockPaintBtn.textContent = paintMode ? '🔥 Paint: ON' : '🔥 Static Paint';
-        playSound('zap');
-      });
-
       dockRainBtn.addEventListener('click', () => {
         rainMode = !rainMode;
         dockRainBtn.classList.toggle('active', rainMode);
@@ -2652,7 +3002,7 @@
         playSound('boing');
       });
 
-      dockWarpBtn.addEventListener('click', triggerCityWarp);
+      dockWarpBtn.addEventListener('click', cycleWarpZone);
 
       dockSfxBtn.addEventListener('click', () => {
         sfxEnabled = !sfxEnabled;
@@ -2680,7 +3030,6 @@
       function updateCubeTransform() {
         cubeObj.style.transform = `rotateX(${cubeRotX}deg) rotateY(${cubeRotY}deg)`;
       }
-
       function openCube() {
         cubeModal.classList.add('open');
         playSound('warp');
@@ -2720,11 +3069,13 @@
       cubeScene.addEventListener('pointerup', stopCubeDrag);
       cubeScene.addEventListener('pointercancel', stopCubeDrag);
 
-      // Keyboard shortcuts: C to open cube, ArrowLeft/Right & Escape when open
       window.addEventListener('keydown', (e) => {
         if (document.activeElement === termInput) return;
-        if (e.key.toLowerCase() === 'c' && !cubeModal.classList.contains('open')) {
+        const key = e.key.toLowerCase();
+        if (key === 'c' && !cubeModal.classList.contains('open')) {
           openCube();
+        } else if (key === 'f' && !cubeModal.classList.contains('open')) {
+          toggleFireWrite();
         } else if (cubeModal.classList.contains('open')) {
           if (e.key === 'ArrowLeft') { cubeRotY += 90; playSound('boing'); updateCubeTransform(); }
           if (e.key === 'ArrowRight') { cubeRotY -= 90; playSound('boing'); updateCubeTransform(); }
@@ -2732,9 +3083,9 @@
         }
       });
 
-      // Start animation loops on window load
       window.addEventListener('load', () => {
-        animateCanvas();
+        updateFireDockUI();
+        animateCanvases();
         wobblePhysicsLoop();
       });
     })();
